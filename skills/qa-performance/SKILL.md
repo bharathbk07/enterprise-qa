@@ -18,3 +18,5 @@ For profile-bound readiness record fields read `references/RECORDS.md`.
 Build structured thresholds and abort criteria with metric, unit, operator, nonnegative value and source. Run engineering_checks.py profile and readiness; reject empty or malformed criteria and verify actual runner stop behavior before approval. Never infer enforcement from passing structural validation.
 
 If JMeter is selected, route read inspection/workload/results and native-authorized mutations through qa-jmeter; reuse its established session. Do not force a new setup, browser recording, or additional intake for a local script review.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

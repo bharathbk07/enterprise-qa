@@ -192,7 +192,7 @@
   "contract": "contracts/CONTRACT.md",
   "recorder": "recorder/",
   "not_a_native_platform_manifest": true,
-  "package_version": "0.4.0",
+  "package_version": "0.4.1",
   "browser_policy": {
     "mode": "dedicated-spawned-only",
     "integrated_browser_allowed": false,
@@ -304,5 +304,13 @@
     "one_off": "no-new-note",
     "clarification": "essential-ambiguity-only-one-guided-question-at-a-time",
     "saved_knowledge_grants_approval": false
+  },
+  "role_contracts": "contracts/agent-roles.json",
+  "workflow_coordinator": {
+    "helper": "scripts/agent_workflow.py",
+    "report": "scripts/workflow_report.py",
+    "execution_mode": "explicit-selected-intent-and-evidence-handoff",
+    "grants_authorization": false,
+    "runs_agents": false
   }
 }

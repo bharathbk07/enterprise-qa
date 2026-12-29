@@ -10,3 +10,5 @@ Read `references/CONTRACT.md` and `references/ENGINEERING.md`. Use the selected 
 Bind proposal digest to all content-bearing patch/config files and target revision so later edits invalidate approval. Present the concrete proposal and request explicit implementation approval; do not seek approval for an unspecified future fix. Any external deploy/configuration action requires separately identified scope. Hand the unchanged approved proposal to qa-fix-implementation, or leave it ready for review.
 
 For record fields and content-bound approval preflight, read `references/RECORDS.md`.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

@@ -21,3 +21,5 @@ python scripts/workflow_checks.py --record handoff.json --application-root qa/my
 ```
 
 Exit 2 means structural/path errors. This is not a scheduler, a sandbox, an evidence signature or a host approval interceptor. Apply the actual authorization and runner-specific checks before any effect; use native_run_checks.py, engineering_checks.py, evidence_checks.py and check_gate.py for their respective records.
+
+For a resumable coordination state, agent_workflow.py selects an explicit request graph and validates matching stage/role/environment/revision and dependencies. Output references may specify kind native-run for its designated native execution stage. The coordinator binds bounded output file fingerprints and verifies them on resume. Failed or completed receipts cannot be overwritten; blocked stages resume only with changed evidence. Use a new linked work/revision for a retest after a code change. See package-root docs/AGENT-COORDINATION.md.

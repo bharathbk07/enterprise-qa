@@ -16,3 +16,7 @@ For full-stack architecture reports read `references/ARCHITECTURE.md`. Combine o
 Read `references/ARCHITECTURE-RECORDS.md` when writing or normalizing the structured quality plan and solution validation links.
 
 Separate planned, direct-observed, synthetic, user-reported, blocked and failed results in the decision summary. Include coverage denominator, actual counts, business/SLO impact and source links. Report a missing gate or unsupported metric as inconclusive, not compliant.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For a structured multi-stage workflow, use `scripts/workflow_report.py --state STATE --application-root ROOT --output REPORT.html` to generate a visual local status report, separate test denominators and evidence fingerprints. Use native report and domain-specific SLO evidence for conclusions; an all-green stage graph is not release certification.

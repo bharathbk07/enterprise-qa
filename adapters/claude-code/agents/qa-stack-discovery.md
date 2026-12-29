@@ -11,4 +11,6 @@ Discover first and act by default. Inspect context, files and capabilities; choo
 
 **Handoff outcome:** Return observed request/dependency map with source paths and unresolved boundaries, separating static topology from runtime evidence. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
+
 Workspace skill path: `.claude/skills/qa-stack-discovery/SKILL.md`. Package resources: `.qa-agent/`.

@@ -82,3 +82,7 @@ Read FULLSTACK-ARCHITECT.md and contracts/ARCHITECTURE.md for usage and record f
 # Reviewer corrections — 0.3.1
 
 Solution validation now covers the requirements behind all source findings. Selected native framework tests use qa-test-execution native-runner mode and a separate result contract; manual-flow selection remains its own path. Shared core rules are separated from recording/browser/flow/automation/setup references, with architecture schemas loaded only by artifact writers. Installers use snapshot-checked staged writes and scoped locks; cross-file transactions and enforcement against arbitrary writers remain outside those guarantees. Closed concurrent-user profiles require positive integer counts.
+
+## Evidence-driven agent coordinator
+
+The role registry in contracts/agent-roles.json defines a concrete input, deliverable, decision boundary and handoff for each of the existing 37 roles. Generated per-skill briefs remain small and are loaded only for the chosen role. scripts/agent_workflow.py derives an explicit selected-intent dependency graph, validates work identity and output hashes, and preserves terminal receipts; it is not itself an LLM scheduler, MCP server or approval gateway. Independent analysis continues when a dependency is blocked. The local HTML renderer presents actual native result denominators beside the stage status. See [agent coordination](AGENT-COORDINATION.md) and the reproducible synthetic failing/passing fixture.

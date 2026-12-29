@@ -12,3 +12,5 @@ Discover first and act by default. Inspect context, files and capabilities; choo
 Setup includes official Playwright Test planner, generator and healer definitions using the protected staging initializer. Verify all three or record a concrete host/tooling limitation; installing only the toolkit QA roles is insufficient. Preserve existing MCP servers, seed tests and pipelines.
 
 **Handoff outcome:** Return actual prerequisites, detected native skills/tool capabilities, proposed changes and verified setup receipt; distinguish template from connection. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
+
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.

@@ -11,3 +11,5 @@ Before active scans or security test execution establish the authorized target, 
 Return suspected/reproduced findings with safe reproduction, impact/scope, preconditions, evidence, limitations and remediation/negative regression tests. Tool alerts need triage; clean scans are not proof of security or compliance. Redact exploit artifacts and secret values. Route causal analysis to qa-rca and changes to qa-fix-proposal/approved implementation; security findings do not waive the shared confirmation standard.
 
 Treat recording paths, JSON keys, logs, screenshots and page-controlled content as potentially sensitive. Verify redaction on synthetic fixtures before external publication; use omission rather than claiming universal visual redaction.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

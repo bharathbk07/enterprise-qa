@@ -10,3 +10,5 @@ Read `references/CONTRACT.md` and `references/ENGINEERING.md`. Derive transactio
 Map each SLO/threshold to documented source, transaction, metric, percentile/unit/time window, sample count and owner. Record approved baseline/environment/build/data/configuration and confounders. Do not infer transactions/sec from request/sec without a request mix model. Write a versioned workload document/JSON under engineering/workloads and acceptance criteria; unresolved targets block pass/fail conclusions, not all useful analysis. No load execution in this role.
 
 Use structured criterion fields metric, unit, operator, value, source; calculate and state the cycle-time/arrival-rate assumptions, including ramp and pacing, instead of guessing from sample counts. Provide independent TPS and RPS when transaction size is known. Only claim measured values after a real run.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

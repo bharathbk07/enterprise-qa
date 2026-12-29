@@ -15,3 +15,5 @@ Record browser launch mode, session/run identity and available ownership evidenc
 Setup includes the official Playwright planner/generator/healer, distinct from qa-browser. Read `references/PLAYWRIGHT-AGENTS.md` when initializing or verifying their MCP/host readiness. Verify dedicated-browser ownership before use; registration alone is not browser acceptance.
 
 Check modal disposition and actual post-action assertion before counting a success. In headless execution dismiss unapproved confirmations; accept only an explicitly authorized expected action. Never attach to unrelated browser sessions.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

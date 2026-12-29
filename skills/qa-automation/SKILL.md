@@ -12,3 +12,5 @@ Preserve existing framework, dependencies, BDD/feature conventions and data wiri
 For generated browser automation, preserve the framework while ensuring its runner spawns a dedicated QA browser. Do not generate integrated-browser steps or attach to personal/shared sessions. If existing configuration requires a shared browser, propose the minimal approved dedicated-launch configuration before execution.
 
 When using official Playwright generator/healer agents, read `references/PLAYWRIGHT-AGENTS.md`, verify setup and the application seed/fixtures, and enforce the same manual-execution gate. Preserve expected assertions and original failures; do not turn product defects into skips/passes or unbounded healing loops.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

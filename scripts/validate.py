@@ -14,6 +14,9 @@ catalog=json.loads((ROOT/'skill-definition.json').read_text());manifest=json.loa
 skills={s['id']:s for s in catalog['skills']};agents={a['id']:a for a in manifest['agents']}
 assert len(skills)==len(catalog['skills']) and len(agents)==len(manifest['agents']) and len(skills)==len(agents)
 assert catalog['entrypoint'] in skills and manifest['entrypoint'] in agents
+role_contracts=json.loads((ROOT/'contracts/agent-roles.json').read_text())['roles']
+assert set(role_contracts)==set(agents)
+assert all(brief['skill']==agents[role]['skill'] and all(isinstance(brief[k],str) and brief[k].strip() for k in ('inputs','deliverable','decision_boundary','handoff')) for role,brief in role_contracts.items())
 contract=(ROOT/'contracts/CONTRACT.md').read_text()
 interaction=(ROOT/'docs/INTERACTION.md').read_text();handoff=(ROOT/'contracts/WORKFLOW-HANDOFF.md').read_text()
 assert catalog['interaction_policy']==manifest['interaction_policy']
@@ -27,6 +30,9 @@ for name,skill in skills.items():
     p=ROOT/skill['path'];text=header(p,name);assert re.search(r'^license: MIT$',text.split('---',2)[1],re.M);assert (p.parent/'LICENSE').read_text()==license_text;assert (p.parent/'references/CONTRACT.md').read_text()==contract
     assert (p.parent/'references/INTERACTION.md').read_text()==interaction
     assert (p.parent/'references/WORKFLOW-HANDOFF.md').read_text()==handoff
+    role,brief=next((r,b) for r,b in role_contracts.items() if b['skill']==name)
+    rendered=(p.parent/'references/ROLE.md').read_text()
+    assert f'# {role}: operational contract' in rendered and all(brief[k] in rendered for k in ('inputs','deliverable','decision_boundary','handoff'))
     for link in re.findall(r'`(references/[^`]+)`',text):assert (p.parent/link).exists(),link
 for name,agent in agents.items():
     assert agent['skill'] in skills;header(ROOT/agent['prompt'],name)

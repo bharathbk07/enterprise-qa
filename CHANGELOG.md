@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 — development candidate
+
+- Add 37 role-specific operational briefs, selected-intent workflow coordination, evidence fingerprints, dependency/approval boundaries and resume semantics.
+- Make failed native outcomes visible in an HTML status report; retain baseline and retest on separate revisions.
+- Validate repository review, recording, native execution, JMeter preparation, workload, RCA, scope, stale evidence and publication routing. Demonstrate an actual synthetic failing and repaired passing fixture.
+
 ## 0.4.0 — development candidate
 
 - Integrated the existing JMeter MCP using native-host discovery first and an optional bounded local read-only adapter with one native pairing, no GUI token and no competing test engine.

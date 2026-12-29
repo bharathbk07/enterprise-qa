@@ -15,3 +15,7 @@ Read `references/ARCHITECTURE-RECORDS.md` when writing or normalizing the struct
 When repeated or ongoing work would benefit from durable context, read `references/KNOWLEDGE.md` and route the scoped update/resume to qa-knowledge knowledge mode. Reuse the same application/work note; separate genuinely distinct work only when useful. Pass the matched work ID/path and source deltas in handoffs. Do not create notes for every request, force recording, or repeat known questions.
 
 Before routing, inventory capabilities and compare scope to existing quality evidence. For each selected domain record requirement IDs, planned/executed/blocked status, actual artifact and next measurable acceptance. Use `references/WORKFLOW-HANDOFF.md` for a scoped handoff when a specialist must resume; do not make every request run all 37 roles.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For multi-stage or resumable requests use `scripts/agent_workflow.py` with an explicit selected intent and discovered context. Read the coordinator guidance at package root `docs/AGENT-COORDINATION.md`. Review its next actions before delegation; execute only authorized effects, record each actual handoff, and continue ready independent stages. Never turn the planner output into a blanket approval or mandatory questionnaire. Single-step requests do not need a ledger.

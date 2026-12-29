@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "roles": {
+    "qa-orchestrate": {
+      "skill": "qa-orchestrate",
+      "inputs": "Selected objective, existing workflow and work ID",
+      "deliverable": "Scoped stage graph, ready/blocked handoffs and final status",
+      "decision_boundary": "Do not run unrelated stages; retain one coordinator and completed evidence.",
+      "handoff": "qa-architect or selected specialist"
+    },
+    "qa-setup": {
+      "skill": "qa-setup",
+      "inputs": "Workspace, existing tool/runtime/configuration",
+      "deliverable": "Readiness inventory, proposed missing components, verified receipts",
+      "decision_boundary": "Inspect before setup; never confuse copied files with native discovery. No automatic connector installation.",
+      "handoff": "qa-orchestrate"
+    },
+    "qa-browser": {
+      "skill": "qa-playwright",
+      "inputs": "Selected local browser session, scenario, expected behavior",
+      "deliverable": "Actual step/assertion results, trace, screenshot or explicit gaps",
+      "decision_boundary": "Use dedicated QA browser; distinguish UI action completion from business assertion success.",
+      "handoff": "qa-recording or qa-test-execution"
+    },
+    "qa-recording": {
+      "skill": "qa-recording",
+      "inputs": "Authorized demonstration URL, privacy and session choices",
+      "deliverable": "Session receipt, steps, omitted resource/image counts",
+      "decision_boundary": "Keep recording distinct from replay/expected behavior; no implied completion from closing a window.",
+      "handoff": "qa-knowledge"
+    },
+    "qa-knowledge": {
+      "skill": "qa-knowledge",
+      "inputs": "Current work/application record, source artifacts",
+      "deliverable": "Versioned durable facts, conflicts and reusable flow/work note",
+      "decision_boundary": "Reuse matched work ID; observed actions are not business expectations.",
+      "handoff": "qa-test-design or requested coordinator"
+    },
+    "qa-framework": {
+      "skill": "qa-framework",
+      "inputs": "Existing repository and test configuration",
+      "deliverable": "Runner commands, data/fixture and pipeline map, gaps",
+      "decision_boundary": "Review current framework; no unsolicited migration or CI edits.",
+      "handoff": "qa-automation or qa-test-execution"
+    },
+    "qa-test-design": {
+      "skill": "qa-test-design",
+      "inputs": "Confirmed rules, journeys and available data",
+      "deliverable": "Risk-ranked cases and requirements-to-case coverage",
+      "decision_boundary": "Prioritize negative/boundary/idempotency cases; never invent expected business rules.",
+      "handoff": "qa-test-execution"
+    },
+    "qa-test-execution": {
+      "skill": "qa-test-execution",
+      "inputs": "Selected manual cases or native test IDs, environment, runner scope",
+      "deliverable": "Actual command/attempts, exit, evidence and preserved failures",
+      "decision_boundary": "Use native_run_checks for native tests; no recording prerequisite for existing native tests.",
+      "handoff": "qa-analysis"
+    },
+    "qa-automation": {
+      "skill": "qa-automation",
+      "inputs": "Current framework, approved implementation scope, applicable manual gate",
+      "deliverable": "Reviewable diff, changed tests and executed regression evidence",
+      "decision_boundary": "Do not weaken assertions or skip failing cases to get green. Check manual prerequisite only for flow automation.",
+      "handoff": "qa-test-execution"
+    },
+    "qa-performance": {
+      "skill": "qa-performance",
+      "inputs": "Existing load runner, approved target/profile and preflight evidence",
+      "deliverable": "Plan/preview, execution receipt, JTL or equivalent, stop and error outcomes",
+      "decision_boundary": "Separate plan preparation from load launch. Never infer a test passed from exit code.",
+      "handoff": "qa-analysis and qa-telemetry-correlation"
+    },
+    "qa-analysis": {
+      "skill": "qa-analysis",
+      "inputs": "Selected source reports, revision/target/window, actual attempts",
+      "deliverable": "Evidence-linked findings, denominators and confounders",
+      "decision_boundary": "Preserve failures and partial outcomes; distinguish parent samples from HTTP requests and do not average percentiles.",
+      "handoff": "qa-rca or qa-reporting"
+    },
+    "qa-reporting": {
+      "skill": "qa-reporting",
+      "inputs": "Selected verified handoffs and measured result artifacts",
+      "deliverable": "Decision summary, status/coverage, evidence and next actions",
+      "decision_boundary": "Separate work completion from release readiness; do not certify unexecuted checks.",
+      "handoff": "requesting coordinator"
+    },
+    "qa-engineering": {
+      "skill": "qa-engineering",
+      "inputs": "Application/environment, run/incident identity, existing telemetry",
+      "deliverable": "Scoped engineering investigation state and focused role handoffs",
+      "decision_boundary": "No routing loops; continue bounded read analysis despite a missing provider.",
+      "handoff": "qa-performance-engineering or qa-rca"
+    },
+    "qa-performance-engineering": {
+      "skill": "qa-performance-engineering",
+      "inputs": "NFRs, workload/business mix, observed baseline and dependency scope",
+      "deliverable": "Workload-to-run-to-telemetry plan, comparison and test/retest traceability",
+      "decision_boundary": "Use verified SLOs and same-load comparisons; no unsolicited load or environment change.",
+      "handoff": "qa-workload-model, qa-performance, qa-rca"
+    },
+    "qa-workload-model": {
+      "skill": "qa-workload-model",
+      "inputs": "Business transaction volume, cycle time, think time, pacing and source",
+      "deliverable": "Calculated open/closed workload and explicit assumptions, SLO criteria",
+      "decision_boundary": "Differentiate TPS/RPS, minimum-cycle pacing and post-delay. Missing data can produce estimates, not exact launch.",
+      "handoff": "qa-performance"
+    },
+    "qa-telemetry-correlation": {
+      "skill": "qa-telemetry-correlation",
+      "inputs": "Run/time/trace IDs, known provider and source limits",
+      "deliverable": "Mapped timeline, entity/service/trace evidence and gaps",
+      "decision_boundary": "Bound queries and preserve missing/partial coverage. Do not join by time alone as causal proof.",
+      "handoff": "qa-bottleneck-analysis or qa-rca"
+    },
+    "qa-bottleneck-analysis": {
+      "skill": "qa-bottleneck-analysis",
+      "inputs": "Measured service/host/runner signals and baseline",
+      "deliverable": "Ranked candidate bottlenecks with contrary evidence and discriminating checks",
+      "decision_boundary": "Check generator saturation, queue and dependency timing before application blame.",
+      "handoff": "qa-rca"
+    },
+    "qa-performance-retest": {
+      "skill": "qa-performance-retest",
+      "inputs": "Original evidence, scoped fix, approved comparable profile",
+      "deliverable": "Before/after delta with same mix/window/units and limitations",
+      "decision_boundary": "Preserve original run; stop if environment or workload is incompatible.",
+      "handoff": "qa-rca and qa-reporting"
+    },
+    "qa-rca": {
+      "skill": "qa-rca",
+      "inputs": "Observed failures, correlation and mechanism evidence",
+      "deliverable": "Hypothesis/evidence matrix, causal classification and next check",
+      "decision_boundary": "No confirmed cause when critical evidence or contradictions remain. A tool score is not causality.",
+      "handoff": "qa-fix-proposal or qa-reporting"
+    },
+    "qa-fix-proposal": {
+      "skill": "qa-fix-proposal",
+      "inputs": "Reproduced finding, exact base revision and relevant code/config",
+      "deliverable": "Digest-bound proposal, alternatives, regression and rollback",
+      "decision_boundary": "Prepare a reviewable patch without applying an unapproved effect.",
+      "handoff": "qa-fix-implementation"
+    },
+    "qa-fix-implementation": {
+      "skill": "qa-fix-implementation",
+      "inputs": "Actual approved proposal/patch digest, exact target and revision",
+      "deliverable": "Changed paths, actual tests, residual findings and rollback",
+      "decision_boundary": "Recheck scope and preserve user work; no deployment or unrelated writes.",
+      "handoff": "qa-performance-retest or qa-test-execution"
+    },
+    "qa-mcp-splunk": {
+      "skill": "qa-mcp-splunk",
+      "inputs": "Verified index/source, window, scoped query/tool and fields",
+      "deliverable": "Bounded SPL evidence, source reference, completeness",
+      "decision_boundary": "Do not broaden production query or infer zero matches means healthy.",
+      "handoff": "qa-telemetry-correlation"
+    },
+    "qa-mcp-dynatrace": {
+      "skill": "qa-mcp-dynatrace",
+      "inputs": "Environment, entities/trace IDs, time and DQL limits",
+      "deliverable": "Observed span/metric/log evidence with resolution, sampling and limits",
+      "decision_boundary": "Causal AI suggestions remain hypotheses; no active diagnostics by default.",
+      "handoff": "qa-telemetry-correlation"
+    },
+    "qa-mcp-neoload": {
+      "skill": "qa-mcp-neoload",
+      "inputs": "Discovered edition/workspace/scenario and selected action/profile",
+      "deliverable": "Scenario or run receipt, result provenance and limits",
+      "decision_boundary": "Distinguish meta-tool action discovery from execution; no launch without profile approval.",
+      "handoff": "qa-performance or qa-analysis"
+    },
+    "qa-mcp-jira": {
+      "skill": "qa-mcp-jira",
+      "inputs": "Actual selected project/issue metadata and source evidence",
+      "deliverable": "Draft fields/duplicate assessment or verified write receipt",
+      "decision_boundary": "Search duplicates before write; approval for exact destination/content; no retry on uncertain create.",
+      "handoff": "qa-reporting"
+    },
+    "qa-mcp-confluence": {
+      "skill": "qa-mcp-confluence",
+      "inputs": "Selected site/space/page/version and source content",
+      "deliverable": "Draft or verified versioned publication receipt",
+      "decision_boundary": "Preserve existing content/visibility; redaction and version checks before approved writes.",
+      "handoff": "qa-reporting"
+    },
+    "qa-mcp-appdynamics": {
+      "skill": "qa-mcp-appdynamics",
+      "inputs": "Controller/account, application/tier/node and scoped time window",
+      "deliverable": "Metrics/traces/event evidence with explicit source and gaps",
+      "decision_boundary": "Distinguish Controller and Analytics credentials; no config changes automatically.",
+      "handoff": "qa-telemetry-correlation"
+    },
+    "qa-mcp-datadog": {
+      "skill": "qa-mcp-datadog",
+      "inputs": "Site/service/environment tags, time window, selected tool",
+      "deliverable": "Redacted APM/log/metric evidence and sampling completeness",
+      "decision_boundary": "Verify site and metric aggregation; no monitor/downtime/workflow mutation by default.",
+      "handoff": "qa-telemetry-correlation"
+    },
+    "qa-jmeter": {
+      "skill": "qa-jmeter",
+      "inputs": "Actual GUI/standalone mode, plan or selected JTL, scoped tool schema",
+      "deliverable": "Plan validation, workload preview, revision-bound draft or separate TPS/RPS/SLA evidence",
+      "decision_boundary": "Use established native MCP or local read batch; inspect disk without implying GUI open. Native mutations/run stay approved.",
+      "handoff": "qa-performance or qa-analysis"
+    },
+    "qa-architect": {
+      "skill": "qa-architect",
+      "inputs": "Current objective, scope, architecture evidence and requirements",
+      "deliverable": "Scoped quality plan with preserved risks, acceptance and domains",
+      "decision_boundary": "Select only relevant domains; no scanner/load or redesign merely because full-stack was requested.",
+      "handoff": "qa-orchestrate or relevant specialist"
+    },
+    "qa-stack-discovery": {
+      "skill": "qa-stack-discovery",
+      "inputs": "Existing repository/config and known entry flow",
+      "deliverable": "Source-linked component/request/dependency map",
+      "decision_boundary": "Distinguish static topology and observed traces; preserve unknown external dependencies.",
+      "handoff": "qa-architect"
+    },
+    "qa-functional-architecture": {
+      "skill": "qa-functional-architecture",
+      "inputs": "Actors, business rules, state transitions and API/UI contracts",
+      "deliverable": "Traceable risk coverage and unresolved acceptance criteria",
+      "decision_boundary": "Plan meaningful tests against confirmed behavior; security/data boundaries explicit.",
+      "handoff": "qa-test-design"
+    },
+    "qa-security": {
+      "skill": "qa-security",
+      "inputs": "Scoped code/config, authorization and selected standards",
+      "deliverable": "Evidence-linked security findings, suggested negative and legitimate-access regression",
+      "decision_boundary": "Passive inspection unless authorized active testing; no scoped finding becomes certification.",
+      "handoff": "qa-fix-proposal"
+    },
+    "qa-accessibility": {
+      "skill": "qa-accessibility",
+      "inputs": "Selected screens/states, applicable standard and technology",
+      "deliverable": "Criterion-linked automated/manual findings and untested criteria",
+      "decision_boundary": "Automated scan is not full conformance. Preserve keyboard/manual checks.",
+      "handoff": "qa-functional-architecture or qa-fix-proposal"
+    },
+    "qa-resilience": {
+      "skill": "qa-resilience",
+      "inputs": "Dependency risks, environment and recovery objectives",
+      "deliverable": "Bounded failure hypothesis, safe experiment plan and recovery evidence",
+      "decision_boundary": "No unapproved chaos injection; separate proposed and actually measured recovery.",
+      "handoff": "qa-performance-engineering"
+    },
+    "qa-data-quality": {
+      "skill": "qa-data-quality",
+      "inputs": "Data contracts, lineage, approved synthetic dataset and invariants",
+      "deliverable": "Schema/reconciliation findings, test-data allocation and cleanup ownership",
+      "decision_boundary": "No customer table dumps or production mutation; missing expected data remains unknown.",
+      "handoff": "qa-functional-architecture or qa-test-design"
+    },
+    "qa-solution-architecture": {
+      "skill": "qa-solution-architecture",
+      "inputs": "Source findings, current design and constraints",
+      "deliverable": "Compatible options, tradeoffs and linked measurable validation",
+      "decision_boundary": "Choose smallest effective change by default; redesign only with evidence and approval where necessary.",
+      "handoff": "qa-architect or qa-fix-proposal"
+    }
+  }
+}

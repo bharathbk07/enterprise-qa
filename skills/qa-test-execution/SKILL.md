@@ -15,3 +15,7 @@ Write manual runs/RUN-ID.json, CSV and Markdown with case/flow versions, expecte
 For native-runner mode read `references/NATIVE-EXECUTION.md`. Accept selected existing tests/paths/tags and layer directly; run the workspace's inspected CLI command in its working directory. Record actual exit code, source reports, runner test IDs, first outcomes/attempts, selection, environment/revision and limitations under native-runs/. Do not call an empty collection, skipped/blocked tests or zero exit alone a pass. UI-based native tests retain dedicated-browser ownership. Native results have automated-* kinds, do not enter manual runs/ and never satisfy the two-case manual prerequisite. Hand native results to qa-analysis and requirement results to the calling architect.
 
 After actual execution normalize attempts and validate native records with native_run_checks.py; every recorded failure remains visible, even after an initial pass. An empty collection can have exit zero but is not a passed run. A partial blocked run retains real exit and explicit reason.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For coordinated existing native tests, attach exactly one validated native-run JSON as an output with `kind: native-run` and source logs; the coordinator refuses a green stage with failed native evidence. Preserve baseline and retest in distinct immutable revision/work records.

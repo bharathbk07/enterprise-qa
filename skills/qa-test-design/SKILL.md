@@ -10,3 +10,5 @@ Read `references/CONTRACT.md` and `references/FLOWS.md`. Use current confirmed f
 Each JSON/CSV case has application/flow ID and version, case ID/version, title, objective, category, priority, role, prerequisites, test data references, environment/browser/locale/viewport targets, actions, expected assertions, rule/evidence links, side effects, cleanup ownership and pending expectations. Encode multiline steps correctly in CSV. Case IDs are stable across revisions; version changed cases. Produce coverage mapping and excluded/not-applicable reasons. Preserve earlier versions; do not claim complete coverage without a defined rule inventory.
 
 Prioritize cases by business risk and requirement coverage. Aim for 20 meaningful distinct cases where supported, but make rule gaps explicit rather than padding with duplicates or invented assertions. Track applicable, excluded, planned and executed status separately.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

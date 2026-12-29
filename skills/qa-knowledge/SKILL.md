@@ -19,3 +19,5 @@ Before finalizing a flow, use its user-supplied name or include one suggested bu
 Always create the named manual flow document with numbered steps and embedded actual screenshots using `references/FLOW-DOCUMENT.md`. Copy images into versioned flow-owned assets; retain source recording/step provenance in JSON. Verify each copied image exists and every embed resolves. Distinguish expected behavior from observed behavior and label missing screenshots explicitly. Return the Markdown document path, assets directory and readiness/gap summary.
 
 Read `references/INTERACTION.md` for summary review, preference reuse and approval boundaries. Minor uncertainties belong in the combined review; if deferred, retain them as unresolved rather than fabricating expected behavior.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

@@ -8,6 +8,8 @@ The kit contains **37 focused skills and 37 agent roles**, platform adapters and
 
 ## What it does
 
+- Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.
+
 - Uses qa-architect as the full-stack entry point, with focused stack discovery, functional architecture, security, accessibility, resilience, data quality and solution design specialists. Existing qa-orchestrate remains available for QA stages.
 - Assesses the existing architecture first, prioritizes compatible improvements and asks for project strategy only when it affects the decision. Redesign needs an evidence-backed cost/risk justification and a smaller alternative.
 

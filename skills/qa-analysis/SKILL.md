@@ -16,3 +16,5 @@ When analyzing pasted/exported monitoring or load results read `references/EVIDE
 For native framework results read `references/NATIVE-EXECUTION.md`: analyze native-runs/ separately from manual runs/, retain actual CLI/report provenance and first attempts, and link requirements/components without inventing flow IDs or manual eligibility.
 
 Reject contradictory run/attempt summaries rather than trust a green exit code. Preserve all failure evidence, first attempt, retry history, sample denominators and missing observations. Compare baselines only at matching workload/revision/environment or label confounders.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

@@ -13,4 +13,6 @@ Official Playwright Test Agents are a separate required setup component. Verify 
 
 **Handoff outcome:** Return observed assertions, trace/report references, first failure and browser ownership; distinguish captured interaction from business success. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
+
 Workspace skill path: `.agents/skills/qa-playwright/SKILL.md`. Package resources: `.qa-agent/`.

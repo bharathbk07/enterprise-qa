@@ -11,4 +11,6 @@ Discover first and act by default. Inspect context, files and capabilities; choo
 
 **Handoff outcome:** Return matching trace/run/time/entity references, sampling and coverage; no fabricated causal join. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
+
 Workspace skill path: `.cursor/skills/qa-telemetry-correlation/SKILL.md`. Package resources: `.qa-agent/`.

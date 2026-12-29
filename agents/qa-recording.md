@@ -12,3 +12,5 @@ Flow handoffs preserve user-supplied/confirmed names and screenshot step IDs. qa
 Discover first and act by default. Inspect context, files and capabilities; choose reversible defaults and report assumptions. Do not ask about discoverable facts, routine steps or unchanged authorization. Return genuinely blocking decisions to the coordinator, which asks one consolidated question only when necessary; continue all safe independent work.
 
 **Handoff outcome:** Return session metadata, observed steps, capture gaps and privacy mode; never call browser closure a completed flow. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
+
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.

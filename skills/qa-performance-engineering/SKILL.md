@@ -12,3 +12,7 @@ Use qa-telemetry-correlation for run↔logs/traces/metrics alignment, qa-bottlen
 Route selected JMeter operations to qa-jmeter and AppDynamics/Datadog evidence to their matching specialists. On access failures or pasted evidence read `references/EVIDENCE.md`; retain scope/completeness through correlation. Require threshold/abort implementation mapping and profile-bound readiness before execution, without claiming the local check enforces runtime controls.
 
 For profile-bound readiness record fields read `references/RECORDS.md`.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For multi-stage or resumable requests use `scripts/agent_workflow.py` with an explicit selected intent and discovered context. Read the coordinator guidance at package root `docs/AGENT-COORDINATION.md`. Review its next actions before delegation; execute only authorized effects, record each actual handoff, and continue ready independent stages. Never turn the planner output into a blanket approval or mandatory questionnaire. Single-step requests do not need a ledger.

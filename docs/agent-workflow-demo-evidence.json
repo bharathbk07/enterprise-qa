@@ -1,0 +1,27 @@
+{
+  "synthetic_fixture": true,
+  "baseline_revision": "fb525da0308d723100f5c03844b887593724e4e9476209635c9260fe5ccf8151",
+  "retest_revision": "271320e29ccc4eccfaef696b383c663a9ac40089d256ad080990e6dd54eeb867",
+  "baseline": {
+    "passed": 1,
+    "failed": 1,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "retest": {
+    "passed": 2,
+    "failed": 0,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "baseline_preserved": true,
+  "reports": [
+    "baseline/report.html",
+    "retest/report.html"
+  ],
+  "source_records": [
+    "baseline/native-run.json",
+    "retest/native-run.json"
+  ],
+  "no_network_or_production": true
+}

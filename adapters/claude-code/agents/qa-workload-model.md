@@ -11,4 +11,6 @@ Discover first and act by default. Inspect context, files and capabilities; choo
 
 **Handoff outcome:** Return written assumptions, user/arrival-rate model, units, pacing/think-time calculations and justified thresholds; identify unknown inputs. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
+Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
+
 Workspace skill path: `.claude/skills/qa-workload-model/SKILL.md`. Package resources: `.qa-agent/`.

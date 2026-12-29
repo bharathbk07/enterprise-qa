@@ -12,3 +12,5 @@ Discover meta-tool actions/schema on demand when available; classify the discove
 Browser-based scenarios must use dedicated browsers spawned by the approved QA/load runner. Never substitute an IDE/app integrated browser or attach a shared personal session. Protocol-only scenarios and result reads need no browser. Verify the chosen runner capability before browser-based execution.
 
 For official product-specific setup and query/export handoffs read `references/CONNECTOR.md`. On missing capabilities, connection failure or pasted results read `references/EVIDENCE.md`; follow MCP → permitted official API/export → scoped user query and pasted results. Preserve permission boundaries and label user-supplied evidence.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

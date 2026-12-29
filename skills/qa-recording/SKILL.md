@@ -13,3 +13,5 @@ When the final window closes or recording is explicitly stopped, return recordin
 Retain any user-supplied flow name/objective with the recording handoff. If absent, let qa-knowledge suggest names from clarified actions or ask the user to enter a name; a recording ID is not a confirmed business name. Pass recording ID, ordered step IDs, screenshot paths/errors, privacy choice and naming status directly to the combined review for the illustrated flow document. Never imply that recording alone creates the final named business document.
 
 Confirm privacy mode and whether screenshots are permitted once. Masked route/key aliases are intentionally not original URLs/keys. Explicit screenshot omission blocks illustrated flow completion; never silently manufacture an image. Headless modal dismissal is not business acceptance.
+
+For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.

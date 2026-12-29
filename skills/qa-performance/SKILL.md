@@ -6,7 +6,7 @@ license: MIT
 
 # qa-performance
 
-Read `references/CONTRACT.md`. Preserve existing k6/JMeter/NeoLoad conventions; ask tool choice when none exists or selection is ambiguous. Derive workload from selected business/API flows and evidence; parameterize auth via environment/secret references, correlate dynamic tokens/IDs, avoid record-and-replay with stale values. Account for role/data variation, think time, checks and data ownership.
+Read `references/CONTRACT.md`. Preserve existing k6/JMeter/NeoLoad conventions; discover the existing runner and use it; if no runner exists, propose a compatible draft and ask only for consequential framework choice or installation. Derive workload from selected business/API flows and evidence; parameterize auth via environment/secret references, correlate dynamic tokens/IDs, avoid record-and-replay with stale values. Account for role/data variation, think time, checks and data ownership.
 For script creation ask only necessary missing design inputs. Before any execution ask missing target/environment, VUs or arrival/request rate, stages/duration, request mix, warmup, thresholds (latency percentiles, error rate, throughput), resource limits, abort criteria and permitted side effects. Present and confirm complete run profile, storing approval timestamp/profile hash. Script generation is not run approval. Run only within approved limits, stop on configured abort conditions. Write scripts plus run instructions and preserve raw results; hand to qa-analysis.
 
 Full engineering work routes to qa-performance-engineering; NeoLoad tool operations route to qa-mcp-neoload. When applying engineering run profiles also read `references/ENGINEERING.md`.
@@ -16,3 +16,5 @@ Delegate selected JMeter plan/CLI/JTL work to qa-jmeter; keep tool selection and
 For profile-bound readiness record fields read `references/RECORDS.md`.
 
 Build structured thresholds and abort criteria with metric, unit, operator, nonnegative value and source. Run engineering_checks.py profile and readiness; reject empty or malformed criteria and verify actual runner stop behavior before approval. Never infer enforcement from passing structural validation.
+
+If JMeter is selected, route read inspection/workload/results and native-authorized mutations through qa-jmeter; reuse its established session. Do not force a new setup, browser recording, or additional intake for a local script review.

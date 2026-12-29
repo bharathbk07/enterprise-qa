@@ -1,7 +1,7 @@
 name: Verify Enterprise QA
 on:
   push:
-    branches: [main, 'improvement/**']
+    branches: [main, 'improvement/**', 'feature/**']
   pull_request:
   workflow_dispatch:
 permissions:

@@ -1,0 +1,7 @@
+{
+  "operations": [
+    {"tool": "validate_plan", "arguments": {"plan_file": "authorized-fixture.jmx"}},
+    {"tool": "trace_variable_dependencies", "arguments": {"plan_file": "authorized-fixture.jmx"}},
+    {"tool": "calculate_workload", "arguments": {"iteration_seconds": 2, "think_seconds": 1, "pacing_seconds": 2, "pacing_mode": "post_delay", "target_per_second": 10, "transactions_per_iteration": 1, "duration_seconds": 60}}
+  ]
+}

@@ -17,7 +17,7 @@ The kit contains **37 focused skills and 37 agent roles**, platform adapters and
 - Designs at least 20 meaningful manual cases per flow where business rules support them, executes selected cases and preserves evidence. Missing rules remain unresolved rather than invented.
 - Inspects an existing automation framework, including feature files, data wiring and pipelines. Automation updates require two distinct current-version manual executions per flow or an explicit scoped override.
 - Supports performance engineering, workload modeling, telemetry correlation, bottleneck analysis, evidence-based RCA, reviewable fix proposals and approved implementation/retesting.
-- Provides separate Splunk, Dynatrace, AppDynamics, Datadog, NeoLoad, Jira and Confluence specialists plus a dedicated JMeter skill/agent and documented MCP setup templates. Templates do not establish live connections.
+- Provides separate Splunk, Dynatrace, AppDynamics, Datadog, NeoLoad, Jira and Confluence specialists plus a dedicated JMeter skill/agent. The local [JMeter MCP read adapter](docs/JMETER-MCP.md) has real native GUI v0.16.0 qualification; vendor templates do not establish live connections.
 
 ## Platform support
 
@@ -96,7 +96,7 @@ The browser tests launch Chromium against a loopback-only fixture. Environments 
 
 - [Getting started](docs/GETTING-STARTED.md), [installation and updates](docs/INSTALLATION.md), [official Playwright agents](docs/PLAYWRIGHT-AGENTS.md), [recorder](docs/RECORDER.md)
 - [Flow documents](docs/FLOW-DOCUMENT.md), [fewer-question interaction](docs/INTERACTION.md), [data model](contracts/DATA-MODEL.md)
-- [Full-stack architect](docs/FULLSTACK-ARCHITECT.md), [architecture](docs/ARCHITECTURE.md), [engineering rules](contracts/ENGINEERING.md), [MCP setup](integrations/SETUP.md), [evidence fallback](contracts/EVIDENCE.md), [native execution](contracts/NATIVE-EXECUTION.md), [JMeter](docs/JMETER.md)
+- [Full-stack architect](docs/FULLSTACK-ARCHITECT.md), [architecture](docs/ARCHITECTURE.md), [engineering rules](contracts/ENGINEERING.md), [MCP setup](integrations/SETUP.md), [evidence fallback](contracts/EVIDENCE.md), [native execution](contracts/NATIVE-EXECUTION.md), [JMeter](docs/JMETER.md), [JMeter MCP integration](docs/JMETER-MCP.md)
 - [Gap review](docs/GAP-REVIEW.md), [verification](verification.md), [changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md), [security reporting](SECURITY.md), [support](SUPPORT.md), [community conduct](CODE_OF_CONDUCT.md)
 

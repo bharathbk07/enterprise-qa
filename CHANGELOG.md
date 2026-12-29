@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — development candidate
+
+- Integrated the existing JMeter MCP using native-host discovery first and an optional bounded local read-only adapter with one native pairing, no GUI token and no competing test engine.
+- Exact v0.16.0 JAR qualified on Apple Silicon GUI with nine read operations, local CLI pass/fail evidence, explicit parent/HTTP denominators and unchanged live tree.
+- Added protocol fixture tests, real developer smoke harness, usage and captured synthetic evidence. Native mutations and load execution remain in existing JMeter tools and approval workflow.
+
 ## 0.3.3 — 2026-12-29
 
 - Strengthened all 37 role handoff instructions and focused skills; introduced a shared local evidence-linked handoff checker.

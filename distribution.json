@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "package_version": "0.3.3",
+  "package_version": "0.4.0",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -20,7 +20,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "3b019fd160d95088c10c969323f87fbe703902c6ecd1d99f6924443a77e9da09"
+      "sha256": "a803fba6624f17375ee83212f38665fab2a2cbe24f78dc8b1385e454e8ee5531"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -36,7 +36,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "bbd690b4b8408dd321544e571a978d02e3e8d385ff66efc5c9e84ab168c1b655"
+      "sha256": "d7fe8381c17e8f9472abd843ed370535597ec3c93d09ea03979a9afebf44b4dc"
     },
     {
       "path": "SECURITY.md",
@@ -520,7 +520,7 @@
     },
     {
       "path": "agent-manifest.json",
-      "sha256": "59b958440f8fe85c8bb10d54cdb39fcfd6329a47861bef68a90ff11b73c48c48"
+      "sha256": "fcbea9413607fb425f8974c52e486b92458daa1d3e60118dbbc10d3422f61127"
     },
     {
       "path": "agents/LICENSE",
@@ -783,8 +783,12 @@
       "sha256": "33d1a207c6410dc8698462181c39ab244bde52c1a414037881edf90cd2b65117"
     },
     {
+      "path": "docs/JMETER-MCP.md",
+      "sha256": "9630c946ca458b909018b25ebc407a3051b81f5871156c97559be547b5758f8b"
+    },
+    {
       "path": "docs/JMETER.md",
-      "sha256": "d0379bdd67edb111b055d6b1dd66c83d3ce6ebdbe944f1eac5f68b3b662e2eb0"
+      "sha256": "d46e4040d9705585033fa7874c0840553e63bb7712205530d0988c0abecbedf0"
     },
     {
       "path": "docs/MAINTAINING.md",
@@ -811,8 +815,20 @@
       "sha256": "af1d2a009c4616a33d438e55c9751dbe4736625894285020484f46471d444939"
     },
     {
+      "path": "docs/jmeter-mcp-v04-evidence.json",
+      "sha256": "1720e87b54eb4a4219f26d9c66c1f0339d585426353a138112258cdeb131497d"
+    },
+    {
       "path": "docs/qa-gap-review.canvas.tsx",
       "sha256": "f008c174831fb34287aaf669a9cded338ea95215b5f0de03a4e5c6963fac3d02"
+    },
+    {
+      "path": "examples/jmeter-mcp-read.json",
+      "sha256": "39415ea0371f3e82f5a64fe9385b10a308ae6e846d5d7341c7c84c9679235fda"
+    },
+    {
+      "path": "examples/jmeter_mcp_smoke.py",
+      "sha256": "2470e82b6ec523f8fea2da381a8cd1427bff4a5506b65b542079fa996ee299d0"
     },
     {
       "path": "integrations/APPDYNAMICS.md",
@@ -840,7 +856,7 @@
     },
     {
       "path": "integrations/catalog.json",
-      "sha256": "c47673261eb694a67f9c9b5a9252c498859b57a1354305d8c0326dccccc4ea80"
+      "sha256": "e46ea5832d1ff70952439aea9dea7d47735656aab5f97beb4cd36af85b0aa87c"
     },
     {
       "path": "integrations/templates/claude-code.mcp.example.json",
@@ -931,6 +947,10 @@
       "sha256": "3b53973c8a3d02d87b93539b68e75fa3ff4b982feb87fde204f785fcdb9afcf6"
     },
     {
+      "path": "scripts/jmeter_mcp.py",
+      "sha256": "6996713955b8b9833fd32e8a43128d0344927f8b96c64419e542288631b77c8f"
+    },
+    {
       "path": "scripts/native_run_checks.py",
       "sha256": "5fb617911e8ad7bd413610d0c90d8f55f2c7971bb9138370fc8794f7f9cb6c4c"
     },
@@ -944,7 +964,7 @@
     },
     {
       "path": "scripts/sync_package.py",
-      "sha256": "3670cdcf2b653ccc152b3a93ab8d6eb26de3af8ca0dabaa3bb46f701d507ff52"
+      "sha256": "d39b3520ce243af511b19e7de923ff0bead3f348bcb725670dd5d4a799faebaf"
     },
     {
       "path": "scripts/test_architecture.py",
@@ -975,6 +995,10 @@
       "sha256": "8073d75957c93b4d487aeebfd77580aecfc6e9c371f6f5952874a956fe0d75d7"
     },
     {
+      "path": "scripts/test_jmeter_mcp.py",
+      "sha256": "ab29e78adcc158c8492162b1c9f40c98e7721ca21ff7730be23b27777feb322d"
+    },
+    {
       "path": "scripts/test_native_execution.py",
       "sha256": "e321ff12d88ab4ac29802aebda0c2ffe0165f2967fcd28a3854ed169a2d38e4a"
     },
@@ -996,7 +1020,7 @@
     },
     {
       "path": "skill-definition.json",
-      "sha256": "76d25d0f93196985e89a47b6f84b0ac225bc2ce150773011b6e8de540a0e06be"
+      "sha256": "8088f38404cb344dce2bd310fc9d7c03f55d3c6ce3c18cb7b9577975db631bfa"
     },
     {
       "path": "skills/qa-accessibility/LICENSE",
@@ -1308,7 +1332,7 @@
     },
     {
       "path": "skills/qa-jmeter/SKILL.md",
-      "sha256": "33c9100fc77d733cd24d41a9eb8d52f15ef4764df18acc6bcc9e1fad2f63ae4b"
+      "sha256": "57546fc56c404b0de1843d391eef967a7e20922abe47c9dad0f8af11a7d9b08d"
     },
     {
       "path": "skills/qa-jmeter/references/CONTRACT.md",
@@ -1327,8 +1351,12 @@
       "sha256": "33d1a207c6410dc8698462181c39ab244bde52c1a414037881edf90cd2b65117"
     },
     {
+      "path": "skills/qa-jmeter/references/JMETER-MCP.md",
+      "sha256": "3a30c9f374d550f0b8e2d8a233da38a556c943d67e324553f5a8cb072a5b7e29"
+    },
+    {
       "path": "skills/qa-jmeter/references/JMETER.md",
-      "sha256": "d0379bdd67edb111b055d6b1dd66c83d3ce6ebdbe944f1eac5f68b3b662e2eb0"
+      "sha256": "d46e4040d9705585033fa7874c0840553e63bb7712205530d0988c0abecbedf0"
     },
     {
       "path": "skills/qa-jmeter/references/RECORDS.md",
@@ -1672,7 +1700,7 @@
     },
     {
       "path": "skills/qa-performance/SKILL.md",
-      "sha256": "6e94ab32e26eddc2e9541927256c3791e60309737508d14a428c0d1663f04740"
+      "sha256": "dc74d0e0b48b4ebe853e43f87bc8adaf291f9262ff6a8de2ab6f97a3d8772951"
     },
     {
       "path": "skills/qa-performance/references/CONTRACT.md",
@@ -1876,7 +1904,7 @@
     },
     {
       "path": "skills/qa-setup/SKILL.md",
-      "sha256": "1eb569d5dea397662ba06d1f8245dec0ad7430f2b89ced082128b8c6c0c3ab02"
+      "sha256": "7e2feb5ed0fb6c903ed27aaf29f8288ae6f379774253169574ceb7f674a4a002"
     },
     {
       "path": "skills/qa-setup/references/APPDYNAMICS.md",
@@ -1911,8 +1939,12 @@
       "sha256": "33d1a207c6410dc8698462181c39ab244bde52c1a414037881edf90cd2b65117"
     },
     {
+      "path": "skills/qa-setup/references/JMETER-MCP.md",
+      "sha256": "3a30c9f374d550f0b8e2d8a233da38a556c943d67e324553f5a8cb072a5b7e29"
+    },
+    {
       "path": "skills/qa-setup/references/JMETER.md",
-      "sha256": "d0379bdd67edb111b055d6b1dd66c83d3ce6ebdbe944f1eac5f68b3b662e2eb0"
+      "sha256": "d46e4040d9705585033fa7874c0840553e63bb7712205530d0988c0abecbedf0"
     },
     {
       "path": "skills/qa-setup/references/NEOLOAD.md",
@@ -2096,7 +2128,7 @@
     },
     {
       "path": "verification.md",
-      "sha256": "116ab3d9f19b6837de1d019ae828b94a33209c9e10075cbcd2a0159228e390e7"
+      "sha256": "c62f74154336c6a41c2454770108a4cb86f39741a433bf5d4de911e6ce01d2a9"
     }
   ]
 }

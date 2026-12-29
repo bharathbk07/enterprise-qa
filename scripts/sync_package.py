@@ -34,6 +34,10 @@ def sync():
     for product in ('splunk','dynatrace','appdynamics','datadog','neoload'):
         (ROOT/f'skills/qa-mcp-{product}/references/CONNECTOR.md').write_text((ROOT/f'integrations/{product.upper()}.md').read_text())
     (ROOT/'skills/qa-jmeter/references/JMETER.md').write_text((ROOT/'docs/JMETER.md').read_text())
+    # The copied guide references example and verification paths in the package root.
+    mcp_doc=(ROOT/'docs/JMETER-MCP.md').read_text()
+    for name in ('qa-jmeter','qa-setup'):
+        (ROOT/f'skills/{name}/references/JMETER-MCP.md').write_text(mcp_doc.replace('[example request](../examples/jmeter-mcp-read.json)','example request at package root `examples/jmeter-mcp-read.json`').replace('[smoke fixture](../examples/jmeter_mcp_smoke.py)','smoke fixture at package root `examples/jmeter_mcp_smoke.py`').replace('[qualification evidence](jmeter-mcp-v04-evidence.json)','qualification evidence at package root `docs/jmeter-mcp-v04-evidence.json`').replace('[verification](../verification.md)','`verification.md` in the package root'))
     (ROOT/'skills/qa-recording/references/RECORDER.md').write_text((ROOT/'docs/RECORDER.md').read_text())
     (ROOT/'skills/qa-knowledge/references/FLOW-DOCUMENT.md').write_text((ROOT/'docs/FLOW-DOCUMENT.md').read_text())
     setup=(ROOT/'integrations/SETUP.md').read_text().replace('../docs/JMETER.md','JMETER.md').replace('../contracts/EVIDENCE.md','EVIDENCE.md')
@@ -54,11 +58,12 @@ def sync():
     for skill in catalog['skills']:
         base=(ROOT/skill['path']).parent;files.add(base/'SKILL.md');files.add(base/'LICENSE');files.update((base/'references').glob('*.md'))
     files.update(ROOT/a['prompt'] for a in manifest['agents'])
+    files.update(ROOT/'examples'/p for p in ('jmeter_mcp_smoke.py','jmeter-mcp-read.json'))
     files.add(ROOT/'agents/LICENSE')
     files.update((ROOT/'.github').glob('*.md'));files.update((ROOT/'.github/ISSUE_TEMPLATE').glob('*.yml'))
     for directory,patterns in [('contracts',['*.md','*.json']),('docs',['*.md','*.json','*.html','*.canvas.tsx']),('integrations',['*.md','*.json']),('integrations/templates',['*.json','*.toml'])]:
         for pattern in patterns:files.update((ROOT/directory).glob(pattern))
-    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py']:
+    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py','jmeter_mcp.py','test_jmeter_mcp.py']:
         path=ROOT/'scripts'/p
         if path.exists():files.add(path)
     for platform in ('codex','antigravity','chatgpt-portable'):files.add(ROOT/'adapters'/platform/'instructions.md')

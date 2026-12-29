@@ -131,3 +131,12 @@ npm --prefix recorder test
 python scripts/doctor.py
 git diff --check
 ```
+
+
+# v0.4.0 candidate — JMeter MCP native integration
+
+On Apple Silicon macOS the optional adapter connected to a disposable stock JMeter 5.6.3 / Java 21 GUI using the exact public v0.16.0 outer JAR SHA-256 9e061253f705189373008582ec6416328c8a5ec84f61edb5f8a218f8e4e11147. One native pairing without bearer token, 85 advertised tools, nine selected read operations, identical atomic GUI snapshots before/after, and successful session deletion. Two one-user, one-iteration CLI runs against an owned loopback fixture made exactly two HTTP requests; no read operation generated target traffic. Good HTTP sample passed; bad HTTP-200 response assertion failed. Each SLA used one parent transaction only and each HTTP analysis excluded the parent. Error SLA passed/failed correctly. Workload: five-second estimated cycle, target 10 TPS, 50 estimated users, 600 target transactions in 60 seconds. These are synthetic correctness cases, not measured capacity. Exact synthetic summary: docs/jmeter-mcp-v04-evidence.json; reproducible POSIX fixture: examples/jmeter_mcp_smoke.py.
+
+Six new Python local transport fixtures cover one native session, no bearer header, rejection of mutations before pairing, dynamic read hint, partial evidence, pairing denial, redirect, wrong mode/instance, path restriction and response ID/SSE framing. They do not simulate all native server behaviors. The real qualification uses the actual release JAR and the existing guarded native fixture from Bharath's JMeter MCP source; no active JMeter, IDE or application settings modified. No production load or vendor tenant queried. Native authoring/execution are routed to the existing MCP host and must retain the real approval gates; this adapter deliberately does not issue mutation or load calls. Non-Mac physical GUI pairing and advanced standalone mode were not exercised in this qualification.
+
+Full v0.4 local regression: 91 Python tests and 9 Chromium tests passed, no skips/failures. Package validation covers 37 skills/roles and 532 owned files. The GitHub three-platform workflow is separate qualification.

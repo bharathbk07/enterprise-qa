@@ -20,3 +20,5 @@ Include AppDynamics and Datadog in selected-product discovery; reuse confirmed m
 qa-architect is the full-stack entry point; qa-orchestrate remains the QA-stage entry. Install only the requested platform definitions, verify specialist discovery and preserve existing workspace setup. Architecture roles do not authorize installation of scanners, cloud resources or test targets.
 
 Use package integrity and local doctor checks before requesting installs. Distinguish file generation, client discovery, MCP initialize/tools-list and a bounded real smoke call; do not claim one proves the next. Never print secrets or auto-configure an unreviewed remote endpoint.
+
+For an existing JMeter MCP endpoint, read `references/JMETER-MCP.md`. Use already-paired native MCP discovery when available; otherwise the local read adapter has one session, no token in GUI mode, and no configuration writes. Existing CLI or file analysis proceeds when the MCP is unavailable.

@@ -171,7 +171,11 @@
       "source": "https://jmeter.apache.org/usermanual/get-started.html",
       "verified_documentation_date": "2026-10-17",
       "mcp_server_assumed": false,
-      "live_execution_tested": false
+      "live_execution_tested": false,
+      "mcp_reference": "docs/JMETER-MCP.md",
+      "mcp_reader": "scripts/jmeter_mcp.py",
+      "mcp_qualification": "exact-v0.16.0-embedded-gui-apple-silicon-loopback-fixtures",
+      "local_native_cli_fixture_tested": true
     }
   ]
 }

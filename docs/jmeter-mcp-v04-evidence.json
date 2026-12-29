@@ -1,0 +1,120 @@
+{
+  "artifact_sha256": "9e061253f705189373008582ec6416328c8a5ec84f61edb5f8a218f8e4e11147",
+  "mode": "embedded-gui",
+  "tools": 85,
+  "operations": [
+    "get_tree_state",
+    "validate_plan",
+    "trace_variable_dependencies",
+    "calculate_workload",
+    "analyze_jtl",
+    "analyze_jtl",
+    "validate_sla",
+    "validate_sla",
+    "get_tree_state"
+  ],
+  "unchanged_gui": true,
+  "loopback_requests": 2,
+  "paired_without_token": true,
+  "session_closed": true,
+  "http_samples_only": true,
+  "sla_parent_transactions_only": true,
+  "good_jtl": {
+    "samples": 1,
+    "errors": 0,
+    "errorPct": 0.0,
+    "averageMs": 14.0,
+    "p50Ms": 14,
+    "p90Ms": 14,
+    "p95Ms": 14,
+    "p99Ms": 14,
+    "maxMs": 14,
+    "samplesPerSecond": 21.73913043478261,
+    "observedSpanMs": 46,
+    "percentileMethod": "nearest_rank",
+    "timestampConvention": "epoch_ms_sample_start",
+    "rateBasis": "first sample start to last sample end; no ramp exclusion unless input is filtered",
+    "population": "all included sample rows; transaction parents and HTTP samples may coexist. Exclude explicit labels to isolate a population.",
+    "labels": [
+      {
+        "samples": 1,
+        "errors": 0,
+        "errorPct": 0.0,
+        "averageMs": 14.0,
+        "p50Ms": 14,
+        "p90Ms": 14,
+        "p95Ms": 14,
+        "p99Ms": 14,
+        "maxMs": 14,
+        "samplesPerSecond": 21.73913043478261,
+        "label": "HTTP_Health"
+      }
+    ]
+  },
+  "bad_jtl": {
+    "samples": 1,
+    "errors": 1,
+    "errorPct": 100.0,
+    "averageMs": 13.0,
+    "p50Ms": 13,
+    "p90Ms": 13,
+    "p95Ms": 13,
+    "p99Ms": 13,
+    "maxMs": 13,
+    "samplesPerSecond": 22.22222222222222,
+    "observedSpanMs": 45,
+    "percentileMethod": "nearest_rank",
+    "timestampConvention": "epoch_ms_sample_start",
+    "rateBasis": "first sample start to last sample end; no ramp exclusion unless input is filtered",
+    "population": "all included sample rows; transaction parents and HTTP samples may coexist. Exclude explicit labels to isolate a population.",
+    "labels": [
+      {
+        "samples": 1,
+        "errors": 1,
+        "errorPct": 100.0,
+        "averageMs": 13.0,
+        "p50Ms": 13,
+        "p90Ms": 13,
+        "p95Ms": 13,
+        "p99Ms": 13,
+        "maxMs": 13,
+        "samplesPerSecond": 22.22222222222222,
+        "label": "HTTP_Health"
+      }
+    ]
+  },
+  "good_sla": {
+    "checks": [
+      {
+        "metric": "errorPct",
+        "threshold": 0.0,
+        "observed": 0.0,
+        "passed": true
+      }
+    ],
+    "status": "pass",
+    "minimumSamples": 1,
+    "samples": 1
+  },
+  "bad_sla": {
+    "checks": [
+      {
+        "metric": "errorPct",
+        "threshold": 0.0,
+        "observed": 100.0,
+        "passed": false
+      }
+    ],
+    "status": "fail",
+    "minimumSamples": 1,
+    "samples": 1
+  },
+  "workload": {
+    "cycleSeconds": 5.0,
+    "estimatedUsers": 50,
+    "estimatedRate": 10.0,
+    "targetVolume": 600.0,
+    "estimatedSteadyVolume": 600.0,
+    "assumption": "Closed steady-state estimate; input execution excludes added think/delay. Ramp, variance, stalls and generator capacity require pilot measurement."
+  }
+}

@@ -9,8 +9,10 @@ Browser work requires a dedicated QA-owned spawned browser; integrated IDE/app b
 
 Flow handoffs preserve user-supplied/confirmed names and screenshot step IDs. qa-knowledge owns name suggestions/custom-name clarification and the final manual flow document with actual screenshots embedded per step; missing images remain explicit evidence gaps.
 
-Clarification is summary-first: reuse confirmed application/workspace preferences, combine minor uncertainties in one review, and ask further guided questions only for essential ambiguity or required approval. Never ask one question per recorded step by default.
+Discover first and act by default. Inspect context, files and capabilities; choose reversible defaults and report assumptions. Do not ask about discoverable facts, routine steps or unchanged authorization. Return genuinely blocking decisions to the coordinator, which asks one consolidated question only when necessary; continue all safe independent work.
 
 For application/work continuity, use the knowledge mode: update the existing matched note or create a distinct useful work note, with no recording/screenshot prerequisite. Save only reusable, sourced, redacted context; skip redundant notes and do not repeat answered questions.
+
+**Handoff outcome:** Return changed durable facts with provenance, conflicting rules and next work identity; no duplicate per-request note. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
 Workspace skill path: `.claude/skills/qa-knowledge/SKILL.md`. Package resources: `.qa-agent/`.

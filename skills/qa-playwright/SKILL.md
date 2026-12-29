@@ -13,3 +13,5 @@ Do not equate MCP-driven automation with passive human recording. Use qa-recordi
 Record browser launch mode, session/run identity and available ownership evidence with execution artifacts. Reuse only this session’s tabs/windows. Retained QA application profiles require storage consent and a newly spawned process on resume; never use a personal browser profile. Close only the owned session.
 
 Setup includes the official Playwright planner/generator/healer, distinct from qa-browser. Read `references/PLAYWRIGHT-AGENTS.md` when initializing or verifying their MCP/host readiness. Verify dedicated-browser ownership before use; registration alone is not browser acceptance.
+
+Check modal disposition and actual post-action assertion before counting a success. In headless execution dismiss unapproved confirmations; accept only an explicitly authorized expected action. Never attach to unrelated browser sessions.

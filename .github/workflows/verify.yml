@@ -1,0 +1,51 @@
+name: Verify Enterprise QA
+on:
+  push:
+    branches: [main, 'improvement/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Preserve LF checkout for package checksums
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: recorder/package-lock.json
+      - run: python scripts/validate.py
+      - run: npm --prefix recorder ci --ignore-scripts --no-audit --no-fund
+      - name: Install Chromium on Linux
+        if: runner.os == 'Linux'
+        working-directory: recorder
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Install Chromium on macOS/Windows
+        if: runner.os != 'Linux'
+        working-directory: recorder
+        run: npx --no-install playwright install chromium
+      - run: npm --prefix recorder run build
+      - name: Run Python tests (no silent skips)
+        run: python -c "import sys,unittest; r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('scripts',pattern='test_*.py')); sys.exit(0 if r.wasSuccessful() and not r.skipped else 1)"
+      - run: npm --prefix recorder test
+      - run: python scripts/doctor.py
+      - run: git diff --exit-code

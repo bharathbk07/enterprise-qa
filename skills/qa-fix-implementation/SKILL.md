@@ -12,3 +12,5 @@ Apply the smallest approved local patch, preserve unrelated user changes and fol
 For record fields and content-bound approval preflight, read `references/RECORDS.md`.
 
 When an approved patch changes business-flow automation, read `references/AUTOMATION.md` before applying it. Native suite execution alone does not satisfy that manual prerequisite.
+
+Use the actual unchanged approved proposal digest and scope, recheck revision and rollback, run the requested regression, return changed paths and evidence. A valid local checker does not grant authorization or intercept native host tools.

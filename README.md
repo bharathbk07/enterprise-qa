@@ -12,7 +12,7 @@ The kit contains **37 focused skills and 37 agent roles**, platform adapters and
 - Assesses the existing architecture first, prioritizes compatible improvements and asks for project strategy only when it affects the decision. Redesign needs an evidence-backed cost/risk justification and a smaller alternative.
 
 - Records human demonstrations in dedicated spawned Chromium browsers, including step screenshots, console errors and bounded API/file evidence.
-- Reviews a suggested flow name, inferred steps, completion status and minor uncertainties in one question. Further questions are reserved for essential gaps or required approvals; confirmed application/workspace preferences are reused.
+- Reviews a suggested flow name, inferred steps, completion status and minor uncertainties in one question. Agents discover context first, reuse confirmed application/workspace preferences, and proceed with safe reversible assumptions. Only genuinely blocking decisions or required action approvals reach the user; specialists return blockers to one coordinator.
 - Maintains one application knowledge document and versioned manual flow documents with actual screenshots embedded per step. Ongoing work can reuse a compact note across sessions; distinct work gets a separate note only when useful, with no compulsory per-request diary.
 - Designs at least 20 meaningful manual cases per flow where business rules support them, executes selected cases and preserves evidence. Missing rules remain unresolved rather than invented.
 - Inspects an existing automation framework, including feature files, data wiring and pipelines. Automation updates require two distinct current-version manual executions per flow or an explicit scoped override.
@@ -24,6 +24,8 @@ The kit contains **37 focused skills and 37 agent roles**, platform adapters and
 Native skill/agent adapters are provided for Cursor, Claude Code and VS Code GitHub Copilot. Codex and Google Antigravity use discoverable skills with portable role instructions; ChatGPT can analyze uploaded artifacts and provide local recording commands when it lacks local execution access. Available tools and native discovery depend on the client/version. Cross-platform/client acceptance remains incomplete; see [installation](docs/INSTALLATION.md) and [verification](verification.md).
 
 ## Quick start
+
+**Start with a read-only readiness check:** `python3 scripts/doctor.py`. It distinguishes missing tools, recorder build/browser availability and unverified MCP/client discovery; it never installs components.
 
 Prerequisites: Git, Python 3.11+, Node.js 22+, npm and an approved application/test environment. Chromium and recorder dependencies are needed for browser recording, not merely for reading the skills.
 
@@ -75,10 +77,13 @@ Application artifacts belong in the tested workspace under `qa/<application-id>/
 
 ## Development and verification
 
+Use the [role handoff contract](contracts/WORKFLOW-HANDOFF.md) to keep selected stages, evidence and blockers consistent. The local handoff checker is not an execution engine or a host permission boundary. The repository CI runs the source, Python and real Chromium regression suites on macOS, Windows and Linux. CI status is reported separately from local verification.
+
 After preparing recorder dependencies, run from the repository root:
 
 ```sh
 python3 scripts/validate.py
+python3 scripts/doctor.py
 # For a real assessment artifact: python3 scripts/architecture_checks.py --record quality-plan.json
 npm --prefix recorder run build
 python3 -m unittest discover -s scripts -p 'test_*.py'

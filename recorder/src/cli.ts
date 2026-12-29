@@ -9,7 +9,7 @@ import { startRecording } from './recorder.js';
 import type { Policy } from './privacy.js';
 async function main(){
  const command=process.argv[2];
- const {values}=parseArgs({args:process.argv.slice(3),options:{workspace:{type:'string'},app:{type:'string'},url:{type:'string'},privacy:{type:'string'},resume:{type:'string'},'persist-session':{type:'boolean'},'private-selector':{type:'string',multiple:true},headless:{type:'boolean'},recordings:{type:'string'},confirm:{type:'boolean'},help:{type:'boolean'}}});
+ const {values}=parseArgs({args:process.argv.slice(3),options:{workspace:{type:'string'},app:{type:'string'},url:{type:'string'},privacy:{type:'string'},resume:{type:'string'},'persist-session':{type:'boolean'},'private-selector':{type:'string',multiple:true},'no-screenshots':{type:'boolean'},headless:{type:'boolean'},recordings:{type:'string'},confirm:{type:'boolean'},help:{type:'boolean'}}});
  if(values.help||!command){console.log('Commands: doctor | record --workspace PATH --app SLUG --url URL [--privacy mask|plaintext] [--persist-session] [--resume REC-ID] [--private-selector CSS] | cleanup --workspace PATH --app SLUG --recordings REC-ID,REC-ID [--confirm]');return;}
  if(command==='doctor'){
   let browser_present=false;try{await stat(chromium.executablePath());browser_present=true;}catch{}
@@ -34,7 +34,7 @@ async function main(){
  let policy=values.privacy;
  if(!policy){if(!stdin.isTTY)throw Error('Non-interactive use requires explicit --privacy mask|plaintext.');const rl=createInterface({input:stdin,output:stdout});try{policy=(await rl.question('Evidence policy for this session: mask or plaintext? Plaintext retains credentials and API/file contents: ')).trim();}finally{rl.close();}}
  if(policy!=='mask'&&policy!=='plaintext')throw Error('Choose mask or plaintext.');
- const session=await startRecording({workspace:values.workspace,application:values.app,url:values.url,policy:policy as Policy,persist:!!values['persist-session'],resume:values.resume,privateSelectors:values['private-selector'],headless:!!values.headless});
+ const session=await startRecording({workspace:values.workspace,application:values.app,url:values.url,policy:policy as Policy,persist:!!values['persist-session'],resume:values.resume,privateSelectors:values['private-selector'],screenshots:!values['no-screenshots'],headless:!!values.headless});
  console.log(`Recording: ${session.directory}\nPerform your flow. Close every browser window to finish. Ctrl+C stops explicitly.`);
  const interrupt=()=>{void session.stop();};process.once('SIGINT',interrupt);process.once('SIGTERM',interrupt);
  const summary=await session.done;process.off('SIGINT',interrupt);process.off('SIGTERM',interrupt);

@@ -13,7 +13,53 @@ def instant(value):
 def digest(proposal):
     return hashlib.sha256(json.dumps(proposal,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 
-def positive(value):return type(value) in (int,float) and math.isfinite(value) and value>0
+def finite(value):
+    return type(value) is int or (type(value) is float and math.isfinite(value))
+
+def positive(value):return finite(value) and value>0
+
+# Normalized units, not vendor-specific display strings. Extend deliberately with tests.
+METRIC_UNITS = {
+    'p50': {'ms', 's'}, 'p90': {'ms', 's'}, 'p95': {'ms', 's'}, 'p99': {'ms', 's'},
+    'latency': {'ms', 's'}, 'response_time': {'ms', 's'}, 'duration': {'ms', 's'},
+    'ttft': {'ms', 's'}, 'inter_token_latency': {'ms', 's'},
+    'error_rate': {'%', 'ratio'}, 'success_rate': {'%', 'ratio'},
+    'cpu': {'%', 'ratio'}, 'memory_utilization': {'%', 'ratio'},
+    'throughput': {'requests/s', 'transactions/s', 'arrivals/s', 'tokens/s'},
+    'rps': {'requests/s'}, 'tps': {'transactions/s'}, 'goodput': {'requests/s', 'transactions/s', 'tokens/s'},
+    'active_users': {'concurrent-users'}, 'queue_depth': {'count'},
+    'memory': {'bytes', 'KiB', 'MiB', 'GiB'}, 'errors': {'count'},
+}
+SUPPORTED_UNITS = set().union(*METRIC_UNITS.values())
+
+
+def check_criteria(group, values):
+    errors = []
+    if not isinstance(values, list) or not values:
+        return [f'{group} must be a nonempty array of structured criteria.']
+    for index, criterion in enumerate(values):
+        prefix = f'{group}:{index}'
+        if not isinstance(criterion, dict):
+            errors.append(f'{prefix}: structured criterion required.'); continue
+        metric, unit, op, value = (criterion.get(k) for k in ('metric', 'unit', 'operator', 'value'))
+        if not isinstance(metric, str) or not metric.strip():
+            errors.append(f'{prefix}: metric required.')
+        if not isinstance(unit, str) or unit not in SUPPORTED_UNITS:
+            errors.append(f'{prefix}: unsupported unit.')
+        elif isinstance(metric, str) and metric.lower() in METRIC_UNITS and unit not in METRIC_UNITS[metric.lower()]:
+            errors.append(f'{prefix}: unit does not match metric.')
+        if op not in ('<', '<=', '>', '>=', '==', '!='):
+            errors.append(f'{prefix}: comparison operator required.')
+        if not finite(value) or value < 0:
+            errors.append(f'{prefix}: nonnegative finite value required.')
+        elif (unit == '%' and value > 100) or (unit == 'ratio' and value > 1):
+            errors.append(f'{prefix}: value outside unit range.')
+        elif unit in ('count', 'concurrent-users') and type(value) is not int:
+            errors.append(f'{prefix}: integer count required.')
+        if not isinstance(criterion.get('source'), str) or not criterion['source'].strip():
+            errors.append(f'{prefix}: SLO or approved stop-policy source required.')
+    return errors
+
 
 def check(kind,record,proposal=None):
     errors=[]
@@ -38,6 +84,8 @@ def check(kind,record,proposal=None):
         elif load.get('unit') not in (('arrivals/s','requests/s','transactions/s') if load['model']=='open' else ('concurrent-users',)):errors.append('Load unit does not match the model.')
         elif load['model']=='closed' and type(load.get('value')) is not int:errors.append('Closed-model concurrent users must be a positive integer.')
         if not positive(record.get('duration_seconds')):errors.append('Positive duration_seconds required.')
+        for group in ('thresholds','abort_conditions'):
+            errors.extend(check_criteria(group, record.get(group)))
     elif kind=='rca':
         require(['investigation_id','application_id','environment','cause','classification','evidence_matrix','cause_scores'])
         if record.get('classification') not in ('suspected','probable','confirmed'):errors.append('Invalid cause classification.')

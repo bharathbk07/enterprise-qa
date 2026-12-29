@@ -1,9 +1,8 @@
 // Serialized by Playwright into every page/frame. Keep browser dependencies inside this function.
 export function instrument() {
-  const w = window as unknown as {__qaEmit:(x:unknown)=>Promise<void>;__qaBudget:()=>Promise<number>;__qaPolicy:'mask'|'plaintext';__qaSensitive?:string[]};
+  const w = window as unknown as {__qaEmit:(x:unknown)=>Promise<void>;__qaBudget:()=>Promise<number>;__qaPolicy:'mask'|'plaintext'};
   const pending = new Map<Element,ReturnType<typeof setTimeout>>();
   const latest = new WeakMap<Element,string>();
-  w.__qaSensitive=[];
   const target = (el:Element) => ({tag:el.tagName.toLowerCase(),id:el.id,role:el.getAttribute('role'),testId:el.getAttribute('data-testid'),name:el.getAttribute('name'),label:el.getAttribute('aria-label'),text:(el.textContent||'').trim().slice(0,120)});
   const emit = (kind:string, el:Element, extra:Record<string,unknown>={}) => {
     void w.__qaEmit({kind,target:target(el),frameUrl:location.href,at:new Date().toISOString(),...extra}).catch(()=>{});
@@ -12,7 +11,6 @@ export function instrument() {
     const timer=pending.get(el); if(timer) clearTimeout(timer); pending.delete(el);
     const v=el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement || el instanceof HTMLSelectElement ? el.value : el.textContent||'';
     if(latest.get(el)===v) return; latest.set(el,v);
-    if(v.length>=3 && !w.__qaSensitive!.includes(v)) w.__qaSensitive!.push(v);
     emit('field-entry',el,{value:v});
   };
   document.addEventListener('input',event=>{

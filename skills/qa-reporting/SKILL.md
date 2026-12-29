@@ -14,3 +14,5 @@ Engineering/RCA reports carry suspected/probable/confirmed labels and the four-s
 For full-stack architecture reports read `references/ARCHITECTURE.md`. Combine only evidenced selected-domain findings, traceability, reproduced bugs versus causal hypotheses, proposed/accepted/implemented/validated solutions, tradeoffs and open risks. Separate readiness recommendations from tested outcomes or formal compliance. Link canonical architecture and engineering artifacts; do not manufacture coverage or enterprise certification.
 
 Read `references/ARCHITECTURE-RECORDS.md` when writing or normalizing the structured quality plan and solution validation links.
+
+Separate planned, direct-observed, synthetic, user-reported, blocked and failed results in the decision summary. Include coverage denominator, actual counts, business/SLO impact and source links. Report a missing gate or unsupported metric as inconclusive, not compliant.

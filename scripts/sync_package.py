@@ -11,6 +11,8 @@ def sync():
     for entry in catalog['skills']:
         base=(ROOT/entry['path']).parent
         (base/'references/CONTRACT.md').write_text(contract)
+        (base/'references/WORKFLOW-HANDOFF.md').write_text((ROOT/'contracts/WORKFLOW-HANDOFF.md').read_text())
+        (base/'references/INTERACTION.md').write_text((ROOT/'docs/INTERACTION.md').read_text())
         (base/'LICENSE').write_text(license_text)
         if (base/'references/ENGINEERING.md').exists():(base/'references/ENGINEERING.md').write_text(engineering)
     mode_refs={'qa-recording':['RECORDING.md','BROWSER.md'],'qa-playwright':['BROWSER.md'],'qa-knowledge':['FLOWS.md'],'qa-test-design':['FLOWS.md'],'qa-test-execution':['FLOWS.md','BROWSER.md','AUTOMATION.md','NATIVE-EXECUTION.md'],'qa-automation':['AUTOMATION.md'],'qa-fix-implementation':['AUTOMATION.md'],'qa-setup':['SETUP.md'],'qa-analysis':['NATIVE-EXECUTION.md'],'qa-architect':['ARCHITECTURE-RECORDS.md'],'qa-reporting':['ARCHITECTURE-RECORDS.md']}
@@ -34,8 +36,6 @@ def sync():
     (ROOT/'skills/qa-jmeter/references/JMETER.md').write_text((ROOT/'docs/JMETER.md').read_text())
     (ROOT/'skills/qa-recording/references/RECORDER.md').write_text((ROOT/'docs/RECORDER.md').read_text())
     (ROOT/'skills/qa-knowledge/references/FLOW-DOCUMENT.md').write_text((ROOT/'docs/FLOW-DOCUMENT.md').read_text())
-    for name in ('qa-knowledge','qa-orchestrate'):
-        (ROOT/f'skills/{name}/references/INTERACTION.md').write_text((ROOT/'docs/INTERACTION.md').read_text())
     setup=(ROOT/'integrations/SETUP.md').read_text().replace('../docs/JMETER.md','JMETER.md').replace('../contracts/EVIDENCE.md','EVIDENCE.md')
     (ROOT/'skills/qa-setup/references/INTEGRATIONS.md').write_text(setup)
     for product in ('SPLUNK','DYNATRACE','APPDYNAMICS','DATADOG','NEOLOAD'):
@@ -58,7 +58,7 @@ def sync():
     files.update((ROOT/'.github').glob('*.md'));files.update((ROOT/'.github/ISSUE_TEMPLATE').glob('*.yml'))
     for directory,patterns in [('contracts',['*.md','*.json']),('docs',['*.md','*.json','*.html','*.canvas.tsx']),('integrations',['*.md','*.json']),('integrations/templates',['*.json','*.toml'])]:
         for pattern in patterns:files.update((ROOT/directory).glob(pattern))
-    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py']:
+    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py']:
         path=ROOT/'scripts'/p
         if path.exists():files.add(path)
     for platform in ('codex','antigravity','chatgpt-portable'):files.add(ROOT/'adapters'/platform/'instructions.md')
@@ -67,9 +67,9 @@ def sync():
     files.update(ROOT/'recorder'/p for p in ['package.json','package-lock.json','tsconfig.json'])
     files.update((ROOT/'recorder/src').glob('*.ts'));files.update((ROOT/'recorder/test').glob('*.ts'))
     records=[]
-    for path in sorted(files):
+    for path in sorted(files,key=lambda p:p.relative_to(ROOT).as_posix()):
         if not path.is_file() or not path.resolve().is_relative_to(ROOT):raise ValueError(f'Missing/escaping distribution file: {path}')
-        records.append({'path':str(path.relative_to(ROOT)),'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+        records.append({'path':path.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
     (ROOT/'distribution.json').write_text(json.dumps({'schema_version':'1.0','package_version':catalog['package_version'],'files':records},indent=2)+'\n')
     return len(records)
 if __name__=='__main__':print(f'Synchronized {sync()} owned source/configuration files.')

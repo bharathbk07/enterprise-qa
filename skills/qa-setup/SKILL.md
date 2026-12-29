@@ -18,3 +18,5 @@ Install the official Playwright planner, generator and healer during setup in ad
 Include AppDynamics and Datadog in selected-product discovery; reuse confirmed mappings. For unsupported tools/auth failures read `references/EVIDENCE.md` and provide permitted API/export or user-query alternatives. Verify deployment-specific capabilities with the bounded live checklist in `references/INTEGRATIONS.md`; local simulated tests are not live acceptance. JMeter setup follows qa-jmeter and the existing project Java/plugin versions.
 
 qa-architect is the full-stack entry point; qa-orchestrate remains the QA-stage entry. Install only the requested platform definitions, verify specialist discovery and preserve existing workspace setup. Architecture roles do not authorize installation of scanners, cloud resources or test targets.
+
+Use package integrity and local doctor checks before requesting installs. Distinguish file generation, client discovery, MCP initialize/tools-list and a bounded real smoke call; do not claim one proves the next. Never print secrets or auto-configure an unreviewed remote endpoint.

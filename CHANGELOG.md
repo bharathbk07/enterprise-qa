@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.3 — 2026-12-29
+
+- Strengthened all 37 role handoff instructions and focused skills; introduced a shared local evidence-linked handoff checker.
+- Reject contradictory native outcomes and malformed performance/abort criteria; preserve later failures.
+- Mask unknown URL path/host/query identifiers and dynamic JSON keys, explicitly omit optional screenshots and dismiss headless dialogs without automatically confirming them.
+- Discover context first, proceed with safe reversible assumptions, consolidate delegated questions and avoid repeated intake. Added a question-triage decision aid with synthetic tests.
+- Bound stored screenshot/metadata artifacts and pending capture tasks, record omissions and atomically replace session metadata.
+- Add a read-only setup doctor and a three-platform CI workflow. Local tests do not certify native IDE discovery, vendor connections or host-wide approval enforcement.
+
 ## 0.3.2 — 2026-10-18
 
 - Added conditional application/work continuity through the existing knowledge role: resume the same note, separate distinct useful work, and skip redundant one-off notes.

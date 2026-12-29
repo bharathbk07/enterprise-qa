@@ -311,3 +311,17 @@ Remaining limitations stay open: native client acceptance, actual scanner/assist
 - **RV-031-05 (P2) — Every role loaded irrelevant shared workflow rules. References split and synchronized.** Common contract and architecture policy are compact; selected workflow rules and structured architecture schemas are loaded on demand.
 
 These corrections do not close the existing host-enforcement, crash recovery, process quotas, redaction or live-client/tenant acceptance findings.
+
+## 29 December 2026 — v0.3.3 reliability follow-up
+
+An isolated review of main at 0981427 reproduced four issues despite all 78 existing tests passing. v0.3.3 targets these with actual implementation and local regression evidence:
+
+- Native summaries accepted contradictory execution outcomes and a later failed attempt behind a passing summary. Now any failure remains visible, partial/blocked runs require a reason and executed attempts require a real exit.
+- Threshold/abort readiness accepted negative latency, unknown units or empty criteria. Structured numeric criteria, known metric/unit compatibility and documented source are required; actual stop enforcement still needs runner evidence.
+- Masked URLs and JSON keys exposed unknown synthetic identifiers. Conservative session aliases and structural field names replace raw originals; visual redaction still requires review, and screenshot omission is available.
+- Headless JavaScript modal listeners stalled page actions. Dismissal resolves the modal without an automatic positive confirmation. Headed human behavior still needs application/client acceptance.
+- Stored screenshot and metadata caps, queue limits and atomic session metadata reduce capture/resource risks, but do not certify hard process quotas or transactional crash recovery.
+- All role prompts and targeted skills now discover context first, use reversible assumptions, consolidate blocking questions at the coordinator and preserve action-specific approvals. The local handoff and clarification helpers validate structure and decisions, not host compliance.
+- Read-only doctor and three-platform CI improve reproducibility. See verification.md for exact local tests and the repository Actions for hosted results.
+
+Next: qualify the optional JMeter MCP integration against a local real workflow, add reproducible end-to-end demo/reporting and cross-client behavior tests. Maintain existing runner/connector choices rather than introduce a competing test engine. Live tenant authorization and host-wide enforcement remain explicit open areas.

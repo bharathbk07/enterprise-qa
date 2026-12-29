@@ -46,6 +46,25 @@ class NativeExecutionTests(unittest.TestCase):
             self.assertFalse(check_native(value)['valid'])
         record = self.record(); record['runner_exit_code'] = True; self.assertFalse(check_native(record)['valid'])
 
+    def test_contradictory_run_and_later_failure_fail_closed(self):
+        for status in ('not-executed', 'blocked'):
+            record = self.record(); record.update(status=status, runner_exit_code=None)
+            self.assertFalse(check_native(record)['valid'])
+        record = self.record()
+        record['tests'][0]['attempts'].append({'status':'failed','evidence_references':['later.log']})
+        self.assertFalse(check_native(record)['valid'])
+        record['tests'][0]['status'] = 'failed'; record['status'] = 'failed'
+        self.assertTrue(check_native(record)['valid'])
+        record['tests'][0]['status'] = 'not-executed'
+        self.assertFalse(check_native(record)['valid'])
+
+    def test_partial_blocked_run_retains_original_exit_and_limitation(self):
+        record = self.record(); record['status']='blocked'; record['limitations']=['Selected second test blocked']
+        record['tests'].append({'test_id':'blocked-test','status':'blocked','attempts':[]})
+        self.assertTrue(check_native(record)['valid'])
+        record['runner_exit_code']=None
+        self.assertFalse(check_native(record)['valid'])
+
     def test_real_selected_unittest_command_without_flow_index_and_evidence_paths(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory).resolve()

@@ -78,7 +78,7 @@ class ReadinessTests(unittest.TestCase):
                 'start_utc': '2026-10-17T00:00:00Z', 'end_utc': '2026-10-17T00:05:00Z',
                 'tool': 'jmeter', 'target_ids': ['fixture:plan'], 'workload_id': 'fixture:workload',
                 'thresholds': [{'metric': 'p95', 'unit': 'ms', 'operator': '<', 'value': 500, 'source': 'fixture:slo'}],
-                'abort_conditions': ['fixture:error-budget'], 'generator_limits': ['fixture:cpu'], 'monitoring_plan': ['fixture:metrics'],
+                'abort_conditions': [{'metric':'error_rate','unit':'%','operator':'>','value':5,'source':'fixture:stop-policy'}], 'generator_limits': ['fixture:cpu'], 'monitoring_plan': ['fixture:metrics'],
                 'load': {'model': 'closed', 'value': 1, 'unit': 'concurrent-users'}, 'duration_seconds': 300}
 
     def readiness(self, profile):
@@ -118,3 +118,15 @@ class ReadinessTests(unittest.TestCase):
             self.assertEqual(check('profile', profile), [])
         profile = self.profile(); profile['load'] = {'model': 'open', 'value': 1.5, 'unit': 'arrivals/s'}
         self.assertEqual(check('profile', profile), [], 'Fractional arrival rates remain valid.')
+
+    def test_criteria_reject_empty_negative_invalid_units_and_bools(self):
+        for group in ('thresholds', 'abort_conditions'):
+            for invalid in ({}, 'stop on error', {'metric':'p95','unit':'bananas','operator':'<','value':-100,'source':'fixture'}, {'metric':'p95','unit':'%','operator':'<','value':10,'source':'fixture'}, {'metric':'p95','unit':'ms','operator':'<','value':True,'source':'fixture'}, {'metric':'error_rate','unit':'%','operator':'>','value':101,'source':'fixture'}):
+                profile = self.profile(); profile[group] = [invalid]
+                self.assertTrue(check('profile', profile), (group, invalid))
+                self.assertTrue(check('readiness', self.readiness(profile), profile), (group, invalid))
+
+    def test_zero_error_threshold_and_valid_fractional_rates(self):
+        profile = self.profile()
+        profile['thresholds'] = [{'metric':'error_rate','unit':'%','operator':'<=','value':0,'source':'fixture:SLO'}]
+        self.assertEqual(check('profile', profile), [])

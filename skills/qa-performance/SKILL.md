@@ -14,3 +14,5 @@ Full engineering work routes to qa-performance-engineering; NeoLoad tool operati
 Delegate selected JMeter plan/CLI/JTL work to qa-jmeter; keep tool selection and complete run-profile approval here. For missing execution access or user-pasted results read `references/EVIDENCE.md`. Map approved thresholds/abort conditions to verified mechanisms with readiness preflight before execution; a JSON condition is not an enforced stop.
 
 For profile-bound readiness record fields read `references/RECORDS.md`.
+
+Build structured thresholds and abort criteria with metric, unit, operator, nonnegative value and source. Run engineering_checks.py profile and readiness; reject empty or malformed criteria and verify actual runner stop behavior before approval. Never infer enforcement from passing structural validation.

@@ -2,6 +2,8 @@
 
 The toolkit-definition phase does not change global IDE settings or active MCP configuration. An explicitly selected --playwright-loop additionally previews/installs official Playwright definitions and their local MCP registration while preserving unrelated settings. The portable manifests are catalogs consumed by the orchestrator, not native executable agent configurations.
 
+First run `python scripts/doctor.py` to inspect prerequisites without writes. After installing definitions, `python scripts/doctor.py --workspace PATH --platform codex` reports workspace skill file presence; it cannot certify that the client loaded them. Use the installer preview before applying changes.
+
 1. Select the application workspace and platform(s). Run the installer dry-run with Python 3.11+:
 
 ```sh

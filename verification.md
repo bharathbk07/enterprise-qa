@@ -108,3 +108,26 @@ Package v0.3.2 extends the existing qa-knowledge role rather than introducing an
 - skill-creator quick_validate.py was attempted for qa-knowledge but could not run because PyYAML is absent. Bundled validation is not claimed; the dependency-free repository validator passed.
 
 This update changes guidance, catalogs and package synchronization only. No live target, connector, browser or application code was exercised. The 72 Python tests reported for v0.3.1 remain historical and were not rerun for this update. These changes are local; no GitHub publication was performed in this phase.
+
+# v0.3.3 reliability and low-question workflow — 29 December 2026
+
+Verified on Apple Silicon macOS in a disposable checkout using Python 3.15.3, Node 25.9.0, npm 11.12.1 and pinned Playwright 1.64.0/Chromium. These are local results, not cross-platform or live provider acceptance.
+
+- 85 Python tests passed, zero skipped/failing, after compiling the recorder and preparing pinned dependencies. Includes reproduced contradictory native outcome/later failure cases, malformed thresholds/abort conditions, evidence-handoff path/scope semantics, question-triage and doctor regressions.
+- Nine Chromium/recorder tests passed, no failures/skips, using local synthetic fixtures. New tests exercise unknown URL/JSON-key masking, modal dismissal without auto-confirm, screenshot omission and stored screenshot/metadata limits with the final persisted session receipt.
+- Source validation passed for 37 skill and role definitions, generated adapters, shared references and 524 owned distribution entries. Both interaction catalogs agree. No new agent roles were added.
+- Question-triage fixtures verify that existing/discoverable framework/workspace information is not a user question; safe reversible decisions proceed, an exact launch approval is deferred until safe preparation completes, and duplicate decision IDs are rejected. Actual host LLM response behavior across clients is not certified by these deterministic cases.
+- The local doctor reported Python/Node/npm available, Playwright installed, and Chromium executable present. This checks availability, not an actual new connected MCP tool.
+- TypeScript strict compilation and Git whitespace checks passed. A three-OS GitHub Actions workflow is included; each actual hosted run is separate evidence.
+- Masked capture is intentionally more conservative than before. URL aliases and JSON field placeholders are not replayable names or a cross-session correlation proof; screenshots can still contain unknown data. Hard process memory, retained-profile/cache quotas, complete crash recovery, signed host-wide approval enforcement, client behavior tests and live provider acceptance remain open. No application/IDE settings or production data were touched.
+
+Commands:
+```sh
+npm --prefix recorder ci --ignore-scripts --no-audit --no-fund
+npm --prefix recorder run build
+python scripts/validate.py
+python -c "import sys,unittest; r=unittest.TextTestRunner().run(unittest.defaultTestLoader.discover('scripts',pattern='test_*.py')); sys.exit(0 if r.wasSuccessful() and not r.skipped else 1)"
+npm --prefix recorder test
+python scripts/doctor.py
+git diff --check
+```

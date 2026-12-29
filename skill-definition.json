@@ -192,7 +192,7 @@
   "contract": "contracts/CONTRACT.md",
   "recorder": "recorder/",
   "not_a_native_platform_manifest": true,
-  "package_version": "0.3.2",
+  "package_version": "0.3.3",
   "browser_policy": {
     "mode": "dedicated-spawned-only",
     "integrated_browser_allowed": false,
@@ -218,11 +218,15 @@
       "completion_status",
       "minor_uncertainties"
     ],
-    "follow_up": "essential-ambiguity-or-required-approval-only",
-    "minor_uncertainties": "one-combined-review",
+    "follow_up": "genuine-blocking-decision-or-required-approval-after-discovery",
+    "minor_uncertainties": "label-in-output-or-combined-review",
     "reuse_confirmed_preferences": true,
     "preferences_grant_authorization": false,
-    "detailed_step_review": "on-explicit-request"
+    "detailed_step_review": "on-explicit-request",
+    "default_behavior": "discover-first-proceed-with-safe-reversible-assumptions",
+    "question_owner": "coordinator-only-when-delegated",
+    "known_or_discoverable": "do-not-ask",
+    "continuation_questions": false
   },
   "license": "MIT",
   "copyright": "Copyright (c) 2026 Bharath Kumar M",

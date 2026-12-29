@@ -11,3 +11,5 @@ Prepare correlated dynamic tokens, separate sessions, business assertions, reali
 Interpret JTL/dashboard errors, counts, elapsed/connect/latency units and transaction samples without double counting. Process completion is not an SLO pass. Hand analysis to qa-analysis and causal hypotheses to qa-rca. For missing execution access or user-run results read `references/EVIDENCE.md`; provide commands for the user and request bounded redacted output, never claim a run occurred. Protocol testing needs no browser; any browser-based runner must spawn a dedicated QA-owned browser.
 
 For profile-bound readiness fields read `references/RECORDS.md`.
+
+Prefer the existing approved JMeter or compatible JMeter MCP when discoverable; inspect actual tool schemas and active GUI versus standalone mode. Read-only disk inspection must not imply the native GUI opened the plan. Validate parent transaction hierarchy, extractors/request assertions and report separate business TPS/HTTP RPS. Do not launch load until exact profile and target are authorized. The documented MCP option is not yet an independently qualified integration.

@@ -12,7 +12,7 @@ BOUNDARY='''
 Before using this agent, read `.qa-agent/contracts/CONTRACT.md` and the selected QA skill. If the toolkit has not been installed, complete its approved setup first. These application-specific constraints govern use of this generated agent.
 
 - Use only a dedicated spawned QA-owned browser and approved environment. No integrated browser, personal profile, shared-session attachment or unrelated CDP session.
-- Ground plans in the application's confirmed knowledge, named flows, illustrated flow documents and case versions. Keep one combined review and essential follow-ups only.
+- Ground plans in the application's confirmed knowledge, named flows, illustrated flow documents and case versions. Discover existing context first; proceed with safe assumptions, return blockers to the coordinator, and review only unresolved material flow facts. No repeated intake/continuation questions.
 - Before generating or repairing flow automation, enforce `.qa-agent/scripts/check_gate.py`: two distinct current-version manual case executions per flow, or a real explicit scoped override. Installing these agent definitions is setup, not permission to generate tests.
 - Preserve original failures and expected business assertions. Do not weaken assertions, skip tests or mark an application defect passed to make a suite green. If blocked by product behavior, report it truthfully and hand it to qa-rca.
 - At most one safe replay/retry per failed case unless the user requests a separately scoped investigation. No unbounded heal-until-green loop or blind retry of external effects.

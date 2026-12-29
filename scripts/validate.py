@@ -15,6 +15,8 @@ skills={s['id']:s for s in catalog['skills']};agents={a['id']:a for a in manifes
 assert len(skills)==len(catalog['skills']) and len(agents)==len(manifest['agents']) and len(skills)==len(agents)
 assert catalog['entrypoint'] in skills and manifest['entrypoint'] in agents
 contract=(ROOT/'contracts/CONTRACT.md').read_text()
+interaction=(ROOT/'docs/INTERACTION.md').read_text();handoff=(ROOT/'contracts/WORKFLOW-HANDOFF.md').read_text()
+assert catalog['interaction_policy']==manifest['interaction_policy']
 license_text=(ROOT/'LICENSE').read_text()
 assert len(contract.split())<600
 assert len((ROOT/'contracts/ARCHITECTURE.md').read_text().split())<600
@@ -23,6 +25,8 @@ assert catalog['license']==manifest['license']=='MIT'
 assert (ROOT/'agents/LICENSE').read_text()==license_text
 for name,skill in skills.items():
     p=ROOT/skill['path'];text=header(p,name);assert re.search(r'^license: MIT$',text.split('---',2)[1],re.M);assert (p.parent/'LICENSE').read_text()==license_text;assert (p.parent/'references/CONTRACT.md').read_text()==contract
+    assert (p.parent/'references/INTERACTION.md').read_text()==interaction
+    assert (p.parent/'references/WORKFLOW-HANDOFF.md').read_text()==handoff
     for link in re.findall(r'`(references/[^`]+)`',text):assert (p.parent/link).exists(),link
 for name,agent in agents.items():
     assert agent['skill'] in skills;header(ROOT/agent['prompt'],name)

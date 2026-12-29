@@ -19,3 +19,5 @@ Use summary-first clarification from `references/INTERACTION.md`: one combined r
 Broader full-stack quality/solution architecture requests go to qa-architect with the existing application context and a concrete scope. Do not forward a delegated recording/testing task back to the architect; complete it and return its artifacts. Existing QA-only entry usage remains supported.
 
 When repeated or ongoing work would benefit from durable context, read `references/KNOWLEDGE.md` and route the scoped update/resume to qa-knowledge knowledge mode. Reuse the same application/work note; separate genuinely distinct work only when useful. Pass the matched work ID/path and source deltas in handoffs. Do not create notes for every request, force recording, or repeat known questions.
+
+For multi-stage work use `references/WORKFLOW-HANDOFF.md`: record scope, revision, output evidence and blockers per selected stage. Resume only incomplete stages after checking saved artifacts and known running state; reconcile unknown mutations instead of retrying.

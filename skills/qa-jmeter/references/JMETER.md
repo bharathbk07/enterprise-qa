@@ -1,6 +1,6 @@
 # JMeter operational guidance
 
-Sources checked 17 October 2026: Apache [getting started/CLI](https://jmeter.apache.org/usermanual/get-started.html), [best practices](https://jmeter.apache.org/usermanual/best-practices.html), [component reference](https://jmeter.apache.org/usermanual/component_reference.html), [dashboard](https://jmeter.apache.org/usermanual/generating-dashboard.html). Preserve the project's installed version, supported Java and plugins; do not install/update them without setup approval. No official JMeter MCP server is assumed.
+Sources checked 17 October 2026: Apache [getting started/CLI](https://jmeter.apache.org/usermanual/get-started.html), [best practices](https://jmeter.apache.org/usermanual/best-practices.html), [component reference](https://jmeter.apache.org/usermanual/component_reference.html), [dashboard](https://jmeter.apache.org/usermanual/generating-dashboard.html). Preserve the project's installed version, supported Java and plugins; do not install/update them without setup approval. No official JMeter MCP server is assumed. Existing optional [JMeter MCP](https://github.com/bharathbk07/jmeter-mcp) can be discovered when already authorized and running. Check its actual tools/schema and owner mode before attempting edits, distinguish disk inspection from native GUI open, and preserve the CLI fallback. This is guidance only: Enterprise QA has not yet qualified an end-to-end MCP integration.
 
 ## Inspect before running
 

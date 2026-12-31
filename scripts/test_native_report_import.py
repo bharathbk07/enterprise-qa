@@ -42,7 +42,7 @@ class ReportImportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Unsafe"):import_playwright(self.root,"../report.json",self.metadata)
     def test_native_ui_api_lab(self):
         script=Path(__file__).resolve().parents[1]/"examples/native_functional_lab.py"
-        result=subprocess.run([sys.executable,"-B",str(script),"--output-dir",str(self.root/"demo")],capture_output=True,text=True,timeout=150)
+        result=subprocess.run([sys.executable,"-B",str(script),"--output-dir",str(self.root/"demo")],capture_output=True,encoding="utf-8",timeout=150)
         self.assertEqual(result.returncode,0,result.stderr)
         evidence=json.loads(result.stdout)
         self.assertEqual(evidence["test_counts"]["baseline"]["failed"],2)

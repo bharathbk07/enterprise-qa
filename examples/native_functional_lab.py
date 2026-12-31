@@ -64,7 +64,7 @@ def main():
     nodes += [{"id":case,"type":"test-case","label":title} for title,(case,_) in MAPPING.items()]
     claims=[]; scopes={}; summaries={}
     for run,fixed in [("baseline",False),("retest",True)]:
-        revision=hashlib.sha256(fixture.read_bytes()+b"|fixed="+str(fixed).encode()).hexdigest()
+        revision=hashlib.sha256(fixture.read_bytes()+(fixture.parent/"pricing.mjs").read_bytes()+b"|fixed="+str(fixed).encode()).hexdigest()
         rule_ref=write(root,run+"/rules.json",{"scope":"synthetic fixture acceptance","revision":revision,"rules":RULES})
         def claim(sub,pred,value,ref,edge=False,state="validated",role="qa-test-design"):
             return {"subject":sub,"predicate":pred,("object" if edge else "value"):value,"environment":environment,"revision":revision,"state":state,"source_role":role,"observed_at":now(),"evidence":[ref]}
@@ -76,7 +76,7 @@ def main():
         for project,kind in [("api","automated-contract"),("ui","automated-e2e")]:
             artifact_dir=root/run/(project+"-artifacts")
             command=["node",str(cli),"test","--config",str(config),"--project="+project]
-            begin=now();proc=subprocess.run(command,cwd=PACKAGE/"recorder",capture_output=True,text=True,timeout=60,env={**os.environ,"EQ_LAB_FIXED":"1" if fixed else "0","EQ_LAB_ARTIFACT_DIR":str(artifact_dir)});end=now()
+            begin=now();proc=subprocess.run(command,cwd=PACKAGE/"recorder",capture_output=True,encoding="utf-8",timeout=60,env={**os.environ,"EQ_LAB_FIXED":"1" if fixed else "0","EQ_LAB_ARTIFACT_DIR":str(artifact_dir)});end=now()
             raw=root/run/(project+".json");raw.parent.mkdir(parents=True,exist_ok=True);raw.write_text(proc.stdout,encoding="utf-8")
             metadata={"application_id":app,"environment":environment,"revision":revision,"run_id":run+"-"+project,"working_directory":str(PACKAGE/"recorder"),"command":command,"execution_kind":kind,"started_at":begin,"ended_at":end,"runner_exit_code":proc.returncode}
             import_result=import_playwright(root,raw.relative_to(root).as_posix(),metadata)

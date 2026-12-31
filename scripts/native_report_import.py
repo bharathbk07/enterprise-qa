@@ -87,10 +87,16 @@ def import_playwright(root, report_ref, metadata):
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--application-root",type=Path,required=True)
     p.add_argument("--report",required=True);p.add_argument("--metadata",required=True)
+    p.add_argument("--format",choices=("playwright-json","junit-xml"),default="playwright-json")
     args=p.parse_args()
     try:
         root,_=scope(args.application_root);fingerprint(root,args.metadata)
-        print(json.dumps(import_playwright(root,args.report,read_json(root/args.metadata)),indent=2))
+        metadata=read_json(root/args.metadata)
+        if args.format=="junit-xml":
+            from junit_import import normalize_junit
+            result=normalize_junit(root,args.report,metadata)
+        else:result=import_playwright(root,args.report,metadata)
+        print(json.dumps(result,indent=2))
         return 0
     except (ValueError,OSError,TypeError,KeyError,AttributeError) as exc:
         print("Native report import rejected: "+str(exc),file=sys.stderr);return 2

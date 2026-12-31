@@ -55,3 +55,5 @@ Separate confirmed acceptance from observation, designed/mapped cases from execu
 ## Real browser and API automation workflow
 
 See the [native functional lab](NATIVE-FUNCTIONAL-LAB.md) for actual Playwright API and Chromium UI tests, native report normalization, evidence-linked requirement coverage and before/after screenshots. Reuse this importer and the existing framework rather than hand-writing result JSON from a reported total.
+
+For existing CI or non-Playwright runners, see [JUnit XML integration](JUNIT-INTEGRATION.md). The actual cross-runner fixture verifies one business rule at unit, API and UI layers without inflating the requirement count.

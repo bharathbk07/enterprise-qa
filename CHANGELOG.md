@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 — development candidate
+
+- Add bounded JUnit XML import for existing CI/runner reports, with explicitly selected count, scope, conservative unknown retry history, Surefire retry marker handling and path/XML safety checks.
+- Demonstrate actual native Node unit, Playwright API and Chromium UI results in one coverage graph using a shared pricing implementation.
+- Preserve the existing JSON importer, manual/automation separation and scoped graph, and add interoperability documentation and regression tests.
+
 ## 0.7.0 — development candidate
 
 - Add bounded Playwright Test JSON report import with explicit run scope, original failure/retry evidence, stable native IDs and conservative incomplete-report handling.

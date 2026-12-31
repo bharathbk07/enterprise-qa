@@ -40,6 +40,10 @@ Start with [the functional lifecycle guide](docs/FUNCTIONAL-TESTING.md). Use con
 
 Native Playwright tests exposed a business defect in both the API (HTTP 200 with wrong total) and the browser, then passed on a separate revised fixture. The remaining tax rule is explicitly unresolved/skipped. The new read-only importer consumes actual native JSON reports with failure and retry provenance; no new hosted service.
 
+### Reuse existing frameworks and CI reports
+
+[JUnit XML integration and actual cross-runner test pyramid](docs/JUNIT-INTEGRATION.md) shows Node unit, Playwright API and Chromium UI tests exercising one pricing implementation. Native report ingestion supports both Playwright JSON and a bounded JUnit XML subset; selected execution evidence is normalized without requiring a new test runner. Unknown retry history is not certified as green.
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.

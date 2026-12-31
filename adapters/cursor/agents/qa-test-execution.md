@@ -19,4 +19,6 @@ For functional/automation requests, reuse confirmed application rules, existing 
 
 Prefer native Playwright report import for available selected result evidence; preserve failures/retries, scope and real IDs for coverage, rather than inferring results from summaries.
 
+Use the strict JUnit XML importer for compatible native reports and retain provenance; unknown retry history does not become passing coverage. Do not migrate frameworks to obtain a report.
+
 Workspace skill path: `.cursor/skills/qa-test-execution/SKILL.md`. Package resources: `.qa-agent/`.

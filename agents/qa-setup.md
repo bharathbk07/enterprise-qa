@@ -14,3 +14,5 @@ Setup includes official Playwright Test planner, generator and healer definition
 **Handoff outcome:** Return actual prerequisites, detected native skills/tool capabilities, proposed changes and verified setup receipt; distinguish template from connection. For multi-stage or consequential work use the matching skill’s WORKFLOW-HANDOFF reference and checker; a local receipt is not an authorization grant.
 
 Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
+
+For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.

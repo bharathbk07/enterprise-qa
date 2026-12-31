@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "package_version": "0.4.1",
+  "package_version": "0.5.0",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -20,7 +20,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "2560f345bd7b0e68bde10ed5011eebeb63243e9a23083ed81b9fa259540addf9"
+      "sha256": "bfd75db79de9e250bc8fd6a85882c45931207e95dcee52516537cbe301f6327d"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -36,7 +36,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "151d80aeca2276eeda5a2678dbf4975e711f4f0b0629ebddb0e7ce46a78158e1"
+      "sha256": "c185edfd6ddd2b95413c5a3a4c6ca45c7b8446719ed4d07e37e862ff70e13208"
     },
     {
       "path": "SECURITY.md",
@@ -64,151 +64,151 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-accessibility.md",
-      "sha256": "46f10792aa5d8c1c0830843d86000694b8c6c7bf987f7bd527b42e0f7c091417"
+      "sha256": "a6103827bf5bc703407c91d9530c8a6171bb3a73f6df67ab45580bfc73423437"
     },
     {
       "path": "adapters/claude-code/agents/qa-analysis.md",
-      "sha256": "ffbcf16c417f0c5a1fe6ee5ba7f2e230cd6ee0adc41b7c77abb33b2f7a864123"
+      "sha256": "fdb2d7e17af38956da91a321da12bbcbb7965582295d6f4726321aedb051fe52"
     },
     {
       "path": "adapters/claude-code/agents/qa-architect.md",
-      "sha256": "6950bb62cc6b53424cdacf2a6546842bf9d56ffce3d8bb5a02315c9d716a15a2"
+      "sha256": "2d6b00cde89c3b379fd88d5b3fecedb6f55251e982e51ecaa8335efcc21d52ce"
     },
     {
       "path": "adapters/claude-code/agents/qa-automation.md",
-      "sha256": "a5f700bcbec35c316bf36f2a526b6c8caaf055001ed910218326041307536e8d"
+      "sha256": "63aed3f67397f61c5cdcdd995e726b13025e084abd60ac33ac44dba1ba212550"
     },
     {
       "path": "adapters/claude-code/agents/qa-bottleneck-analysis.md",
-      "sha256": "8a0ec7afa17377653e764f07f3412b20c5dff6b2fe3f86d60eccb14fa08837e5"
+      "sha256": "c1a052ff9aecf079785334647f7853c20a9af4467c1d58ac5fcc8ac01ed07d69"
     },
     {
       "path": "adapters/claude-code/agents/qa-browser.md",
-      "sha256": "45b75b804c8eb11646f0a2166c834d0eda149f6318afa7b1ab5d99546c7aa3fb"
+      "sha256": "ef10649bd5dd250589cbbd08007294c9baf3f7893c2a437917e3b4387025cbaa"
     },
     {
       "path": "adapters/claude-code/agents/qa-data-quality.md",
-      "sha256": "6926eb0c38931cb383d2592234b66bd5e280cc19c6ba9255b830ce5a2bf04482"
+      "sha256": "17dbca4db83bef9eff8c81c116c0e99cd7be784c3143ab5be84ee754974a2879"
     },
     {
       "path": "adapters/claude-code/agents/qa-engineering.md",
-      "sha256": "edce98e118a62150d75a9610ca9d8915e3657cfe5e6e953a62bb421a8774924d"
+      "sha256": "f2cc86744b4c6723d4832f56897dcd134589b387483b9fc9145d4829744c7c71"
     },
     {
       "path": "adapters/claude-code/agents/qa-fix-implementation.md",
-      "sha256": "2facad7d883fc1e0fd1ae497ba57fa66585066e2ef7b7f9305ee9af95259ca00"
+      "sha256": "96fc9ed4948ff96f467ac6200b80fb8e5def85c44dd9cd12e22afc09572e6b66"
     },
     {
       "path": "adapters/claude-code/agents/qa-fix-proposal.md",
-      "sha256": "a824ce3199f134bff91e4488a181bb6c033f003a7e9e5afcd65a55492d12e0dc"
+      "sha256": "559f17bbd44ca9a4904d627cd37823adad5809a5dd45d062fc5609fb42ae69e1"
     },
     {
       "path": "adapters/claude-code/agents/qa-framework.md",
-      "sha256": "4b4440f456ce12ed4236bc861a5e7610133a135b0af52714f271306861d1bce2"
+      "sha256": "bc6c0ec468e41309a2c4cd65200d914d317f1d00a5ffef28f1dd26fbc5189ec0"
     },
     {
       "path": "adapters/claude-code/agents/qa-functional-architecture.md",
-      "sha256": "01e02b0b7bf436ce7acc8f3900a45240bccbc019b75d3dac01e771c0ed04f10e"
+      "sha256": "0ec962728d92d077352723d7110cadc335c02cf33ae093da608f4bd99a69cc21"
     },
     {
       "path": "adapters/claude-code/agents/qa-jmeter.md",
-      "sha256": "d9a68f91a2815ccd4649d5a3ce4f27d8c4cc639f7b5471704053c6c9e6c261b1"
+      "sha256": "8e0f0335b1a77d32a23f14fc52a33da69c3759080331c4ef5fa2d9913f9bdb40"
     },
     {
       "path": "adapters/claude-code/agents/qa-knowledge.md",
-      "sha256": "891435ba44751a05a51df8a854f923b688a95846bc1ff952e83339f4fb4e64ea"
+      "sha256": "e5fcd8acd50591efc797ca8b6b3cc20f3499332d998b71f3c94cd39f449bfe60"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-appdynamics.md",
-      "sha256": "0908904e6d083a763d9a6252329c3dfa13f232131816107fdc398f7b35808604"
+      "sha256": "3a51cda0f047c5693294a642860aac7dc99c0b92aaa471e6f48a2970f7411421"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-confluence.md",
-      "sha256": "c115bfcb6ca324a94e6dfb7a4dcfe5a9b3b406bd7d0154d43eb6c7a396975f8b"
+      "sha256": "614ed692353afeded32c7ce5d0184d3aee6839fb6eb2bc6b6b5be3b2512e95ad"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-datadog.md",
-      "sha256": "a2c70d76d2b2dbace13603fc53e31162b0870665aa0bf0bbe839013b4f7ceb81"
+      "sha256": "87c2ba57b8e2bf066cd7c368cc628109e01229c95202047ddec7212bb66c0b78"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-dynatrace.md",
-      "sha256": "ee87560dd6ddb56513a1b63322a73a97446d621b7bc9e7bdf3fb789f734a566d"
+      "sha256": "9d8331ad160c12d0b12a48357dfdd184617166167f6f6c96d375ed66566602e7"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-jira.md",
-      "sha256": "58f30ed859327973667d4f8ee457e90f0cdb19a6f143cad130618d54b47f9507"
+      "sha256": "3f02576619f2460d352be2fa2746a0964283ede4793dd210cdf15130b2ec8513"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-neoload.md",
-      "sha256": "3a928ca5a1e0816c70f539bc040fe3147c0085a0c2108705c8b41d6fe2f47ef0"
+      "sha256": "72a37b3034a5b2b4351366060edfe86a4dee367c6bee28c414f27d06a0dd8c15"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-splunk.md",
-      "sha256": "c4be756f3ec6b4ac3a2f49bce9da43be905b3ec627b4e44bea614124deb0a437"
+      "sha256": "258af7d18887bdcb011bc315bb7dbf39da0c7365c88b9b63446d48b80e9865bc"
     },
     {
       "path": "adapters/claude-code/agents/qa-orchestrate.md",
-      "sha256": "3d96af8eaddddbd634a667c80e38eeec4abfe1c1275ac08c82e237fc88a7dada"
+      "sha256": "336ba529fa1a93d8b6d32c3f16fa863fe3c57eddcac2f26268d54f8c60d5efba"
     },
     {
       "path": "adapters/claude-code/agents/qa-performance-engineering.md",
-      "sha256": "139bdeee8e54326b08f24c16378f3b4fe56764053f942f056b38c104ae2a1f9b"
+      "sha256": "77badadd9d7b24766c5a179fd640d6852111bbdfb014f90edf71dc2e061118dc"
     },
     {
       "path": "adapters/claude-code/agents/qa-performance-retest.md",
-      "sha256": "4a16d639c61a64696e200ccdd9c5d1c89338e19a83546a28b6ec8574cdb3f13b"
+      "sha256": "7de563e95226584cb45881ef892d308fcb0bab339a8da35b888f1a3b4832d70f"
     },
     {
       "path": "adapters/claude-code/agents/qa-performance.md",
-      "sha256": "ca9a965e33ba2e74e22aec2319bf55e450058d5ee8c4be1d05764aa87bb83aa0"
+      "sha256": "1bfd3b76d2c43450023a589a40ff57aa170372b901423bf2065fdd9a451f16bd"
     },
     {
       "path": "adapters/claude-code/agents/qa-rca.md",
-      "sha256": "0d80b890c3571d41101c0ead77b1765c2b7d0bb8d86a56911343f72beeee898c"
+      "sha256": "7fb19721436c9bf2a143a5cae3f11319ff24a41c95a489402074d8195f3485e7"
     },
     {
       "path": "adapters/claude-code/agents/qa-recording.md",
-      "sha256": "96863ad45ae1dd3851a8864d4bac8b0441c4d800f50d96c0913b5461fd0c53ed"
+      "sha256": "f670dfa88865065a6736d5ebbde7051d9ed1900b1e04010128265ec2e73f5052"
     },
     {
       "path": "adapters/claude-code/agents/qa-reporting.md",
-      "sha256": "265bee5f2cc020181e42495d7cbd94b4e18ce927f6a628d064e8f1846a40272b"
+      "sha256": "2d21444dcec0d3f39efffb73df14b5fbd9855b7f38dffec0e0cab17a7141fc2c"
     },
     {
       "path": "adapters/claude-code/agents/qa-resilience.md",
-      "sha256": "596296503b3be9d623920013484567bd5bb245241fb922709d1fea404a77e89a"
+      "sha256": "9c2b1fecfdc48dbf88d5c73361936a4ade2f45d24d9f075b3be420bdbffbd2ad"
     },
     {
       "path": "adapters/claude-code/agents/qa-security.md",
-      "sha256": "421eef9a04adcaf15156f47a9e2f2f174082171a690488627e2adad855cff114"
+      "sha256": "a7d154a4861fbeb1bd97b33684c1ed042fe81e2e59b93cdc80f6ac4fe087c4c3"
     },
     {
       "path": "adapters/claude-code/agents/qa-setup.md",
-      "sha256": "99d8bbaabbc7fb7d15b5931f1ecf99ad8c28f988face2036ba6781dabf89afd3"
+      "sha256": "84c72b812c2b2d698c87a68efbcc2e7d3edd30d11e7e6502428b26ecce3fec4a"
     },
     {
       "path": "adapters/claude-code/agents/qa-solution-architecture.md",
-      "sha256": "9cacecd286df052ebdb42c4b90c38191ac6aebb008501dacfb4a2b778fddc566"
+      "sha256": "45670577730ce2e3e081abb9e66178da916a755adc13a2842ef404d57bea2af6"
     },
     {
       "path": "adapters/claude-code/agents/qa-stack-discovery.md",
-      "sha256": "a6aaba4cab081630ab82b3cee1efcb0fc2a814d27aaa7d727667fbb4777a38b5"
+      "sha256": "8a11cd95721906f104747f235611a6024fb8b95e5010d453280dd2a4265463cb"
     },
     {
       "path": "adapters/claude-code/agents/qa-telemetry-correlation.md",
-      "sha256": "e65a680f0faada5523dd1a204adeaaa2b65817c31dd755ca203710a699ed0eb7"
+      "sha256": "fafdaceae4943b48252574f1c69e1c440afc6686442f64a8fd78196d2b9f5687"
     },
     {
       "path": "adapters/claude-code/agents/qa-test-design.md",
-      "sha256": "95451ca1a9d0fa4ba75bd3ae20ff263d2e278eb8d2f0ac48fb69a5bb1669259d"
+      "sha256": "80beee8920194559c254920f07a73f25c859d4ad9a9ab99cfbf2bf941b787ca4"
     },
     {
       "path": "adapters/claude-code/agents/qa-test-execution.md",
-      "sha256": "f04886658b001c4bbb10ec0b945a698056ad9dc1eeb6cb7db2856cb248d7df5a"
+      "sha256": "3c836ecc45a05878049bfed61430a0c99e1015437db6f714aabdc61855c77685"
     },
     {
       "path": "adapters/claude-code/agents/qa-workload-model.md",
-      "sha256": "f45574d5a9366f6d41db2c1472d0aa5d83f514d8f1294c325e32aa9b8bb06051"
+      "sha256": "a98648457681bcdb6b7170d857a66771a0d8be0c4a53a0469b93bd0e863d8326"
     },
     {
       "path": "adapters/codex/instructions.md",
@@ -220,151 +220,151 @@
     },
     {
       "path": "adapters/cursor/agents/qa-accessibility.md",
-      "sha256": "fe24ded1780c5a2e37cd82fc4b25f3f07bc987232565b5210b16601ab6c53185"
+      "sha256": "39d5cc9b8bd1341c90ca29a45f12d9bd35c267e229ce0ceef8bf3b9d30876c29"
     },
     {
       "path": "adapters/cursor/agents/qa-analysis.md",
-      "sha256": "6e2f13293f97aaef6ac0084131bf7185ca133034e33cdf4c14af32a17be22160"
+      "sha256": "ee3c5052fc3aa6da703e554a99832ea422205b5ebf14f2548ae642e554fb9cec"
     },
     {
       "path": "adapters/cursor/agents/qa-architect.md",
-      "sha256": "b92aebec61751f9b7152b5d51b1aa9f10b88de8366486b4f4607bcd200b8e7f0"
+      "sha256": "2c23fb2423a2abe99fe3dcd62b93e84aa7612935317f2124dfe1cfce30f62c18"
     },
     {
       "path": "adapters/cursor/agents/qa-automation.md",
-      "sha256": "d6c6dafecef89b964a9ccf108318f5d1f4027fa20d34d7194126d6f0a97d09e1"
+      "sha256": "abdc6ea46e045d47da201cd903bd7891caf0801373c60eb5edf5dd913f275115"
     },
     {
       "path": "adapters/cursor/agents/qa-bottleneck-analysis.md",
-      "sha256": "0185eb8c983ac49db0f4ccb4da71ac42ae13de355ba20059a2ebe4e11e1adeb9"
+      "sha256": "4efec3d8396718ba74f18c5dbfc954cc04da5ab7eb0825361768eb0b5f0b2a25"
     },
     {
       "path": "adapters/cursor/agents/qa-browser.md",
-      "sha256": "69df3b6200e7b3f88dd29f2407e58e560e68191b19bb7a72f1bcadc4862124c3"
+      "sha256": "8def16e65d86e0ee8d48ce8eb60cf489e25cf4426e45e71ad1663d6eee18070e"
     },
     {
       "path": "adapters/cursor/agents/qa-data-quality.md",
-      "sha256": "a9b430e59202a0424f8f7f42fd868c111a5ef6a7233bb4be90d89f608559eff2"
+      "sha256": "d19053298f8d390d3d3faeecb969f66ed93b8add1cd65a819d8b33ba76417e6e"
     },
     {
       "path": "adapters/cursor/agents/qa-engineering.md",
-      "sha256": "2b814a5487232873000788e26b42308103f2b9a503d7dc6ad3d8e4e406e09d72"
+      "sha256": "7c3e9825caafd710d40b92ed66c936b6aeb8d47f9e0f071b133c779f5f96b42d"
     },
     {
       "path": "adapters/cursor/agents/qa-fix-implementation.md",
-      "sha256": "cb14072bb3eb19b0369f162935e4f524ca31fa0dc6a90b112d04730f664f6011"
+      "sha256": "f5c3145463525a9e4b5116d955cfbcdc859426982630c23d7a269c12930f5bea"
     },
     {
       "path": "adapters/cursor/agents/qa-fix-proposal.md",
-      "sha256": "2cd9ed3a6d0337d603af3f7c2bb1ac02271fa15a038050bd3d9031b8e55d8459"
+      "sha256": "df5ee1c4466d0a662e1e63bb3d03c1835ba125ae9467d1220aca0bb900cc11f2"
     },
     {
       "path": "adapters/cursor/agents/qa-framework.md",
-      "sha256": "14d3a9ad178fbb565c7dac5b5fb9d1e708f3821096660847698fed5eb06a126c"
+      "sha256": "3ba2e8d775b964f2b1bb653a79bc6e5b1102e27a9a8cb2b0f71f554846f04784"
     },
     {
       "path": "adapters/cursor/agents/qa-functional-architecture.md",
-      "sha256": "50a8333f103fa3e77da3d64a61b993fb6fc15451c0ebe558d682aff9c68311fd"
+      "sha256": "1bf6851cf91748bd1b72d42ee4b4654def65098890a988b1f6f40faaa698ada2"
     },
     {
       "path": "adapters/cursor/agents/qa-jmeter.md",
-      "sha256": "da233ae14752400748f6866ee4b46c0509f844f064d53e3f239c6240dbe01927"
+      "sha256": "7dbbcc38ca9b4f641cfe8e07fe6e5f02aecf1d633ecf797339ab148b39b43835"
     },
     {
       "path": "adapters/cursor/agents/qa-knowledge.md",
-      "sha256": "f81f0506748b6c026943254a3e34cc7e62682510ecb2c075efce997e19a5e2d7"
+      "sha256": "a8eb6d5d121a0a30a1010ea5eb417455e486d5a970f300e90834ba7d2fe0951d"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-appdynamics.md",
-      "sha256": "29cbbddc694615b4b68266425005a2e5d734153fa81608ca640997d191c9961e"
+      "sha256": "edeb5d3af0d1740e50028552a6c851f2d5d77fb61e85092edf3a0d36a177945a"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-confluence.md",
-      "sha256": "0e5e290578d117ea557944c00024a135d075789f60445f441047e73d2c1e751f"
+      "sha256": "acacca8e49391f6f06fca66558f4b3ce389001811fb5bc73bd22fc0cf73a0c16"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-datadog.md",
-      "sha256": "f8f58c4c06de6d6a19a8824d0f996c44b279f5233070547e3638c01fad525307"
+      "sha256": "a34e773bf0d21e8d1da32d0a96530a379c2b26f93a00ce4de46346d5adab8a52"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-dynatrace.md",
-      "sha256": "d932a19b8628eeb8094e29acb7e56f3312db2e81e3b39e617d9b03cbfd888020"
+      "sha256": "4627eb879abc51eb32c567b21915ce9c575e7d0002ae4cb7e84ec39b29036246"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-jira.md",
-      "sha256": "fd5daa55d0dd387ef676d41f5c4bf96c2c48b7951c77d52018a87f76959a6489"
+      "sha256": "d41aa517fd1844d5c67f61510600076b9ae39d47e5a7b9bb64de4a9f39e0bad9"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-neoload.md",
-      "sha256": "31dfd3d3b1c1252fc56def4bec9c9caebd9ec97d71f42ed7dfe2f82dec83548f"
+      "sha256": "291bcbb7e33644352c3d0d2ad0e8876a7a48e5da5200246ce763fc13d08b75ec"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-splunk.md",
-      "sha256": "3330b6e1e6cf49423211f99e324915bcfe732effa708773191870630a011393f"
+      "sha256": "1e8671be4bde764313571dfb999bdc1f631cf3174ca6652e870a357ad244fe69"
     },
     {
       "path": "adapters/cursor/agents/qa-orchestrate.md",
-      "sha256": "4cd5dc47effe17b6d8bf24e338e5221885aeeacf30a55247b3a4d00de1feb42a"
+      "sha256": "f03a0f227c8735e3c5ed6305bfd91e20df153f2efb2a28111ca7265789977aff"
     },
     {
       "path": "adapters/cursor/agents/qa-performance-engineering.md",
-      "sha256": "dfce86245eeae10eedcf3ba080ccfc6dd5cb46e8f02cc6c95f80d23af0a8e2db"
+      "sha256": "f55f93eca3cdd947cfb3eeba12130a7bbe4d2b8fd20bae2d11c00d438e6653c2"
     },
     {
       "path": "adapters/cursor/agents/qa-performance-retest.md",
-      "sha256": "5891102a3e47dbe04dd68741bfd280578f9948d6706fd5a29bc85ee96e8a1bbd"
+      "sha256": "698ce36ce262850b3a9a185a11398197c4c61c61cec8b0871f805499af497806"
     },
     {
       "path": "adapters/cursor/agents/qa-performance.md",
-      "sha256": "cdfb2683b3779e0bd4dedbc5e0abcf315a6d61b8dc32c56273b49be127783492"
+      "sha256": "781bd4ddad88e533ab7d4a3a12561319bf7689d4280b423d4321df9c5c48a7ac"
     },
     {
       "path": "adapters/cursor/agents/qa-rca.md",
-      "sha256": "23952db37156f014db01f62d03ae636725be2c728c1698168cfa8c42e4a65d68"
+      "sha256": "92dfcf74e3a74496713997a8749ad77aa1826d4478da1695ee16252a7d64cc56"
     },
     {
       "path": "adapters/cursor/agents/qa-recording.md",
-      "sha256": "027d778a003495bd19e3b716cd1ad8258ca5138457ae920fe6e9139d9329f2f2"
+      "sha256": "fb7dd256eba787973bec77f6538b4a70c2bc45c466799a7211453993d7e92605"
     },
     {
       "path": "adapters/cursor/agents/qa-reporting.md",
-      "sha256": "2595b9cecec28ea19238de3fc512d99731bf496e987c78d095ebc588712fd304"
+      "sha256": "9aa555dab63d38472a359ff5901b61b8fb2c3e5f27ae7f47035b3f8761ee7be4"
     },
     {
       "path": "adapters/cursor/agents/qa-resilience.md",
-      "sha256": "6befce056ef4dc04b0ddb137e073b0a98b0686fc7ddf9add1169fd126173e88c"
+      "sha256": "407b5f88fd86995c22b4c3cff605caa3004c64029d085eeffc48d3bcee8911ad"
     },
     {
       "path": "adapters/cursor/agents/qa-security.md",
-      "sha256": "551ef172d0629defb3c5d8bad48d55ba14195d08160cfcccb94a586458005b32"
+      "sha256": "c01dfcf61fde7aad1ab4352f39019c28e442b98ebf048ff55a70e37dfd28a047"
     },
     {
       "path": "adapters/cursor/agents/qa-setup.md",
-      "sha256": "06584b3078ad1e1aba439f0a5231519acd9906d1369a5729763c9a365c6cfb2e"
+      "sha256": "10384bf4a5f6e2587c78056e1c3cab0f06290915421773b13a16692eef9a6b1a"
     },
     {
       "path": "adapters/cursor/agents/qa-solution-architecture.md",
-      "sha256": "d2c8e61c2bab78dc89199af2097b9017f28c9f55cd8166485bdbea960d3aa69b"
+      "sha256": "141c7f000d14586bbea6576cb1b859fd07a94bfb51dd179fac3f5984ff8f1028"
     },
     {
       "path": "adapters/cursor/agents/qa-stack-discovery.md",
-      "sha256": "f656e0c26d80f429412c43616fb23f6b6cadf553ac040dd80fc336fb533841c9"
+      "sha256": "cbd1f8e96937c92f18e5cf6bb8dbb7245ca0539f2a154e7bde506e92bd4554dd"
     },
     {
       "path": "adapters/cursor/agents/qa-telemetry-correlation.md",
-      "sha256": "9b6d6ed06a6c2819c7aa3305ab19351413495a37073c52f14c3bcce0f87e2c18"
+      "sha256": "839634af2739e40a4858a75b90adbcd433dd64b8b84e11b34d5087e85bcdf9bb"
     },
     {
       "path": "adapters/cursor/agents/qa-test-design.md",
-      "sha256": "eef4214a7f6431da974eafe974c3f6453da387123644c4e8f70bf8f153290ee4"
+      "sha256": "27886368f0b041654cb63632d5cc4562a9409b6e2c290a391ceabc4f7f196f85"
     },
     {
       "path": "adapters/cursor/agents/qa-test-execution.md",
-      "sha256": "1a2b5175d70cd4d83f30fdc3dbcfd5f14e4b0606fe7055f1b25dee380e7cf548"
+      "sha256": "40f3a643d14916edf3f50e4235db083b312a9dad7e6e322339f6cc2e3feefd52"
     },
     {
       "path": "adapters/cursor/agents/qa-workload-model.md",
-      "sha256": "9a72f03a00e2221ce91e360d71db7ad1a8bba575b0da2773ea93444eef27abd2"
+      "sha256": "d3c5c12e64fa2a2409afd0f49a1ded0a0d39bb57b2219c7d5e921ea3d1ecfe4e"
     },
     {
       "path": "adapters/vscode-copilot/agents/LICENSE.enterprise-qa",
@@ -372,155 +372,155 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-accessibility.agent.md",
-      "sha256": "657aae7e7c2fe708bec1263043a014199fb2066b4b126546a161d0998a7adc65"
+      "sha256": "f439cd97d7ea4345e97268fb6f637a9f434cc9b24764f058f577315273f6309e"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-analysis.agent.md",
-      "sha256": "9c47c370a8506b82d35895222b79c1fe5e107bb7c828e984c0fd1573800f87d5"
+      "sha256": "20bf8bb5589f150fe68662d9979df7c8145d030f055b1b48d4c2cd923ee055c0"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-architect.agent.md",
-      "sha256": "48c7b9ca02de1ad8bb6936cdb99f8dd71c1f423a0dff330ac16ab39d8de51ca3"
+      "sha256": "cb98eac09ef83da32469f4f75d6a975ab1b3e4d2969c65a0f9dadae62cb83c36"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-automation.agent.md",
-      "sha256": "01aca8cbac681ee3e745c8f93e04efafa1d84e082eb1e836a91902e876c28cbf"
+      "sha256": "9196283d008269d556bda2d08d4351964d61e9579ebaa1943f29d0dddb68fb07"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-bottleneck-analysis.agent.md",
-      "sha256": "45bbb839092aa7faa68f234e3ff398c15975856a5d5b45bfef44c674d67acf33"
+      "sha256": "6c1fcc51163f2bf67adb79d39f82b79243b58d669e4daf916201fd736f9a89e6"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-browser.agent.md",
-      "sha256": "484e0e6bef6aeb4264944360fe953567c957cf418f7a281d41f726141448151e"
+      "sha256": "4bab09ddb3492c7b6e92da281402e4ce81200cbf9c1932107d071c506ae9ed42"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-data-quality.agent.md",
-      "sha256": "c94dd0332bc13be8a109e789b5b6fd94d49a22b90750530f316edf9bae06167e"
+      "sha256": "5f87d31c6378750d5c03edcd454941545a49569012bec590dc3dadde88c336a6"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-engineering.agent.md",
-      "sha256": "13a2510cf539bee38c5c0565d56938d5bbc99bf42e04340b760670a1523133c7"
+      "sha256": "cc028e9870bb88cc82408ba0f321bc193d1dbd7986869345deaf8ffe4718ac53"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-fix-implementation.agent.md",
-      "sha256": "80b869bcd6721af9b45a42fbc9f74adc64340556fdfe905654cef829edd1751f"
+      "sha256": "15c98cfa075dc6ff7439e23adab1dd70c15c9844d6c8a10053d60fc5ecc7d884"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-fix-proposal.agent.md",
-      "sha256": "67263f64baccf95e9215ab3e81b51be8385f6309ee5e2cea2c1b8d47760d4f23"
+      "sha256": "7dae0e4419304bc0ef5418995cf9bc8be93f53097b29db4528a4b9bd163723e7"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-framework.agent.md",
-      "sha256": "1af50921ebc4398d782ead8084c08bde904911771215e6b7760cf791ebcf5dd5"
+      "sha256": "860b71ba9d7390cc6f91deac0d70e711ada39497f64db56bb111e06614112cb8"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-functional-architecture.agent.md",
-      "sha256": "a9f935b05232b07983e1ac7f5b35be07c82f7e1939e34c22ac4855402366bbfc"
+      "sha256": "7ea4f8914d064125f887b46abddeff87bfc54b71ecf5d46818c46ff5a73a4d30"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-jmeter.agent.md",
-      "sha256": "92f2eb8d3c6748d99339a9087e9b2bed9bf12f2e3ca33e7071b653ae34b67ef4"
+      "sha256": "f14a1767f82a590af25efc21c4fe6cc7e59618bb1a47c4589ab0ab6944a8e69e"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-knowledge.agent.md",
-      "sha256": "a79c93229dd6a0f7b32a00fbe138fb1375aadd9a7d92be8994c4bc32088b51f6"
+      "sha256": "bd9bba23bcf6e8a9924efa01497a64d89c2645c5b7d7170203184535a5e47135"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-appdynamics.agent.md",
-      "sha256": "baf2ff8dd42ce109bb803ae0c044c4abf53c1afaa09c8a086ce0d2177c41f656"
+      "sha256": "cc1364c46e1990dc087aabfa3e9a1efa7af86217bee4472c11db1d0407e7d922"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-confluence.agent.md",
-      "sha256": "f87cffba69fc2199a27ef386e7c6f235b00a103192b6b5db075063a2881e13ab"
+      "sha256": "807d50c68aa4082a8db7191f9fccbea0aa598594c34c59f329afff63bcbaa406"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-datadog.agent.md",
-      "sha256": "dd78ce6f9359a2289f45b37560d7796ff137d1183a06a04a56e50b5743e5110a"
+      "sha256": "46b4e9d759dd522d11337aa3207bb6fa0ce670eb7d32491816be7bd3aa7305bd"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-dynatrace.agent.md",
-      "sha256": "041f2c0dd10d8243f962b36842d844d9f337ce32086884093b8038907c45c904"
+      "sha256": "c9544779a60438e6bae9a9783b803bb0806daf64eec438a275442d0996a8ddab"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-jira.agent.md",
-      "sha256": "bef143b825ce313c5c96fe62bfa02c51bc4dcdfc5612f8fd1e704c4396a279b9"
+      "sha256": "b3c3c871fb833e43a4cac05b1426ca6d0c428192e79aa8421f9339fdc4580c4a"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-neoload.agent.md",
-      "sha256": "c8752778662cedacd83d927a5814cfa5b2be24b156c9f815c2ba429860158fe4"
+      "sha256": "38bbece2b910b1a238e4950ca0ef5c4cfc9f5462b90e7cd23411e6544467e70c"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-splunk.agent.md",
-      "sha256": "986635c0c151b7a28ec7edae89e3bdd128b4835a6c6b5818c7dfe873777ad985"
+      "sha256": "fd989892c3fcfd003bf84d3162b821b963666ad40d53bd01e22c4066328c4cb5"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-orchestrate.agent.md",
-      "sha256": "f86b2fc6e89fec67f4104d7ec2e904accae90d767e58b247103e69deea21058d"
+      "sha256": "b8abd1f4d45d814a1b3a890b5e806902023b84332605476ace025824c1cc570d"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-performance-engineering.agent.md",
-      "sha256": "c0c52afb1859461300fc3ab918a1a5f206313ead2fa669e3cc72ac51f921344e"
+      "sha256": "917799155d701e7dc27b10a88e6407111d9343b3efb1602166fad82db9dc4734"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-performance-retest.agent.md",
-      "sha256": "840999ba927b712d28d852a9bde01d7bd83ab511f38600e43fb3486ae4922456"
+      "sha256": "553d0d9ed6b5624a59ed6b1b4eb3b20dd878fe61aadf6fea49b9453ac79c665c"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-performance.agent.md",
-      "sha256": "063c643eea8998532298225be5010058f1ef5d0f971afef6d5c9fd807207bbf9"
+      "sha256": "6fac54e4fa307464b4734ab2dbd8f958a0585b0e00da1f5c0a55ee291ca35025"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-rca.agent.md",
-      "sha256": "fc24adb9a93e2bc8869d3b160b857973e587fc8a904d712848cf155400069d3d"
+      "sha256": "49cdf314d5ddb2441caf4c1dc9928710a2e2463e21cd4aa6fccd4fe879e993ea"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-recording.agent.md",
-      "sha256": "8bd75550581c85359db68e1a7ba0d681f866defef52cb4221b1de8c4f94d3459"
+      "sha256": "31963a7e9aeb31ba4662597ef8577dc4a3ed170fc45a1a116f5f94c778f5a301"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-reporting.agent.md",
-      "sha256": "2b2af54e3b40da40501c2cd4539de935a0e08d103db09661b244b90bbc9f9faa"
+      "sha256": "47ad83f3307b2823e6bdc573d855643f5bb308969fa8bfdf913701c605041d62"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-resilience.agent.md",
-      "sha256": "4c4f8f5315612010a90073f0f0e329a9f704a65b487a2e4c83b87a7eb0671b72"
+      "sha256": "f0554506dac933df96a374bd51aa5f4c21a55017be67ebbc33ef31efead97744"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-security.agent.md",
-      "sha256": "98e05330d520f1486de99bfd46415d378f9d359f126229ff61caf0e880d7eb6f"
+      "sha256": "1d7c420e4628d0646d95cc95c16369ecdd019338477139ec229e1fe513a04325"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-setup.agent.md",
-      "sha256": "fc523e4717701dc57d265c404e89abf4ab805aa8924835cfdabcd505b86c3c80"
+      "sha256": "de28f11d8c38f8b884c681f97c2cc0424a39ac873b39f09f5d57430eb41351b0"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-solution-architecture.agent.md",
-      "sha256": "891d0abf06b021ca57393efc6b83c0ab0ea1aa2ff398c9c8a103ec1494fcd548"
+      "sha256": "c8db26776b55a2d29bb306f02fb7255f2b7c7a9e7de5fccfc3829ed172c34671"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-stack-discovery.agent.md",
-      "sha256": "bd0f1c616595e1ee84d290cef6cd4c22c8b1ddeb90ff9e6a3ca12296833f41fa"
+      "sha256": "1cfb990e09197627d4f5ca31f9b7ed8cc749bf756b04e0376bd190dec7a54b7f"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-telemetry-correlation.agent.md",
-      "sha256": "eaacfb9cdb710e6dc490d97c8db354d77566bc9dfd391522a574fff6e98987d8"
+      "sha256": "ccb9f30f0ce5059673cf171b3171b6535b907514cee9e9eec9c44af4e9dd3a3c"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-test-design.agent.md",
-      "sha256": "0be4ed6a895d28ec8bae675a0eccbda091c05c64582bbd760f5ebcc064843f2a"
+      "sha256": "bbbe76591e016aee99c5262a16b3c8cd2d8ec6bd31449df40a4331a042b8f18a"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-test-execution.agent.md",
-      "sha256": "d61d809f37d63c669dc50a082e793ec9d20b9639077b995020356ee94d46d73a"
+      "sha256": "0577f9384b4d4838f06931640fa63475b84f43451467210724cfc74f3ba0d795"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-workload-model.agent.md",
-      "sha256": "5c8dbbdc56a8bf310d4df33e4d95d10254eb53c2c826a74dbb9ae472a9d8dbf4"
+      "sha256": "96bd22dfde75b443c385ea67e43a2b299bcc9803e2f6372fd7019b8b0abbdc30"
     },
     {
       "path": "agent-manifest.json",
-      "sha256": "f71cd455788762a47aeb7f0b29ee9fbeb17c46a0056b9b3e8b652aea293e1364"
+      "sha256": "792af95f1b866a8ff5bb8be8b152ac955b72a03adb0437b3741e69df8b6ed237"
     },
     {
       "path": "agents/LICENSE",
@@ -528,151 +528,155 @@
     },
     {
       "path": "agents/qa-accessibility.md",
-      "sha256": "c8e2a7343b1bbc4b8c3d3cd8f512b560b04935d67cc940815829275522e79a0f"
+      "sha256": "1776b159378ee3d46731a2d5bf0535c59f2645e86d283431ea71fc4d360339a9"
     },
     {
       "path": "agents/qa-analysis.md",
-      "sha256": "99c3188c61a8721ca81e8a61bf01c3729d35197cdfdb6b786fedca07877409c4"
+      "sha256": "4c223f0e3c1a02653d3b6ad9c81b12df17f980b81de81b40b717cc7fe72f537f"
     },
     {
       "path": "agents/qa-architect.md",
-      "sha256": "ffc362ffe08c215cd31c0c0ae11b37c48138ebe0f80b255a2968072f12ef1d19"
+      "sha256": "0c25c2b6a158136890a58d636fdde50841c473a307afe0cfe53f109d9f83f86e"
     },
     {
       "path": "agents/qa-automation.md",
-      "sha256": "b91a5aa3c6797182f158c190ab79453f330a736c2a7f43403d9dc7cd38d88d62"
+      "sha256": "3c29b9bab46081b8597b71c197d1c9edfa34747ca7d9306d39d9db5abb422833"
     },
     {
       "path": "agents/qa-bottleneck-analysis.md",
-      "sha256": "5b872e2c38f3471482a8b123a3f1e0272bb8b5a6417ac21cf77fe2082dc7fb5c"
+      "sha256": "7d81e828db8df4e4ff47e5438ff63a7f0ae5350f97bda9a7737a7e9feda94e16"
     },
     {
       "path": "agents/qa-browser.md",
-      "sha256": "d18ec4f9218af3b42eb8ef84357d73a74ded255e0bb0f357c1d5c8d9a26ca373"
+      "sha256": "adc6b84b806b1c3901fa2b008a3af7efc984f6a3f10ce94b9bb75fdecd225e89"
     },
     {
       "path": "agents/qa-data-quality.md",
-      "sha256": "54b6465dee4463fdeafc8606d98eef0ada49969068024f8262920a95f5f60f01"
+      "sha256": "a3816a5ccc22c6cf13c589a4fdd5634ccaec1569b5213061027450929597a292"
     },
     {
       "path": "agents/qa-engineering.md",
-      "sha256": "ff6236bb7bf7879d686f2a6d3f8eb515d9cab42ec978b82b88af9d90068b8536"
+      "sha256": "a5663133a577a85a2c4a10f30a6e1a1ce05fdc04775b8cb3781e4b603af7fff6"
     },
     {
       "path": "agents/qa-fix-implementation.md",
-      "sha256": "9b74a29e3ea76e4baa4bca065d4b6da5b758d70ddf36b101ac167039ea661809"
+      "sha256": "90a2423981323d4d1f5982b0f31338b6c7b66eb36deec4e886ca05d0535a62ec"
     },
     {
       "path": "agents/qa-fix-proposal.md",
-      "sha256": "d047746dd37f2606d54c8d79cd473401dcd3e585dedc47b45892740955ac17d3"
+      "sha256": "5d72f2d9203cdca8ef3e3eef778864c6b71a680f9866f4da43a7dff9cb124e05"
     },
     {
       "path": "agents/qa-framework.md",
-      "sha256": "0d99f235d1720aaa48ea0193e2c617bccdb01a5b68e40fda61e2f3a0836facc9"
+      "sha256": "85daa54821edc31c599077b278b49948aa3d4157108592c2fba151fbde66440a"
     },
     {
       "path": "agents/qa-functional-architecture.md",
-      "sha256": "a46c40870c729bc740ff5f2cc142275b559e7cb63b9d59127385364bce9b7b88"
+      "sha256": "2c684741586316b26aa680de625fd12a829f1e0f89f0c6891006b4e00f84368b"
     },
     {
       "path": "agents/qa-jmeter.md",
-      "sha256": "24908f54ebeac8544eb9deb6749fa851ac1825b98291ab09058bf9c31c0cb69d"
+      "sha256": "cee008ea0b82d474ed9da8480864bd16d545a58f030b397f2c71adc8327a7966"
     },
     {
       "path": "agents/qa-knowledge.md",
-      "sha256": "2ec2e508f889fa45d4025d567843281b25ddd3664122cf6b7a0219442f6bef8c"
+      "sha256": "b038a089630f1306694c1aa843bdd72154ea5f3eb937a1e73e9162815353860d"
     },
     {
       "path": "agents/qa-mcp-appdynamics.md",
-      "sha256": "7f5dea8dcea7f4bda7ef8022751dbfec6e25a42e5ae74340429dc1122f9a795a"
+      "sha256": "3978ed2063862570ddc606392fffa1ff89ad5f50591d96c95ea38459b86c2fc9"
     },
     {
       "path": "agents/qa-mcp-confluence.md",
-      "sha256": "53ff894cc83b3734cd728bf57362bd889ca505eae06318b8da18d14f89bf8dec"
+      "sha256": "918002f0cee53edf8d8c784d35cee73c09fac9f30992e5dfa57cca7e7b1f9925"
     },
     {
       "path": "agents/qa-mcp-datadog.md",
-      "sha256": "1bf67c5079bf3a85dd69f152d0e20ffd437efcf7263afa8e20c7e99c51185a54"
+      "sha256": "ca01644b36fab74a9ab58ad46eaf807d787486c54d3d9a3e26e2cd9696d84730"
     },
     {
       "path": "agents/qa-mcp-dynatrace.md",
-      "sha256": "e67a2fc9e5abe91e51f4d0cd7472af86ba751a0f7c536b4558f56e74f78db795"
+      "sha256": "dcb63a63608873b035100d7733d97abd47662c87dc4fed6c3ac80a4721a9b9b7"
     },
     {
       "path": "agents/qa-mcp-jira.md",
-      "sha256": "faad27e65952ebade90cfecd7c9124c1a19bebfa1725c8a0e53fedd6f9d6bd61"
+      "sha256": "f2314e577cd79f35a9fedb9931bd6e6c774763b6cca6e72cf3cc147d643a0a39"
     },
     {
       "path": "agents/qa-mcp-neoload.md",
-      "sha256": "88380cd99ed355c845009a01f655d5456980152993a696965b2392acfac0f612"
+      "sha256": "a1c49bd6148ff7b02ab075d0c98e9685a223bbfa2270745bacbb0478342d0141"
     },
     {
       "path": "agents/qa-mcp-splunk.md",
-      "sha256": "0721e63c143a2da315e394888201564015e9d828984954017acb144ff42e3c5e"
+      "sha256": "ab90d00702f40ef6ff02b5ea1489b4e4a3e467563dda287388c08c81b31019c0"
     },
     {
       "path": "agents/qa-orchestrate.md",
-      "sha256": "fccc6834a9fc593ff65e1cbf2de7f6f3c8e19a00fbe1e1f33590d1c525cbe4bf"
+      "sha256": "e6892d1f673c5ccff990c3e4bbbc10a2b0901786a6f4a3a5a74898e9ace089b4"
     },
     {
       "path": "agents/qa-performance-engineering.md",
-      "sha256": "36f2c312354c408cccc54d9c6d310dd5d19e04799e7bed240b15aeda237086db"
+      "sha256": "0050e5d0f581f8654150ca3f3d2d51b7f3f2bad90167c791abf5c9138768423f"
     },
     {
       "path": "agents/qa-performance-retest.md",
-      "sha256": "913e1ca503ce4942059b02aa727a320390d574f68504acd3731a7b2cdda8c7d9"
+      "sha256": "bef7d38c06a44aa9633c8714737fe2f6ebfc17ea41f9ed3d03bd7a9d6aaea880"
     },
     {
       "path": "agents/qa-performance.md",
-      "sha256": "0f2c1e1944a2ef6e80293a19367574e5f896138b57ae9ced99ea38dd3856a710"
+      "sha256": "7f5960b32ea7bb9ebc38af7af5fa6b248ba2232a8259cb8ecff41d6d4d7af6fd"
     },
     {
       "path": "agents/qa-rca.md",
-      "sha256": "5f19310a8600711263c833ec351411b9091f6c9b92d2a169b7508ea0615869df"
+      "sha256": "c1c8259c90984a052162dda63b9db055534c6ec8377258a3d31356171bf95c8f"
     },
     {
       "path": "agents/qa-recording.md",
-      "sha256": "d653fdd4cd8005d66eb1fea1260f0189755fa0e31b2eb6f7f4acd7191dde627e"
+      "sha256": "875c8bb7f98df05cd0a88a38500f7d94ecc397f1ecee3c8a6571b0b577105513"
     },
     {
       "path": "agents/qa-reporting.md",
-      "sha256": "f92a93143f025cc2c07ee69cb0684482efa9721184c5ae4bd0aff4783b1055ee"
+      "sha256": "b71e334996fa636c8c623724377767ac255a82f4a6a697ca945158c4f1b9e0f6"
     },
     {
       "path": "agents/qa-resilience.md",
-      "sha256": "7c834763f06c0fd28f3260be576d7d3f6e4230a65f129195365f85bd9df6a4e1"
+      "sha256": "6c13810ae75d0b71004cf7e19a7cff5ee013ebf2784c077363e935fa222cea27"
     },
     {
       "path": "agents/qa-security.md",
-      "sha256": "d15aa5825b93fe047f5fa09fd45446899c54daa80ee7a8053bf68f9f1600f3d9"
+      "sha256": "7e98af0b3fac58c8a41516d5339b9600c91051d0450d04956931f4456b518918"
     },
     {
       "path": "agents/qa-setup.md",
-      "sha256": "140fd2ae671544abb8788a4d39bf60e88056d1ecaa560cbb9c75ae8db5c96cf3"
+      "sha256": "bfc41c01d4111afe10a561f715cbbb5a93a96fa65ebc4cc39aaa017a09e2f7d9"
     },
     {
       "path": "agents/qa-solution-architecture.md",
-      "sha256": "6bf89ed58e3b8cfff6134cc74d6058566a8fc70f4b5f2138de846ca5e933e2ab"
+      "sha256": "1c04ad769d02eff2c1dc1c8c873c1c58b36fbc3d8477d6fc8ba452116b3a2e91"
     },
     {
       "path": "agents/qa-stack-discovery.md",
-      "sha256": "6ebfb26c7e43bc571118f6695f7d77b75d888325bd1f40d4f03c4bbf4978a992"
+      "sha256": "a488ea6e6f9a6c3a02dd99561e57984e41827eca784262638300f3143a857e98"
     },
     {
       "path": "agents/qa-telemetry-correlation.md",
-      "sha256": "e585462e1049359ed004f43599f155d08379744cbe89da829fe7109b9b916a6b"
+      "sha256": "0f039b097c7cdf43204a33b56258c749ad23b7069c5061f09c7c80b2e77c8c47"
     },
     {
       "path": "agents/qa-test-design.md",
-      "sha256": "16483071aa24a14e87ab0cb429ad3cf6b391db8548ee0a46b025deeb79b093c5"
+      "sha256": "3bb8314ae8fd58cdb002178a98b27b0a34ffac0fa0f25230cc4aed302ab2e6b8"
     },
     {
       "path": "agents/qa-test-execution.md",
-      "sha256": "746f671d464a6f575b9939124c47a83ea58a2268c6eab7be3ec1620da436ce69"
+      "sha256": "84ce149c7d84d0b7ddfff39aa00c236819c4e2e658012c28414993cb4805ee66"
     },
     {
       "path": "agents/qa-workload-model.md",
-      "sha256": "32066d65ce5fe7d809e266a2869e692ae32761dfc6921dbae1d7430e5307af96"
+      "sha256": "7d2ccf793aa8afbb86e9779c0ab421d6c9a711b3bc899c05efabdb40ab1f5221"
+    },
+    {
+      "path": "contracts/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
     },
     {
       "path": "contracts/ARCHITECTURE-RECORDS.md",
@@ -692,7 +696,7 @@
     },
     {
       "path": "contracts/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "contracts/DATA-MODEL.md",
@@ -716,7 +720,7 @@
     },
     {
       "path": "contracts/KNOWLEDGE.md",
-      "sha256": "5aee1e7c42a4a4824610fd528e7459f620b37546e20763770123219211f43da7"
+      "sha256": "95a09a14673f561cee72b85d3958a366d74f366ea7adc125de79557147dfd922"
     },
     {
       "path": "contracts/NATIVE-EXECUTION.md",
@@ -739,6 +743,10 @@
       "sha256": "b33f783f03cc23c26b899d197bbf979fa7eedd7353443569c1f957b3262bfc78"
     },
     {
+      "path": "contracts/knowledge-domains.json",
+      "sha256": "e18feab468a7ccf61d53ab299594aeca28326b23b4176d7aef04058d5baf9891"
+    },
+    {
       "path": "contracts/rca.schema.json",
       "sha256": "32090faf5aae5491c89eaf2484c1cfefc485727304c1ee8bb6262cf9f97e2c4d"
     },
@@ -753,6 +761,10 @@
     {
       "path": "docs/AGENT-COORDINATION.md",
       "sha256": "d7312377443a0c85bccfee10d90f7a9e386b06149f97c548786a9a81fd2a710b"
+    },
+    {
+      "path": "docs/APPLICATION-KNOWLEDGE.md",
+      "sha256": "0c15eeaeacc220088696595a4847305215ba5770371720aa641483840bbda833"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -831,6 +843,10 @@
       "sha256": "b28c8da266c978abcc4b7e84ab3e10ae3808cb1e2fb1727ad2492e4ee22d782e"
     },
     {
+      "path": "docs/application-knowledge-demo-evidence.json",
+      "sha256": "3704af1ea088f1fe01ebeecc14ff7bedc05ab6d854f2e7e9d259ecb16ca9e10d"
+    },
+    {
       "path": "docs/gap-review.json",
       "sha256": "af1d2a009c4616a33d438e55c9751dbe4736625894285020484f46471d444939"
     },
@@ -853,6 +869,10 @@
     {
       "path": "examples/agent_workflow_smoke.py",
       "sha256": "264149f353370d42c5a2c4e0603b96d1c40e82ec669e8849e4f9df90d8b3dbe0"
+    },
+    {
+      "path": "examples/application_knowledge_smoke.py",
+      "sha256": "fde289cbf0831b1db54fcd7496edb9001242516c2755f779736c446e282e1a06"
     },
     {
       "path": "examples/jmeter-mcp-read.json",
@@ -955,6 +975,10 @@
       "sha256": "d9b0e636bd836639f1722fb4499bcfa9fa5c1df7bd17ee9d6177d3e29c4f2a4f"
     },
     {
+      "path": "scripts/application_knowledge.py",
+      "sha256": "34552044ad4b218a16a9f05fe76bd1f7c82a23303a1bdcf5fd06f68396d65eab"
+    },
+    {
       "path": "scripts/architecture_checks.py",
       "sha256": "eb28300515730ebdbf27123761b8b699f15e842d9eec70382aae14df4d67d004"
     },
@@ -1000,7 +1024,7 @@
     },
     {
       "path": "scripts/sync_package.py",
-      "sha256": "4f97ba0a5590d0b087431bcc68b5f8ff0c59c6eef5ca0b419d6cd7e02292b502"
+      "sha256": "e89a1e8f4f17e471803368f949e7a858da1e2d1f0d5aac1613a682291e2e9b4f"
     },
     {
       "path": "scripts/test_agent_demo.py",
@@ -1009,6 +1033,10 @@
     {
       "path": "scripts/test_agent_workflow.py",
       "sha256": "0ffddc3b09145ba45f1dbb5e634ed7f6bb638b39f0f3766c280d6c87a4c89c77"
+    },
+    {
+      "path": "scripts/test_application_knowledge.py",
+      "sha256": "82e3f44d14f08a842a7affaadb0b0f2b86407ce3b525e03e5d2e427039d59069"
     },
     {
       "path": "scripts/test_architecture.py",
@@ -1072,7 +1100,7 @@
     },
     {
       "path": "skill-definition.json",
-      "sha256": "94ac5b5ae4e9a47738072c52c9c5f4559422e0175fcd3bf61abeb14a46523f14"
+      "sha256": "1b953e2b6cbe383fa9a5db2da0b45794b35198ad7cdab843879e040c5f2cce34"
     },
     {
       "path": "skills/qa-accessibility/LICENSE",
@@ -1087,12 +1115,16 @@
       "sha256": "e4be31eb6d67c405d7e6e1aebc778c460f714dd1eadeea9d496bb29279d53eb9"
     },
     {
+      "path": "skills/qa-accessibility/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-accessibility/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-accessibility/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-accessibility/references/INTERACTION.md",
@@ -1100,7 +1132,7 @@
     },
     {
       "path": "skills/qa-accessibility/references/ROLE.md",
-      "sha256": "36a5e16e6053a364b276d2ec5ce62055f988bae36a4fc52716d56f45d1bdb506"
+      "sha256": "535862828a823b73924233fc98b4dd61ff8e0be68c24d7bec78d6c434b876786"
     },
     {
       "path": "skills/qa-accessibility/references/WORKFLOW-HANDOFF.md",
@@ -1115,8 +1147,12 @@
       "sha256": "8d729d3eb889074458100a85c50ec37869eaedda73de5bf56f954aeaff7fc369"
     },
     {
+      "path": "skills/qa-analysis/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-analysis/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-analysis/references/EVIDENCE.md",
@@ -1132,7 +1168,7 @@
     },
     {
       "path": "skills/qa-analysis/references/ROLE.md",
-      "sha256": "dee66e8221dcdef1af844ac00b7ddf9f49ba8e74cfba3680c68a5a3a854f038e"
+      "sha256": "62005c32603e441e043b99b59e46f8049a5f466784153ac951db21dff250c7da"
     },
     {
       "path": "skills/qa-analysis/references/WORKFLOW-HANDOFF.md",
@@ -1147,6 +1183,10 @@
       "sha256": "aae616cd5f4b97f40587f650fed498f11530ae7d614699c14890f1d52dfcfac3"
     },
     {
+      "path": "skills/qa-architect/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-architect/references/ARCHITECTURE-RECORDS.md",
       "sha256": "8d81d1d251d08d73dbcd5263545bb0734cd11577e14f6de757b2220baa9b239c"
     },
@@ -1156,7 +1196,7 @@
     },
     {
       "path": "skills/qa-architect/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-architect/references/INTERACTION.md",
@@ -1164,11 +1204,11 @@
     },
     {
       "path": "skills/qa-architect/references/KNOWLEDGE.md",
-      "sha256": "5aee1e7c42a4a4824610fd528e7459f620b37546e20763770123219211f43da7"
+      "sha256": "95a09a14673f561cee72b85d3958a366d74f366ea7adc125de79557147dfd922"
     },
     {
       "path": "skills/qa-architect/references/ROLE.md",
-      "sha256": "09b062d52c1851ff666b883f065b2438d60e9f61f6bbd0ab8a02f3d978736837"
+      "sha256": "19efb05a40aa9492f3f0f0ebd2c1203a4e8cd2c2c799976d41a04df49b5050cb"
     },
     {
       "path": "skills/qa-architect/references/WORKFLOW-HANDOFF.md",
@@ -1183,12 +1223,16 @@
       "sha256": "10727708709ca370acdf713b3f2b03540161fd72be9021f02f52f1110c5831a4"
     },
     {
+      "path": "skills/qa-automation/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-automation/references/AUTOMATION.md",
       "sha256": "836046e60421fa77bbc285c21c49d8e6afae4c81a985fab967fcbafa29545d1f"
     },
     {
       "path": "skills/qa-automation/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-automation/references/INTERACTION.md",
@@ -1200,7 +1244,7 @@
     },
     {
       "path": "skills/qa-automation/references/ROLE.md",
-      "sha256": "5e4d414b6825ccd26a04369e0ca62e1a108ec3451b4819e58080b55cbedc5e01"
+      "sha256": "e96848ced20187ca52746469a6e526bd2e5162892797428c7dd85d725f525e5f"
     },
     {
       "path": "skills/qa-automation/references/WORKFLOW-HANDOFF.md",
@@ -1215,8 +1259,12 @@
       "sha256": "b8f593894cca42c902e762505741f155c7188426e65bbb5ae3a34f05b8651c26"
     },
     {
+      "path": "skills/qa-bottleneck-analysis/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-bottleneck-analysis/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-bottleneck-analysis/references/ENGINEERING.md",
@@ -1228,7 +1276,7 @@
     },
     {
       "path": "skills/qa-bottleneck-analysis/references/ROLE.md",
-      "sha256": "1e80e1a09af1ad227fbcbb43e335b8f5891870ef5d1255052467ad93327f7e08"
+      "sha256": "687a504f896a3fe44d4d5eeec8a8a497d3f9d977c49a8b7269c39ce0aef2dca3"
     },
     {
       "path": "skills/qa-bottleneck-analysis/references/WORKFLOW-HANDOFF.md",
@@ -1243,12 +1291,16 @@
       "sha256": "0d7f1e2b6766f0dc4d7e2aaef8cb287303a2ceb777ae9af4d3d986485a8774dc"
     },
     {
+      "path": "skills/qa-data-quality/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-data-quality/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-data-quality/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-data-quality/references/DATA.md",
@@ -1260,7 +1312,7 @@
     },
     {
       "path": "skills/qa-data-quality/references/ROLE.md",
-      "sha256": "0e08c5c478f08ab9a88a3eccc901b5446bf458bdefd1c1c92589161be64444d3"
+      "sha256": "ef6b17f1964547953dc10e996869822ef842b00131a4b17039eba2b8d457488d"
     },
     {
       "path": "skills/qa-data-quality/references/WORKFLOW-HANDOFF.md",
@@ -1275,8 +1327,12 @@
       "sha256": "19bfc4850f57bcfdd9f574314b08597e1ed7a3ca005ef19d893145fbb7150983"
     },
     {
+      "path": "skills/qa-engineering/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-engineering/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-engineering/references/ENGINEERING.md",
@@ -1292,11 +1348,11 @@
     },
     {
       "path": "skills/qa-engineering/references/KNOWLEDGE.md",
-      "sha256": "5aee1e7c42a4a4824610fd528e7459f620b37546e20763770123219211f43da7"
+      "sha256": "95a09a14673f561cee72b85d3958a366d74f366ea7adc125de79557147dfd922"
     },
     {
       "path": "skills/qa-engineering/references/ROLE.md",
-      "sha256": "b06d02e0d87c3348958d46dbf1e9cb7ecd5a5e78844499e2808f2982c10e2a8b"
+      "sha256": "7fdfc7a8d1868d8587cd9d2103def9be83727719f4fc298aea2ab20077cebb5a"
     },
     {
       "path": "skills/qa-engineering/references/WORKFLOW-HANDOFF.md",
@@ -1311,12 +1367,16 @@
       "sha256": "c8ef221f7d1385dc4e84c57191b7e680537b04babd88007be4e364f3e5e46a20"
     },
     {
+      "path": "skills/qa-fix-implementation/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-fix-implementation/references/AUTOMATION.md",
       "sha256": "836046e60421fa77bbc285c21c49d8e6afae4c81a985fab967fcbafa29545d1f"
     },
     {
       "path": "skills/qa-fix-implementation/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-fix-implementation/references/ENGINEERING.md",
@@ -1332,7 +1392,7 @@
     },
     {
       "path": "skills/qa-fix-implementation/references/ROLE.md",
-      "sha256": "4bc8898278fa3ac9890aaa95ff3ac2c82f2d751d240df9025617999d696f4d23"
+      "sha256": "3b254ef7841c61eb627b62cfc057f9cae9c1577afd4919c0f354fb1f64054d61"
     },
     {
       "path": "skills/qa-fix-implementation/references/WORKFLOW-HANDOFF.md",
@@ -1347,8 +1407,12 @@
       "sha256": "2ba250d6784c5e730e6c7ea4c3202d9c88c6451415d4cd0ba2b7865c920b821f"
     },
     {
+      "path": "skills/qa-fix-proposal/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-fix-proposal/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-fix-proposal/references/ENGINEERING.md",
@@ -1364,7 +1428,7 @@
     },
     {
       "path": "skills/qa-fix-proposal/references/ROLE.md",
-      "sha256": "53f86c681e36747fd156314202fdd388752e75cf07ba282e72156fde75019aa8"
+      "sha256": "6621734bce9eec57ecbf96f533791df32296763185a4b889fb39d571d005c862"
     },
     {
       "path": "skills/qa-fix-proposal/references/WORKFLOW-HANDOFF.md",
@@ -1379,8 +1443,12 @@
       "sha256": "f351171939c27ac2a71a5b5dc44ad0837ff6b05710bee86fd9b3869b9209e8bf"
     },
     {
+      "path": "skills/qa-framework/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-framework/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-framework/references/INTERACTION.md",
@@ -1388,7 +1456,7 @@
     },
     {
       "path": "skills/qa-framework/references/ROLE.md",
-      "sha256": "1388f36571b286cb9f07db1f57e084716fbd4d5d7b5f24c4b73a98ac85b578d3"
+      "sha256": "f8fbf26d7a341bc9e8d0ef3758428a05851c4874cc34dbdee45f81c80f660274"
     },
     {
       "path": "skills/qa-framework/references/WORKFLOW-HANDOFF.md",
@@ -1403,12 +1471,16 @@
       "sha256": "9fd50b54a4d94258f723b5c3e23579e90a8c7c76e4d20bb3f43ecb92c5b7bbea"
     },
     {
+      "path": "skills/qa-functional-architecture/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-functional-architecture/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-functional-architecture/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-functional-architecture/references/INTERACTION.md",
@@ -1416,7 +1488,7 @@
     },
     {
       "path": "skills/qa-functional-architecture/references/ROLE.md",
-      "sha256": "29c7f0dc553549c2a5b8555069ee9775786ccd24d4765b78110758fbaac38a10"
+      "sha256": "3872f2ee7a3fb2558157d0e328bae31df2499addba0eddbb71185216cab72923"
     },
     {
       "path": "skills/qa-functional-architecture/references/WORKFLOW-HANDOFF.md",
@@ -1431,8 +1503,12 @@
       "sha256": "c5c6334a00fdf57ea502103eaf139058b585a6891b5609608fea48087fd42c61"
     },
     {
+      "path": "skills/qa-jmeter/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-jmeter/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-jmeter/references/ENGINEERING.md",
@@ -1460,7 +1536,7 @@
     },
     {
       "path": "skills/qa-jmeter/references/ROLE.md",
-      "sha256": "dbd1496a0e92676e725936e49a722bff75bb6cc70a07748e73c65d6fd1f35646"
+      "sha256": "e6006af318c14bb8d19b0f314108889511874ddbe2514076aa3eb947f300f798"
     },
     {
       "path": "skills/qa-jmeter/references/WORKFLOW-HANDOFF.md",
@@ -1475,8 +1551,12 @@
       "sha256": "c535d276f4cc154a6dca3714909f3699cce48401226252cbccad13e6ea57dbef"
     },
     {
+      "path": "skills/qa-knowledge/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-knowledge/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-knowledge/references/FLOW-DOCUMENT.md",
@@ -1492,11 +1572,11 @@
     },
     {
       "path": "skills/qa-knowledge/references/KNOWLEDGE.md",
-      "sha256": "5aee1e7c42a4a4824610fd528e7459f620b37546e20763770123219211f43da7"
+      "sha256": "95a09a14673f561cee72b85d3958a366d74f366ea7adc125de79557147dfd922"
     },
     {
       "path": "skills/qa-knowledge/references/ROLE.md",
-      "sha256": "61dc724fb0eafef0d82d272b7f3f489218725f1998fa521162bc13bfcaa32b08"
+      "sha256": "a7875b7a0b2695eb4a4908fecce6e4b9f96d3fbe349fa45f8eded54902452c3f"
     },
     {
       "path": "skills/qa-knowledge/references/WORKFLOW-HANDOFF.md",
@@ -1511,12 +1591,16 @@
       "sha256": "cb8f845f59638a9fd25a356161cd8645f07e674f71c24738a82b8c31ac7c81ff"
     },
     {
+      "path": "skills/qa-mcp-appdynamics/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-appdynamics/references/CONNECTOR.md",
       "sha256": "901fd34e1752418e5b94f5cfb03c1121cc9b1c164a3082ba7cb998253770d383"
     },
     {
       "path": "skills/qa-mcp-appdynamics/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-appdynamics/references/ENGINEERING.md",
@@ -1532,7 +1616,7 @@
     },
     {
       "path": "skills/qa-mcp-appdynamics/references/ROLE.md",
-      "sha256": "74f74d4691d73f26f994521519bbed36eb623cc5f0897c074b92c04b08fd7106"
+      "sha256": "b8824ece2072d4371ff6cf85196615ad1120858fbf6354b9bcb7f2f0ecbda7f1"
     },
     {
       "path": "skills/qa-mcp-appdynamics/references/WORKFLOW-HANDOFF.md",
@@ -1547,12 +1631,16 @@
       "sha256": "15b324c189aa69ce61dc85bffaf079eff1eb83cdb5d4c1cc3b155e89f5e1b5f4"
     },
     {
+      "path": "skills/qa-mcp-confluence/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-confluence/references/CONNECTOR.md",
       "sha256": "667ade62df14afbfe7dbfb195a300d91dca7823e7afa82995f2f47a30ffdbf77"
     },
     {
       "path": "skills/qa-mcp-confluence/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-confluence/references/ENGINEERING.md",
@@ -1564,7 +1652,7 @@
     },
     {
       "path": "skills/qa-mcp-confluence/references/ROLE.md",
-      "sha256": "dd694c1e3b951a880f6e9aac084f731f95e4dc74148d3601ea903855edee40c6"
+      "sha256": "d134d663ea162c2ea25ed9b4f639e0e26e045679a695aa9e84f186aaca5cb482"
     },
     {
       "path": "skills/qa-mcp-confluence/references/WORKFLOW-HANDOFF.md",
@@ -1579,12 +1667,16 @@
       "sha256": "f7ec4df2a1b67709b4a65875776bfe0d718c6eb5ed1ef419f3400e83aac0acea"
     },
     {
+      "path": "skills/qa-mcp-datadog/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-datadog/references/CONNECTOR.md",
       "sha256": "973ab573e1c0dc8a4a058ab95ef3b3b98c7d507a29d0eef8c4c383466c5b6c03"
     },
     {
       "path": "skills/qa-mcp-datadog/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-datadog/references/ENGINEERING.md",
@@ -1600,7 +1692,7 @@
     },
     {
       "path": "skills/qa-mcp-datadog/references/ROLE.md",
-      "sha256": "7e517937fa166084183f145a45af9f3fdac35d30b84ff39482d0f676c5339a16"
+      "sha256": "d246eff726bd68cf2e0df6d24848e660094043e772c81cf47038cac9b46f32bc"
     },
     {
       "path": "skills/qa-mcp-datadog/references/WORKFLOW-HANDOFF.md",
@@ -1615,12 +1707,16 @@
       "sha256": "c05cb521b9191c2527bfe4e981a3bef47219e49332ca82438910ec5c7f1bc2d3"
     },
     {
+      "path": "skills/qa-mcp-dynatrace/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-dynatrace/references/CONNECTOR.md",
       "sha256": "069528b3d16e0d188ea724ec2f37a6fa38b28d1804d00cf4226c2a7ccceb3349"
     },
     {
       "path": "skills/qa-mcp-dynatrace/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-dynatrace/references/ENGINEERING.md",
@@ -1636,7 +1732,7 @@
     },
     {
       "path": "skills/qa-mcp-dynatrace/references/ROLE.md",
-      "sha256": "590c8b8d13e42730362f4ad8fbd2392661571a6b9b0915c7721283489687d488"
+      "sha256": "087ae57d992123a705eee177210f8281a022eb606dc103ffc0cc329f83f44f14"
     },
     {
       "path": "skills/qa-mcp-dynatrace/references/WORKFLOW-HANDOFF.md",
@@ -1651,12 +1747,16 @@
       "sha256": "4a376aed8f1f394d04477c71f1da7cc20757c13c32ea84ae6b7a0383239d10bd"
     },
     {
+      "path": "skills/qa-mcp-jira/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-jira/references/CONNECTOR.md",
       "sha256": "896e11ce64abe803acb48ebf1d17f30672b7ad24b9c9c4487c99c06f28505310"
     },
     {
       "path": "skills/qa-mcp-jira/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-jira/references/ENGINEERING.md",
@@ -1668,7 +1768,7 @@
     },
     {
       "path": "skills/qa-mcp-jira/references/ROLE.md",
-      "sha256": "4e3c5dbe1423abafac3b4de0a4f5817448283e1dfe9fae76cffe48965588cc8a"
+      "sha256": "64b9075912f8edbc25339e3d9a0673959adb56b3c1cd1ac3aeabf1eef34baf81"
     },
     {
       "path": "skills/qa-mcp-jira/references/WORKFLOW-HANDOFF.md",
@@ -1683,12 +1783,16 @@
       "sha256": "e933a094402db7dc11efd1a418509ee5f3432ffa0d4d05987214d2d948878bf8"
     },
     {
+      "path": "skills/qa-mcp-neoload/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-neoload/references/CONNECTOR.md",
       "sha256": "2961678c4c248cfbec2393df6b6fb419c0818050b70a1a4b73c81fd5afb78356"
     },
     {
       "path": "skills/qa-mcp-neoload/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-neoload/references/ENGINEERING.md",
@@ -1704,7 +1808,7 @@
     },
     {
       "path": "skills/qa-mcp-neoload/references/ROLE.md",
-      "sha256": "84707465d1bfc2551e651c87cdc07dd1af58cf1ed2aeb8d9dcfe935269694775"
+      "sha256": "78e4c48926b69e163168fb308ce8c8b252a81a7b23e209d7950e314dfff783cb"
     },
     {
       "path": "skills/qa-mcp-neoload/references/WORKFLOW-HANDOFF.md",
@@ -1719,12 +1823,16 @@
       "sha256": "9ccbf455275329fbad24ef07f8db03a3997277351c72e42040e22881cc89c1b5"
     },
     {
+      "path": "skills/qa-mcp-splunk/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-mcp-splunk/references/CONNECTOR.md",
       "sha256": "de6e915649147790687de52b2c4c646c26f3dbafaa87d3da84d529f0a883771f"
     },
     {
       "path": "skills/qa-mcp-splunk/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-mcp-splunk/references/ENGINEERING.md",
@@ -1740,7 +1848,7 @@
     },
     {
       "path": "skills/qa-mcp-splunk/references/ROLE.md",
-      "sha256": "b4c04dc06b6a9b01503bfd131be11f3b35ac33dc39b7a5d41ba811bf78fd1fe8"
+      "sha256": "bfb9f5de23a75c1bc0c6fc6976a16c528a74df440d35a5165ede25870969e108"
     },
     {
       "path": "skills/qa-mcp-splunk/references/WORKFLOW-HANDOFF.md",
@@ -1755,8 +1863,12 @@
       "sha256": "3ccaaadebbc18a885929d2dc4e5d6225b9cd09da958932cbefd946edacd3d271"
     },
     {
+      "path": "skills/qa-orchestrate/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-orchestrate/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-orchestrate/references/INTERACTION.md",
@@ -1764,11 +1876,11 @@
     },
     {
       "path": "skills/qa-orchestrate/references/KNOWLEDGE.md",
-      "sha256": "5aee1e7c42a4a4824610fd528e7459f620b37546e20763770123219211f43da7"
+      "sha256": "95a09a14673f561cee72b85d3958a366d74f366ea7adc125de79557147dfd922"
     },
     {
       "path": "skills/qa-orchestrate/references/ROLE.md",
-      "sha256": "0410f69934acf53be6d65d85dcaccf564b9bb5e4a6ce5fb5c3d433de4308c8af"
+      "sha256": "8351ef38694c0dbb3447cda184bf7130331b44af1961f175cf1937c76e9c7788"
     },
     {
       "path": "skills/qa-orchestrate/references/WORKFLOW-HANDOFF.md",
@@ -1783,8 +1895,12 @@
       "sha256": "9bdae6d1f575824adf594633459d95a926f487010e8fa3fcc0ee4fa8a0323f8d"
     },
     {
+      "path": "skills/qa-performance-engineering/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-performance-engineering/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-performance-engineering/references/ENGINEERING.md",
@@ -1804,7 +1920,7 @@
     },
     {
       "path": "skills/qa-performance-engineering/references/ROLE.md",
-      "sha256": "3af9f17a5db05c4c98df4d38ca34b8a829cf5f58170b86be7f0f3ad2f517492c"
+      "sha256": "cbe9249c64c936bd86e19368e1879f8d7ce23ba18f4edd9a0372cfb1a8b6c082"
     },
     {
       "path": "skills/qa-performance-engineering/references/WORKFLOW-HANDOFF.md",
@@ -1819,8 +1935,12 @@
       "sha256": "6a0ea0b99ef7127e835a0da3fee1f0d4951b865594accb0fab8fe5e359c3980d"
     },
     {
+      "path": "skills/qa-performance-retest/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-performance-retest/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-performance-retest/references/ENGINEERING.md",
@@ -1832,7 +1952,7 @@
     },
     {
       "path": "skills/qa-performance-retest/references/ROLE.md",
-      "sha256": "810a6117dd28a26e40fd6105b0d2fea253d0588836a5eddcdd671db6a713935c"
+      "sha256": "e80f270c7eef21b02ca7ea27fd6a0a0da964a1dc922382b3621451b32663a144"
     },
     {
       "path": "skills/qa-performance-retest/references/WORKFLOW-HANDOFF.md",
@@ -1847,8 +1967,12 @@
       "sha256": "2a191e8d82a49d7a59415e0007e7673d9984357cd7f0ccf6a9f32c8af2afe2ab"
     },
     {
+      "path": "skills/qa-performance/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-performance/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-performance/references/ENGINEERING.md",
@@ -1868,7 +1992,7 @@
     },
     {
       "path": "skills/qa-performance/references/ROLE.md",
-      "sha256": "55a818866696edd41ba619b3b94daaf35586f236680063cc6ca3ffe79ce755b5"
+      "sha256": "fe08f03afb0a92a4acba922a9d41cddebb342e93d0ffbc7a3f8f2050600da7d6"
     },
     {
       "path": "skills/qa-performance/references/WORKFLOW-HANDOFF.md",
@@ -1883,12 +2007,16 @@
       "sha256": "37aeba5f6e96a4bedbc6dcc4969a5d690cc51462f76a0d96ec7052cf5973a195"
     },
     {
+      "path": "skills/qa-playwright/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-playwright/references/BROWSER.md",
       "sha256": "c14cc258cadc9a0abc7744ec3f81b9bb7a3bc4d6959fba2fa4856cac95862645"
     },
     {
       "path": "skills/qa-playwright/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-playwright/references/INTERACTION.md",
@@ -1900,7 +2028,7 @@
     },
     {
       "path": "skills/qa-playwright/references/ROLE.md",
-      "sha256": "48e5fead471557c1b4541a56da015637d4b85b673182a01ae7b8af420ffd79cc"
+      "sha256": "5a8fe53d8664ff9fa048e1ce69ea25cd5af0e0e35d37276f4188d6c2f2b77190"
     },
     {
       "path": "skills/qa-playwright/references/WORKFLOW-HANDOFF.md",
@@ -1915,8 +2043,12 @@
       "sha256": "39755cc800c9935fa515a4439227dc3c56090b3d3b96e1e231eda2876a8bcad6"
     },
     {
+      "path": "skills/qa-rca/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-rca/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-rca/references/ENGINEERING.md",
@@ -1932,7 +2064,7 @@
     },
     {
       "path": "skills/qa-rca/references/ROLE.md",
-      "sha256": "37a47e44c413f71d30acf0f57272f61b019c3299792f21c582b580de0294cd30"
+      "sha256": "da0ab86c16fdf11359b00ff08ae7fc7ffd42b0922ba296543e217424573875fa"
     },
     {
       "path": "skills/qa-rca/references/WORKFLOW-HANDOFF.md",
@@ -1947,12 +2079,16 @@
       "sha256": "1f04ab20e749ab9d839d550a42d95035e5d0dc874336228b0b9891a30a8abe0e"
     },
     {
+      "path": "skills/qa-recording/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-recording/references/BROWSER.md",
       "sha256": "c14cc258cadc9a0abc7744ec3f81b9bb7a3bc4d6959fba2fa4856cac95862645"
     },
     {
       "path": "skills/qa-recording/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-recording/references/INTERACTION.md",
@@ -1968,7 +2104,7 @@
     },
     {
       "path": "skills/qa-recording/references/ROLE.md",
-      "sha256": "5a3669382fe8f56c3a5c694b884ee272916bdc1b3b8de1a3fdd8c0d3cbd6c1b6"
+      "sha256": "23f364d27671874e64571f44ac7493f5d76c42de0004d9f26eb0259a254a91b0"
     },
     {
       "path": "skills/qa-recording/references/WORKFLOW-HANDOFF.md",
@@ -1983,6 +2119,10 @@
       "sha256": "98261a1249b23e7506a4505dd58a359b1631ad3520e2fa815aa2f311fef12b05"
     },
     {
+      "path": "skills/qa-reporting/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-reporting/references/ARCHITECTURE-RECORDS.md",
       "sha256": "8d81d1d251d08d73dbcd5263545bb0734cd11577e14f6de757b2220baa9b239c"
     },
@@ -1992,7 +2132,7 @@
     },
     {
       "path": "skills/qa-reporting/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-reporting/references/INTERACTION.md",
@@ -2000,7 +2140,7 @@
     },
     {
       "path": "skills/qa-reporting/references/ROLE.md",
-      "sha256": "7504f6593db68c82c0aa8e2a2c07b3505d7ba2dad1f4d3284b299f63baac3d64"
+      "sha256": "bc6afddd4305c23a3a40c4278774d06588947b25895b90bea312f1dc1f94adc5"
     },
     {
       "path": "skills/qa-reporting/references/WORKFLOW-HANDOFF.md",
@@ -2015,12 +2155,16 @@
       "sha256": "7568f36e9beb887128c2b03aebec653ee2e43581977077301914e5388bdc6df8"
     },
     {
+      "path": "skills/qa-resilience/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-resilience/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-resilience/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-resilience/references/INTERACTION.md",
@@ -2032,7 +2176,7 @@
     },
     {
       "path": "skills/qa-resilience/references/ROLE.md",
-      "sha256": "b8a18287a0d4f52a2b9fdee44e448c79646bab47de40e0e3ac399251fdeec18d"
+      "sha256": "8aaa6fe2e45e1875e594e76b6a9b5afb5500b67b8b1d5a0d629453a0199bcd87"
     },
     {
       "path": "skills/qa-resilience/references/WORKFLOW-HANDOFF.md",
@@ -2047,12 +2191,16 @@
       "sha256": "57bfb27cbe7a61e08fcf779569f7f185cb1c411450318b05fb002d641b406465"
     },
     {
+      "path": "skills/qa-security/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-security/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-security/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-security/references/INTERACTION.md",
@@ -2060,7 +2208,7 @@
     },
     {
       "path": "skills/qa-security/references/ROLE.md",
-      "sha256": "798fbfa16f84b8f2deca621af3566436e03583b82ea6e2b6738c007271e035f8"
+      "sha256": "b2150152868c7b2e7cfa1b29907004886e7fd182b1fc90e18cbb6e93d2e22bcd"
     },
     {
       "path": "skills/qa-security/references/SECURITY.md",
@@ -2083,8 +2231,12 @@
       "sha256": "901fd34e1752418e5b94f5cfb03c1121cc9b1c164a3082ba7cb998253770d383"
     },
     {
+      "path": "skills/qa-setup/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-setup/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-setup/references/DATADOG.md",
@@ -2128,7 +2280,7 @@
     },
     {
       "path": "skills/qa-setup/references/ROLE.md",
-      "sha256": "46cf58d481213922351cc757c2c147ef8e808c4c4ba7aa9ededb9cc211167d54"
+      "sha256": "188f2c9b36d11d107da115517aec94e3ab1ab744d23593ef1f4009f53f712c39"
     },
     {
       "path": "skills/qa-setup/references/SETUP.md",
@@ -2151,12 +2303,16 @@
       "sha256": "31f40fb53a4dbc9a475d52a74d3de25ecd868b32e02e6610d86f6910f63d726e"
     },
     {
+      "path": "skills/qa-solution-architecture/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-solution-architecture/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-solution-architecture/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-solution-architecture/references/INTERACTION.md",
@@ -2164,7 +2320,7 @@
     },
     {
       "path": "skills/qa-solution-architecture/references/ROLE.md",
-      "sha256": "467d7d8efdad8816059a81412fe48efd35ae5b8644c8d84c42fa5dcc3f12693f"
+      "sha256": "a048e361c82f2c884193a49a24cec00af1b0df18b0581c827e3e239369d32c3d"
     },
     {
       "path": "skills/qa-solution-architecture/references/WORKFLOW-HANDOFF.md",
@@ -2179,12 +2335,16 @@
       "sha256": "652dfe4d010eab8f7c031d0c58938ec3b12dd3dc2755eae77b8e1b925518fbca"
     },
     {
+      "path": "skills/qa-stack-discovery/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-stack-discovery/references/ARCHITECTURE.md",
       "sha256": "42b33f51fc1c923351569ad6933c6a6d8bcc978ee575e168561a88ee05a9698d"
     },
     {
       "path": "skills/qa-stack-discovery/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-stack-discovery/references/INTERACTION.md",
@@ -2192,7 +2352,7 @@
     },
     {
       "path": "skills/qa-stack-discovery/references/ROLE.md",
-      "sha256": "a38a3bbefbde82b99e296532506628e8f9647d790b109dad70671cfacc788538"
+      "sha256": "ee21face01f5dcdc2fcbabba03dba03b4ab507b63a62e3a7d674c319d491d41e"
     },
     {
       "path": "skills/qa-stack-discovery/references/WORKFLOW-HANDOFF.md",
@@ -2207,8 +2367,12 @@
       "sha256": "0bc767ba534a3d2ac0cf86ff5913ef3a33a9cfcd58392443398293d293f31080"
     },
     {
+      "path": "skills/qa-telemetry-correlation/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-telemetry-correlation/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-telemetry-correlation/references/ENGINEERING.md",
@@ -2224,7 +2388,7 @@
     },
     {
       "path": "skills/qa-telemetry-correlation/references/ROLE.md",
-      "sha256": "b9693ef22d437cf257322bbe57598004ea02e3cc037fa16d3fc7d2b94d3db667"
+      "sha256": "b18372dec33ec18b18d34db18a6c428c0c10ba6a2f4d4e73848664a4c6cd326c"
     },
     {
       "path": "skills/qa-telemetry-correlation/references/WORKFLOW-HANDOFF.md",
@@ -2239,8 +2403,12 @@
       "sha256": "159c7e3d2ea3241b5e65d4eebac76540856e8622f302fbea84b1924bd7ca8b30"
     },
     {
+      "path": "skills/qa-test-design/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-test-design/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-test-design/references/FLOWS.md",
@@ -2252,7 +2420,7 @@
     },
     {
       "path": "skills/qa-test-design/references/ROLE.md",
-      "sha256": "a3b5f6c8be65549414f2ecd7c7aacaf2504774d0d59da19fa2fc1eb8bcffb0f1"
+      "sha256": "31f28d57b8d3c2c3abd9ff3d7565624c0d5afa52684a2eebc2c44e6fd1b8fd75"
     },
     {
       "path": "skills/qa-test-design/references/WORKFLOW-HANDOFF.md",
@@ -2267,6 +2435,10 @@
       "sha256": "512174fe792e566fb5880254137b348947a9590e3e82c2bec0e68e53185ec2ff"
     },
     {
+      "path": "skills/qa-test-execution/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-test-execution/references/AUTOMATION.md",
       "sha256": "836046e60421fa77bbc285c21c49d8e6afae4c81a985fab967fcbafa29545d1f"
     },
@@ -2276,7 +2448,7 @@
     },
     {
       "path": "skills/qa-test-execution/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-test-execution/references/FLOWS.md",
@@ -2292,7 +2464,7 @@
     },
     {
       "path": "skills/qa-test-execution/references/ROLE.md",
-      "sha256": "6a5cb53975e4f98888747f764414039fb5efccd7917cbed8c32aa3390ed49374"
+      "sha256": "275ba14359f909e33d4db8c2c7328ec15195f7715c0427f5562307f5080ad98e"
     },
     {
       "path": "skills/qa-test-execution/references/WORKFLOW-HANDOFF.md",
@@ -2307,8 +2479,12 @@
       "sha256": "dde8260196aae29fd84e43118b707d98a629c7f4fbaa8a3e0785ba439638cc26"
     },
     {
+      "path": "skills/qa-workload-model/references/APPLICATION-KNOWLEDGE.md",
+      "sha256": "7112bd5cc2ad02e2764e7315db949da4452bf27b7443142870a5cf1c7af2c4cc"
+    },
+    {
       "path": "skills/qa-workload-model/references/CONTRACT.md",
-      "sha256": "733efd964cfc70e28b715d0097ea45d1ae637b9411c18aaec3e62f86831e6c18"
+      "sha256": "10793d3157e40acff06a0112560df2adea6ab123e388ad51fca253c7486fb32f"
     },
     {
       "path": "skills/qa-workload-model/references/ENGINEERING.md",
@@ -2320,7 +2496,7 @@
     },
     {
       "path": "skills/qa-workload-model/references/ROLE.md",
-      "sha256": "e17f917161bbc5618cedf7bf359b16db2f976a8928a846740a16130b187b8b95"
+      "sha256": "9fc07904206f847591533da13b0a1873f831162b0e686662950ccb6504699664"
     },
     {
       "path": "skills/qa-workload-model/references/WORKFLOW-HANDOFF.md",
@@ -2328,7 +2504,7 @@
     },
     {
       "path": "verification.md",
-      "sha256": "11ae3a4a789f24cc814b01c2391d6a5755dea766c7e17f295f7b84512c60ddce"
+      "sha256": "d022da2e0f64bdf11d7153b04b4acb0fce8cdcf5329356e94ee6f2585742f466"
     }
   ]
 }

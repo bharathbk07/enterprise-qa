@@ -5,6 +5,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def sync():
     catalog=json.loads((ROOT/'skill-definition.json').read_text());manifest=json.loads((ROOT/'agent-manifest.json').read_text())
+    domains=json.loads((ROOT/'contracts/knowledge-domains.json').read_text())['groups']
+    domain_by_role={role:g['id'] for g in domains for role in g['roles']}
     role_contracts=json.loads((ROOT/'contracts/agent-roles.json').read_text())['roles'];
     if set(role_contracts)!={a['id'] for a in manifest['agents']}:raise ValueError('Role contract inventory does not match manifest')
     by_skill={r['skill']:(name,r) for name,r in role_contracts.items()}
@@ -14,10 +16,11 @@ def sync():
     for entry in catalog['skills']:
         base=(ROOT/entry['path']).parent
         (base/'references/CONTRACT.md').write_text(contract)
+        (base/'references/APPLICATION-KNOWLEDGE.md').write_text((ROOT/'contracts/APPLICATION-KNOWLEDGE.md').read_text())
         (base/'references/WORKFLOW-HANDOFF.md').write_text((ROOT/'contracts/WORKFLOW-HANDOFF.md').read_text())
         (base/'references/INTERACTION.md').write_text((ROOT/'docs/INTERACTION.md').read_text())
         role,brief=by_skill[entry['id']]
-        (base/'references/ROLE.md').write_text(f"# {role}: operational contract\n\nInspect available evidence for these inputs; do not treat them as an intake questionnaire.\n\n- **Inputs:** {brief['inputs']}\n- **Deliverable:** {brief['deliverable']}\n- **Decision boundary:** {brief['decision_boundary']}\n- **Return to:** {brief['handoff']}\n\nUse the selected role only. For coordinated work, return a validated handoff with observed output, scope and reasons for incomplete work; a local receipt is not authorization.\n")
+        (base/'references/ROLE.md').write_text(f"# {role}: operational contract\n\nInspect available evidence for these inputs; do not treat them as an intake questionnaire.\n\n- **Inputs:** {brief['inputs']}\n- **Deliverable:** {brief['deliverable']}\n- **Decision boundary:** {brief['decision_boundary']}\n- **Return to:** {brief['handoff']}\n- **Application knowledge domain:** {domain_by_role[role]}\n\nUse the selected role only. For coordinated work, return a validated handoff with observed output, scope and reasons for incomplete work; a local receipt is not authorization.\n")
         (base/'LICENSE').write_text(license_text)
         if (base/'references/ENGINEERING.md').exists():(base/'references/ENGINEERING.md').write_text(engineering)
     mode_refs={'qa-recording':['RECORDING.md','BROWSER.md'],'qa-playwright':['BROWSER.md'],'qa-knowledge':['FLOWS.md'],'qa-test-design':['FLOWS.md'],'qa-test-execution':['FLOWS.md','BROWSER.md','AUTOMATION.md','NATIVE-EXECUTION.md'],'qa-automation':['AUTOMATION.md'],'qa-fix-implementation':['AUTOMATION.md'],'qa-setup':['SETUP.md'],'qa-analysis':['NATIVE-EXECUTION.md'],'qa-architect':['ARCHITECTURE-RECORDS.md'],'qa-reporting':['ARCHITECTURE-RECORDS.md']}
@@ -63,13 +66,13 @@ def sync():
     for skill in catalog['skills']:
         base=(ROOT/skill['path']).parent;files.add(base/'SKILL.md');files.add(base/'LICENSE');files.update((base/'references').glob('*.md'))
     files.update(ROOT/a['prompt'] for a in manifest['agents'])
-    files.update(ROOT/'examples'/p for p in ('jmeter_mcp_smoke.py','jmeter-mcp-read.json','agent_workflow_smoke.py'))
+    files.update(ROOT/'examples'/p for p in ('jmeter_mcp_smoke.py','jmeter-mcp-read.json','agent_workflow_smoke.py','application_knowledge_smoke.py'))
     files.update(ROOT/'docs/media'/p for p in ('agent-workflow-baseline.png','agent-workflow-retest.png'))
     files.add(ROOT/'agents/LICENSE')
     files.update((ROOT/'.github').glob('*.md'));files.update((ROOT/'.github/ISSUE_TEMPLATE').glob('*.yml'))
     for directory,patterns in [('contracts',['*.md','*.json']),('docs',['*.md','*.json','*.html','*.canvas.tsx']),('integrations',['*.md','*.json']),('integrations/templates',['*.json','*.toml'])]:
         for pattern in patterns:files.update((ROOT/directory).glob(pattern))
-    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py','jmeter_mcp.py','test_jmeter_mcp.py','agent_workflow.py','test_agent_workflow.py','workflow_report.py','test_workflow_report.py','test_agent_demo.py']:
+    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py','jmeter_mcp.py','test_jmeter_mcp.py','agent_workflow.py','test_agent_workflow.py','workflow_report.py','test_workflow_report.py','test_agent_demo.py','application_knowledge.py','test_application_knowledge.py']:
         path=ROOT/'scripts'/p
         if path.exists():files.add(path)
     for platform in ('codex','antigravity','chatgpt-portable'):files.add(ROOT/'adapters'/platform/'instructions.md')

@@ -1,0 +1,23 @@
+{
+  "synthetic_fixture": true,
+  "nodes_added": 8,
+  "claims_added": 10,
+  "graph_digest": "13f362e16266ae09761656e518503bee1e8493d3862984ddda5ca618a4b86f5c",
+  "baseline": {
+    "passed": 1,
+    "failed": 1,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "retest": {
+    "passed": 2,
+    "failed": 0,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "all_evidence_verified": true,
+  "baseline_preserved": true,
+  "revision_scopes_separated": true,
+  "source_graph": "knowledge-graph.json",
+  "limitations": "Actual local Python tests, no live target or AI-client behavior certification."
+}

@@ -27,6 +27,8 @@ Native skill/agent adapters are provided for Cursor, Claude Code and VS Code Git
 
 ## Quick start
 
+**Application knowledge graph:** [Seven specialist domains share one application graph](docs/APPLICATION-KNOWLEDGE.md), with scoped, evidence-linked claims and reuse across tasks.
+
 **Start with a read-only readiness check:** `python3 scripts/doctor.py`. It distinguishes missing tools, recorder build/browser availability and unverified MCP/client discovery; it never installs components.
 
 Prerequisites: Git, Python 3.11+, Node.js 22+, npm and an approved application/test environment. Chromium and recorder dependencies are needed for browser recording, not merely for reading the skills.

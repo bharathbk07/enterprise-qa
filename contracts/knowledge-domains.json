@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "groups": [
+    {
+      "id": "coordination",
+      "roles": [
+        "qa-orchestrate",
+        "qa-setup",
+        "qa-knowledge",
+        "qa-reporting",
+        "qa-architect"
+      ],
+      "skills": [
+        "qa-orchestrate",
+        "qa-setup",
+        "qa-knowledge",
+        "qa-reporting",
+        "qa-architect"
+      ]
+    },
+    {
+      "id": "application-discovery",
+      "roles": [
+        "qa-stack-discovery",
+        "qa-functional-architecture",
+        "qa-solution-architecture",
+        "qa-browser",
+        "qa-recording",
+        "qa-framework"
+      ],
+      "skills": [
+        "qa-stack-discovery",
+        "qa-functional-architecture",
+        "qa-solution-architecture",
+        "qa-playwright",
+        "qa-recording",
+        "qa-framework"
+      ]
+    },
+    {
+      "id": "functional-quality",
+      "roles": [
+        "qa-test-design",
+        "qa-test-execution",
+        "qa-automation",
+        "qa-analysis"
+      ],
+      "skills": [
+        "qa-test-design",
+        "qa-test-execution",
+        "qa-automation",
+        "qa-analysis"
+      ]
+    },
+    {
+      "id": "performance-engineering",
+      "roles": [
+        "qa-engineering",
+        "qa-performance",
+        "qa-performance-engineering",
+        "qa-workload-model",
+        "qa-bottleneck-analysis",
+        "qa-performance-retest",
+        "qa-jmeter",
+        "qa-mcp-neoload"
+      ],
+      "skills": [
+        "qa-engineering",
+        "qa-performance",
+        "qa-performance-engineering",
+        "qa-workload-model",
+        "qa-bottleneck-analysis",
+        "qa-performance-retest",
+        "qa-jmeter",
+        "qa-mcp-neoload"
+      ]
+    },
+    {
+      "id": "observability",
+      "roles": [
+        "qa-telemetry-correlation",
+        "qa-mcp-splunk",
+        "qa-mcp-dynatrace",
+        "qa-mcp-appdynamics",
+        "qa-mcp-datadog"
+      ],
+      "skills": [
+        "qa-telemetry-correlation",
+        "qa-mcp-splunk",
+        "qa-mcp-dynatrace",
+        "qa-mcp-appdynamics",
+        "qa-mcp-datadog"
+      ]
+    },
+    {
+      "id": "risk-and-assurance",
+      "roles": [
+        "qa-security",
+        "qa-accessibility",
+        "qa-resilience",
+        "qa-data-quality"
+      ],
+      "skills": [
+        "qa-security",
+        "qa-accessibility",
+        "qa-resilience",
+        "qa-data-quality"
+      ]
+    },
+    {
+      "id": "failure-and-change",
+      "roles": [
+        "qa-rca",
+        "qa-fix-proposal",
+        "qa-fix-implementation",
+        "qa-mcp-jira",
+        "qa-mcp-confluence"
+      ],
+      "skills": [
+        "qa-rca",
+        "qa-fix-proposal",
+        "qa-fix-implementation",
+        "qa-mcp-jira",
+        "qa-mcp-confluence"
+      ]
+    }
+  ]
+}

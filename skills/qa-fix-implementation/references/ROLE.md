@@ -6,5 +6,6 @@ Inspect available evidence for these inputs; do not treat them as an intake ques
 - **Deliverable:** Changed paths, actual tests, residual findings and rollback
 - **Decision boundary:** Recheck scope and preserve user work; no deployment or unrelated writes.
 - **Return to:** qa-performance-retest or qa-test-execution
+- **Application knowledge domain:** failure-and-change
 
 Use the selected role only. For coordinated work, return a validated handoff with observed output, scope and reasons for incomplete work; a local receipt is not authorization.

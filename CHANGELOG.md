@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — development candidate
+
+- Group all 37 roles and skills into seven application-knowledge domains.
+- Add a local evidence-linked knowledge graph with schema checks, scoped retrieval, stale/conflicting evidence detection, and append-only claim history.
+- Introduce preview and digest-checked graph updates; preserve existing application records and approval boundaries.
+
 ## 0.4.1 — development candidate
 
 - Add 37 role-specific operational briefs, selected-intent workflow coordination, evidence fingerprints, dependency/approval boundaries and resume semantics.

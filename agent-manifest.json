@@ -256,7 +256,7 @@
     "antigravity",
     "chatgpt-portable"
   ],
-  "package_version": "0.4.1",
+  "package_version": "0.5.0",
   "browser_policy": {
     "mode": "dedicated-spawned-only",
     "integrated_browser_allowed": false,

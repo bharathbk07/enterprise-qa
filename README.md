@@ -44,6 +44,10 @@ Native Playwright tests exposed a business defect in both the API (HTTP 200 with
 
 [JUnit XML integration and actual cross-runner test pyramid](docs/JUNIT-INTEGRATION.md) shows Node unit, Playwright API and Chromium UI tests exercising one pricing implementation. Native report ingestion supports both Playwright JSON and a bounded JUnit XML subset; selected execution evidence is normalized without requiring a new test runner. Unknown retry history is not certified as green.
 
+### Change-aware regression from Git
+
+[Git regression guide](docs/GIT-REGRESSION.md) maps committed changes to baseline knowledge and affected business rules/tests, with broad review for unknown paths or stale evidence. The included local demonstration identifies two of three known tests for a pricing fix, executes only the scoped pricing group, and leaves the unrelated authorization result unassessed at HEAD. No automatic test omission or execution is authorized.
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.

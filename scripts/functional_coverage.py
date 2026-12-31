@@ -190,9 +190,14 @@ def analyze(root, environment, revision, native_refs=(), manual_refs=(), changed
         if growth <= impacted: break
         impacted |= growth
     selected = set(cases) if not changed_set else {c for c in cases if c in impacted or exercised[c] & impacted}
-    for row in rows:
-        if row["id"] in impacted: selected.update(row["case_ids"])
-        if set(row["case_ids"]) & selected: impacted.add(row["id"])
+    # Propagate through shared business rules to every linked case, not just
+    # the first layer that exposed the changed component.
+    for _ in range(len(nodes)+1):
+        previous=(len(selected),len(impacted))
+        for row in rows:
+            if row["id"] in impacted or set(row["case_ids"]) & selected:
+                impacted.add(row["id"]);selected.update(row["case_ids"])
+        if previous==(len(selected),len(impacted)):break
     def case_priority(cid):
         return min((RISK[r["priority"]] for r in rows if cid in r["case_ids"]), default=4)
     return {"application_id": app, "environment": environment, "revision": revision, "graph_digest": scoped["graph_digest"],

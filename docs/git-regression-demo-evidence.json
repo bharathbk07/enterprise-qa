@@ -1,0 +1,309 @@
+{
+  "synthetic_fixture": true,
+  "baseline_revision": "0c0b84856bba22491af2804b1007f516a449ed04",
+  "fixed_revision": "7c6fb1bd2d9a35d9eec87aa906e4acd7c2624b71",
+  "unmapped_revision": "1451108078f77e4a2b4d0a20674616a30d5393e3",
+  "targeted_preview": {
+    "application_id": "git-regression-fixture",
+    "environment": "isolated-local-fixture",
+    "base_revision": "0c0b84856bba22491af2804b1007f516a449ed04",
+    "head_revision": "7c6fb1bd2d9a35d9eec87aa906e4acd7c2624b71",
+    "baseline_graph_digest": "734a70eeb9df6cef0328e5a429245d24eaa44dedb0ddf9c81afa1097d724978d",
+    "changed_files": [
+      {
+        "status": "M",
+        "paths": [
+          "src/pricing.mjs"
+        ],
+        "old_mode": "100644",
+        "new_mode": "100644",
+        "mapped_baseline_nodes": [
+          "price-file"
+        ],
+        "unmapped_paths": [],
+        "uncertain_baseline_nodes": []
+      }
+    ],
+    "mapped_baseline_nodes": [
+      "price-file"
+    ],
+    "unmapped_paths": [],
+    "mapped_nodes_without_case_link": [],
+    "targeted_case_ids": [
+      "price-quantity",
+      "price-zero"
+    ],
+    "candidate_case_ids": [
+      "price-quantity",
+      "price-zero"
+    ],
+    "selected_case_bindings": [
+      {
+        "case_id": "price-quantity",
+        "automation": [
+          "node:test",
+          "automated-unit",
+          "[\"price\",\"test\",\"price quantity\"]"
+        ],
+        "manual": null
+      },
+      {
+        "case_id": "price-zero",
+        "automation": [
+          "node:test",
+          "automated-unit",
+          "[\"price\",\"test\",\"price zero\"]"
+        ],
+        "manual": null
+      }
+    ],
+    "impacted_requirement_ids": [
+      "quantity",
+      "zero"
+    ],
+    "selection_mode": "targeted-review",
+    "review_reasons": [],
+    "baseline_requirement_summary": {
+      "scoped_requirement_inventory": 3,
+      "unresolved_acceptance": 0,
+      "no_verified_case_links": 0,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 0
+    },
+    "head_evidence_status": "not-assessed",
+    "limitations": [
+      "Only committed Git snapshot differences and exact baseline source relationships; working tree changes are excluded.",
+      "Baseline mappings may need revision at head. Selection is a review candidate, never authorization to execute or omit other tests.",
+      "Unmapped/stale/structural changes recommend broad review of all known cases plus missing coverage. No claim of complete regression safety.",
+      "No Git write, checkout, dependency install, network call or test execution."
+    ]
+  },
+  "broad_preview": {
+    "application_id": "git-regression-fixture",
+    "environment": "isolated-local-fixture",
+    "base_revision": "0c0b84856bba22491af2804b1007f516a449ed04",
+    "head_revision": "1451108078f77e4a2b4d0a20674616a30d5393e3",
+    "baseline_graph_digest": "30ee4733af72ec327f1413c4ae7f58caf8a7ce04da14f4a80b35eaeda66e404e",
+    "changed_files": [
+      {
+        "status": "A",
+        "paths": [
+          "new-config.json"
+        ],
+        "old_mode": "000000",
+        "new_mode": "100644",
+        "mapped_baseline_nodes": [],
+        "unmapped_paths": [
+          "new-config.json"
+        ],
+        "uncertain_baseline_nodes": []
+      },
+      {
+        "status": "M",
+        "paths": [
+          "src/pricing.mjs"
+        ],
+        "old_mode": "100644",
+        "new_mode": "100644",
+        "mapped_baseline_nodes": [
+          "price-file"
+        ],
+        "unmapped_paths": [],
+        "uncertain_baseline_nodes": []
+      }
+    ],
+    "mapped_baseline_nodes": [
+      "price-file"
+    ],
+    "unmapped_paths": [
+      "new-config.json"
+    ],
+    "mapped_nodes_without_case_link": [],
+    "targeted_case_ids": [
+      "price-quantity",
+      "price-zero"
+    ],
+    "candidate_case_ids": [
+      "price-quantity",
+      "price-zero",
+      "auth-case"
+    ],
+    "selected_case_bindings": [
+      {
+        "case_id": "price-quantity",
+        "automation": [
+          "node:test",
+          "automated-unit",
+          "[\"price\",\"test\",\"price quantity\"]"
+        ],
+        "manual": null
+      },
+      {
+        "case_id": "price-zero",
+        "automation": [
+          "node:test",
+          "automated-unit",
+          "[\"price\",\"test\",\"price zero\"]"
+        ],
+        "manual": null
+      },
+      {
+        "case_id": "auth-case",
+        "automation": [
+          "node:test",
+          "automated-unit",
+          "[\"auth\",\"test\",\"auth denied\"]"
+        ],
+        "manual": null
+      }
+    ],
+    "impacted_requirement_ids": [
+      "quantity",
+      "zero"
+    ],
+    "selection_mode": "broad-review",
+    "review_reasons": [
+      "Added, deleted, renamed or structurally changed path",
+      "Unmapped or stale source relationship"
+    ],
+    "baseline_requirement_summary": {
+      "scoped_requirement_inventory": 3,
+      "unresolved_acceptance": 0,
+      "no_verified_case_links": 0,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 0
+    },
+    "head_evidence_status": "not-assessed",
+    "limitations": [
+      "Only committed Git snapshot differences and exact baseline source relationships; working tree changes are excluded.",
+      "Baseline mappings may need revision at head. Selection is a review candidate, never authorization to execute or omit other tests.",
+      "Unmapped/stale/structural changes recommend broad review of all known cases plus missing coverage. No claim of complete regression safety.",
+      "No Git write, checkout, dependency install, network call or test execution."
+    ]
+  },
+  "actual_retest_counts": {
+    "passed": 2,
+    "failed": 0,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "baseline_requirements": [
+    {
+      "id": "denied",
+      "label": "Unauthorized request is rejected",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "auth-case"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 1,
+        "status": "passed-selected-cases"
+      }
+    },
+    {
+      "id": "quantity",
+      "label": "Two items cost 200",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "price-quantity"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 1,
+        "status": "failed"
+      }
+    },
+    {
+      "id": "zero",
+      "label": "Zero items cost zero",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "price-zero"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 1,
+        "status": "passed-selected-cases"
+      }
+    }
+  ],
+  "retest_requirements": [
+    {
+      "id": "denied",
+      "label": "Unauthorized request is rejected",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "auth-case"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 0,
+        "status": "incomplete"
+      }
+    },
+    {
+      "id": "quantity",
+      "label": "Two items cost 200",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "price-quantity"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 1,
+        "status": "passed-selected-cases"
+      }
+    },
+    {
+      "id": "zero",
+      "label": "Zero items cost zero",
+      "acceptance": "confirmed",
+      "case_ids": [
+        "price-zero"
+      ],
+      "priority": "high",
+      "manual": {
+        "mapped_cases": 0,
+        "executed_cases": 0,
+        "status": "incomplete"
+      },
+      "automation": {
+        "mapped_cases": 1,
+        "executed_cases": 1,
+        "status": "passed-selected-cases"
+      }
+    }
+  ],
+  "limitations": "Actual local Git commits and Node result reports. Auth not rerun on fixed revision; broad review for unknown path. No production or external model."
+}

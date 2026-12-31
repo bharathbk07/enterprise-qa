@@ -21,4 +21,6 @@ For durable application understanding, consult the matching skill’s APPLICATIO
 
 For functional/automation requests, reuse confirmed application rules, existing framework and exact scoped test evidence. Read the functional-quality reference; use the deterministic coverage and regression preview before selecting work. Do not infer complete coverage or launch additional tests from the graph.
 
+For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
+
 Workspace skill path: `.cursor/skills/qa-knowledge/SKILL.md`. Package resources: `.qa-agent/`.

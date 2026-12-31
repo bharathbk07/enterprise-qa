@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.0 — development candidate
+
+- Add read-only exact-commit Git change impact preview using scoped source artifact, dependency and business-rule/test links.
+- Require broad review for added, deleted, renamed, stale, unmapped, structural or mapped-but-untested changes; preserve current-head evidence as unassessed.
+- Include every verified case linked to an impacted shared rule, rather than selecting only the first affected test layer.
+- Demonstrate actual synthetic Git commits and selective Node retest versus unknown configuration fallback.
+
 ## 0.8.0 — development candidate
 
 - Add bounded JUnit XML import for existing CI/runner reports, with explicitly selected count, scope, conservative unknown retry history, Surefire retry marker handling and path/XML safety checks.

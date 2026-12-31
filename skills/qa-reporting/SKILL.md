@@ -26,3 +26,5 @@ For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reu
 When an existing Playwright Test runner provides native JSON, prefer the bounded native_report_import.py preview over manually reconstructing test statuses. Keep the raw report and exact scope, preserve retries and expected failures, and map actual project/spec IDs into functional coverage. Never invent success or rerun solely to import.
 
 For existing JUnit XML results, use the native report import preview with explicit suite scope, independent expected count and inspected retry policy. Final-only ordinary passes are blocked when history is unknown; do not invent complete first-attempt evidence. Keep the existing framework and review the receipt before linking results to application coverage.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Separate observed, provisional, owner-confirmed and unverified criteria. Summarize go-live blockers, owners, rollback and residual risk; never declare production release authorized.

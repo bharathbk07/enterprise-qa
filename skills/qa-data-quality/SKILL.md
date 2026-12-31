@@ -11,3 +11,5 @@ Prefer code/schema review and approved bounded read-only evidence. Use existing 
 Trace input→write/event→read-model/cache→API/UI output and compare against confirmed invariants. Include concurrency and partial-failure scenarios where relevant; retain source versions and eventual-consistency windows. Report reproducible defects versus ambiguous requirements, candidate causes and validation evidence. Delegate cases/execution to existing QA roles and fixes to approved proposal/implementation.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Discover data ownership, migrations, persistence and test data rules; never extract customer rows or assume backup/restore is proven.

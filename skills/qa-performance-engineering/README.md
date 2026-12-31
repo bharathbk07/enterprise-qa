@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [CONTRACT.md](references/CONTRACT.md)
 - [ENGINEERING.md](references/ENGINEERING.md)
 - [EVIDENCE.md](references/EVIDENCE.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [RECORDS.md](references/RECORDS.md)
 - [ROLE.md](references/ROLE.md)

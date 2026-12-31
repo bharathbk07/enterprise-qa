@@ -79,3 +79,7 @@ The fixture creates a new toy cart, runs two real unittest cases on a deliberate
 ![Passing synthetic retest with separate revision and observed result](media/agent-workflow-retest.png)
 
 The rendered reports distinguish completed coordination stages from actual test outcomes. They show test denominators, failure reason, evidence paths and fingerprints. Final release decisions and cross-tool causal conclusions require applicable validated criteria beyond workflow completion.
+
+## First-launch planning intent
+
+Use intent first-launch when the application has no NFRs/business documentation or prior production history. Stages discover, establish knowledge, draft functional and workload plans, assess release risk, assemble readiness and report. Each remains inspect/analyze/plan only; blocked discovery does not invalidate safe independent work. See [first-launch guide](FIRST-LAUNCH.md) and [contract](../contracts/FIRST-LAUNCH.md).

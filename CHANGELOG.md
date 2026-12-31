@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0 — development candidate
+
+- Add first-release readiness workflow for missing business documents, NFRs and production history; evidence-first intake, provisional rules/targets, grouped owner decisions and operational gates.
+- Add read-only scope-bound readiness analyzer with 16 checks, exact numeric context, evidence freshness, separate confirmed versus proposed criteria and no go-live authority.
+- Add first-launch planning intent to the coordinator and strengthen relevant skills/agent roles.
+- Demonstrate actual local developer-test outcomes and eight sequential health observations without inventing an NFR.
+
 ## 0.9.0 — development candidate
 
 - Add read-only exact-commit Git change impact preview using scoped source artifact, dependency and business-rule/test links.

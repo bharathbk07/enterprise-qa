@@ -15,4 +15,6 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
+First-go-live context: Discover data ownership, migrations, persistence and test data rules; never extract customer rows or assume backup/restore is proven. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.claude/skills/qa-data-quality/SKILL.md`. Package resources: `.qa-agent/`.

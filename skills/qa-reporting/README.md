@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [ARCHITECTURE-RECORDS.md](references/ARCHITECTURE-RECORDS.md)
 - [ARCHITECTURE.md](references/ARCHITECTURE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [ROLE.md](references/ROLE.md)

@@ -11,3 +11,5 @@ For each material recommendation explain the mechanism, affected frontend/API/da
 Write architecture/decisions and solutions artifacts with chosen/deferred alternatives, source findings, measurable acceptance, rollout/rollback or recovery plan, observability and validation ownership. Costs/capacity remain estimates with source assumptions. Separate proposed, accepted, implemented and validated. Hand concrete code/config patches to qa-fix-proposal, followed by explicit approved implementation; strategy acceptance does not approve deployments or external writes. Return recommendations and limitations for qa-reporting, never an unsupported enterprise-readiness certification.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Review first-release deployment/rollback feasibility and staged risk mitigations; no deployment from a plan or inferred business approval.

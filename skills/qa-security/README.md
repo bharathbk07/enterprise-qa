@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [ARCHITECTURE.md](references/ARCHITECTURE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [ROLE.md](references/ROLE.md)
 - [SECURITY.md](references/SECURITY.md)

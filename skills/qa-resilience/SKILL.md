@@ -11,3 +11,5 @@ Distinguish a design review, synthetic fault simulation and actual recovery evid
 Correlate observed outcomes with workload/build/configuration and record actual recovery time/data loss plus gaps. Use qa-performance-engineering for load and existing monitoring specialists for bounded telemetry. Return risks, evidence and measurable validation plans; route remediation through solution/fix roles. Do not claim resilience from Kubernetes replicas or retry configuration alone.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Draft recovery, RTO/RPO and rollback hypotheses; distinguish missing policy from measured recovery; no chaos injection or production effects without approval.

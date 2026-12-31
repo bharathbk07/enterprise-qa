@@ -22,3 +22,5 @@ Prefer native Playwright report import for available selected result evidence; p
 Use the strict JUnit XML importer for compatible native reports and retain provenance; unknown retry history does not become passing coverage. Do not migrate frameworks to obtain a report.
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
+
+First-go-live context: Reuse existing runner and confirm executable intent; do not automate unresolved business expectations as definitive pass assertions. Retain flow automation gate. Use the first-launch contract and local readiness preview; no release authorization.

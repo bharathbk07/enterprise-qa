@@ -23,4 +23,6 @@ Use the strict JUnit XML importer for compatible native reports and retain prove
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
+First-go-live context: Report actual developer test outcomes, distinguish unconfirmed business expectations, and avoid converting health-probe measurements into capacity or SLA claims. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.cursor/skills/qa-analysis/SKILL.md`. Package resources: `.qa-agent/`.

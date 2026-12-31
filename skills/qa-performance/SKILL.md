@@ -20,3 +20,5 @@ Build structured thresholds and abort criteria with metric, unit, operator, nonn
 If JMeter is selected, route read inspection/workload/results and native-authorized mutations through qa-jmeter; reuse its established session. Do not force a new setup, browser recording, or additional intake for a local script review.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Do not launch load on an unknown first-release target. Plan sandbox observations, exact approved workload/abort profile and baseline measurement separately from acceptance.

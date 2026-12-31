@@ -11,3 +11,5 @@ Cover semantics/names, keyboard/focus, labels/errors/status, contrast/zoom/reflo
 Record page/component/state, verified criterion ID/version, method/technology, expected/actual, reproduction, screenshot/DOM evidence and affected users. Keep automated findings, manual results and untested criteria distinct. Do not invent screenshots, certify compliance or infer a complete process passed from one page. Produce targeted semantic/interaction remediation plus regression checks; application edits follow the concrete fix approval workflow.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Identify applicable customer-facing screens and manual criteria; unconfirmed requirements or missing assistive evidence remain gaps.

@@ -21,4 +21,6 @@ Prefer native Playwright report import for available selected result evidence; p
 
 Use the strict JUnit XML importer for compatible native reports and retain provenance; unknown retry history does not become passing coverage. Do not migrate frameworks to obtain a report.
 
+First-go-live context: Separate observed, provisional, owner-confirmed and unverified criteria. Summarize go-live blockers, owners, rollback and residual risk; never declare production release authorized. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.claude/skills/qa-reporting/SKILL.md`. Package resources: `.qa-agent/`.

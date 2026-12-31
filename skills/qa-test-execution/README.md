@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [AUTOMATION.md](references/AUTOMATION.md)
 - [BROWSER.md](references/BROWSER.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FLOWS.md](references/FLOWS.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)

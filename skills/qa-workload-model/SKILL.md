@@ -12,3 +12,5 @@ Map each SLO/threshold to documented source, transaction, metric, percentile/uni
 Use structured criterion fields metric, unit, operator, value, source; calculate and state the cycle-time/arrival-rate assumptions, including ramp and pacing, instead of guessing from sample counts. Provide independent TPS and RPS when transaction size is known. Only claim measured values after a real run.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. No launch history: derive volume ranges from known channels, expected business events and forecast assumptions. Mark TPS/VUs, pacing and targets TBD if inputs are missing; no arbitrary load.

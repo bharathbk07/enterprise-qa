@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [CONTRACT.md](references/CONTRACT.md)
 - [EVIDENCE.md](references/EVIDENCE.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [NATIVE-EXECUTION.md](references/NATIVE-EXECUTION.md)

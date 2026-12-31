@@ -16,3 +16,5 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
+
+First-go-live context: Discover routes, dependencies, roles, contracts and deployment configuration from available source; static code is not proof of intended behavior or production topology. Use the first-launch contract and local readiness preview; no release authorization.

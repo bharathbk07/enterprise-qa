@@ -15,4 +15,6 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
+First-go-live context: Do not launch load on an unknown first-release target. Plan sandbox observations, exact approved workload/abort profile and baseline measurement separately from acceptance. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.cursor/skills/qa-performance/SKILL.md`. Package resources: `.qa-agent/`.

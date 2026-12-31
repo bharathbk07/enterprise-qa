@@ -27,3 +27,5 @@ When an existing Playwright Test runner provides native JSON, prefer the bounded
 For existing JUnit XML results, use the native report import preview with explicit suite scope, independent expected count and inspected retry policy. Final-only ordinary passes are blocked when history is unknown; do not invent complete first-attempt evidence. Keep the existing framework and review the receipt before linking results to application coverage.
 
 For committed changes, use the scoped Git regression preview (scripts/git_regression.py) with exact baseline/head commits and source-path knowledge when available. Treat unknown/stale/mapped-but-untested changes as broad review; inspect current source, tool and effects before execution. Preserve revised test outcomes separately.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. First-release smoke results are observed checks, not accepted business outcomes until rules are confirmed. Run only the authorized exact candidate scope.

@@ -15,4 +15,6 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
+First-go-live context: Use authorized preproduction measurements to identify tentative capacity limits; do not infer launch demand or claim a production baseline. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.claude/skills/qa-bottleneck-analysis/SKILL.md`. Package resources: `.qa-agent/`.

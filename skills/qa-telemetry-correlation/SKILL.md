@@ -12,3 +12,5 @@ Normalize event time vs ingestion/collection time, clock offsets, trace sampling
 Use qa-jmeter for selected JMeter execution details. For failed/unavailable access or user-pasted evidence read `references/EVIDENCE.md`; keep source/channel, window and completeness through the handoff.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. First launch has no production baseline; plan preproduction telemetry, run IDs, alerts, dashboards and missing instrumentation. No unauthenticated provider claim.

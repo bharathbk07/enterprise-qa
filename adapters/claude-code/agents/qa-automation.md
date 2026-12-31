@@ -23,4 +23,6 @@ Use the strict JUnit XML importer for compatible native reports and retain prove
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
+First-go-live context: Reuse existing runner and confirm executable intent; do not automate unresolved business expectations as definitive pass assertions. Retain flow automation gate. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.claude/skills/qa-automation/SKILL.md`. Package resources: `.qa-agent/`.

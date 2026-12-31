@@ -1,0 +1,431 @@
+{
+  "synthetic_fixture": true,
+  "developer_test_counts": {
+    "passed": 1,
+    "failed": 1,
+    "blocked": 0,
+    "not-executed": 0
+  },
+  "observed_health_sample_count": 8,
+  "observed_health_metric": {
+    "metric": "p95-response-time",
+    "unit": "ms",
+    "value": 0.9962,
+    "window": "eight sequential observations",
+    "workload": "one local sequential client"
+  },
+  "application_id": "first-launch-shop",
+  "environment": "isolated-local-fixture",
+  "revision": "synthetic-first-release-1",
+  "document_availability": {
+    "business_requirements": "missing",
+    "nfr": "missing"
+  },
+  "first_launch_status": "blocked-or-unverified",
+  "release_authorized": false,
+  "selected_functional_coverage": {
+    "scoped_requirement_inventory": 2,
+    "unresolved_acceptance": 2,
+    "no_verified_case_links": 0,
+    "manual_passed_selected_cases": 0,
+    "automation_passed_selected_cases": 0
+  },
+  "native_failed_runs": [
+    {
+      "run_id": "developer-tests",
+      "kind": "automated-unit"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "critical-journeys",
+      "domain": "functional",
+      "role": "qa-functional-architecture",
+      "mandatory": true,
+      "criterion_state": "proposed",
+      "criterion": "Confirm developer-stated pricing behavior with accountable product owner",
+      "assessment": "observed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [
+        {
+          "path": "discovery.json",
+          "sha256": "99c1dae5836e74e400d0989e6602f3494464ba4ad4b7c417e30a6988d3c08252",
+          "status": "verified"
+        }
+      ],
+      "decision_evidence": [],
+      "next_step": "Find critical actors/journeys, expected business outcomes and data rules; trace to selected tests."
+    },
+    {
+      "check_id": "access-controls",
+      "domain": "security",
+      "role": "qa-security",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Inspect identity, role boundaries, authorization, sensitive data handling and dependency access; verify approved negative tests."
+    },
+    {
+      "check_id": "data-integrity",
+      "domain": "data",
+      "role": "qa-data-quality",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify persistent data, validation, consistency, idempotency, isolation and cleanup obligations."
+    },
+    {
+      "check_id": "test-data",
+      "domain": "data",
+      "role": "qa-test-design",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify synthetic or approved test data, ownership, environment boundaries and cleanup."
+    },
+    {
+      "check_id": "latency",
+      "domain": "performance",
+      "role": "qa-performance-engineering",
+      "mandatory": true,
+      "criterion_state": "proposed",
+      "criterion": "Agree journey-specific percentile, peak workload and window; health probe is only an observation",
+      "assessment": "observed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": {
+        "metric": "p95-response-time",
+        "unit": "ms",
+        "value": 0.9962,
+        "window": "eight sequential observations",
+        "workload": "one local sequential client"
+      },
+      "comparison": "not-assessed",
+      "source_evidence": [
+        {
+          "path": "health-observation.json",
+          "sha256": "5a1ce1804295a5eb7c2b77d96d788e00616867a57f28b5e1b065d4f8b86a04d4",
+          "status": "verified"
+        }
+      ],
+      "decision_evidence": [],
+      "next_step": "Propose journey-specific latency percentile, measurement window, representative workload and observation method."
+    },
+    {
+      "check_id": "transaction-rate",
+      "domain": "performance",
+      "role": "qa-workload-model",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Estimate launch traffic ranges from channels and business assumptions; agree transaction unit and peak arrival target before load."
+    },
+    {
+      "check_id": "error-rate",
+      "domain": "performance",
+      "role": "qa-performance",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Separate system and business failures; agree acceptable error definition, denominator, workload and window."
+    },
+    {
+      "check_id": "recovery",
+      "domain": "resilience",
+      "role": "qa-resilience",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify likely dependency failures; agree recovery objective, data loss tolerance and safe experiment."
+    },
+    {
+      "check_id": "observability",
+      "domain": "operations",
+      "role": "qa-telemetry-correlation",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Verify redacted logs, traceability, key signals, alerts and operational response ownership."
+    },
+    {
+      "check_id": "rollback",
+      "domain": "operations",
+      "role": "qa-solution-architecture",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Review deployment steps, rollback feasibility, data migration recovery and decision owners; rehearse only where approved."
+    },
+    {
+      "check_id": "support",
+      "domain": "operations",
+      "role": "qa-reporting",
+      "mandatory": true,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify production owner, escalation, on-call coverage, runbook and release evidence review."
+    },
+    {
+      "check_id": "release-smoke",
+      "domain": "functional",
+      "role": "qa-test-execution",
+      "mandatory": true,
+      "criterion_state": "proposed",
+      "criterion": "Confirm critical candidate-environment smoke scope",
+      "assessment": "failed",
+      "result": "failed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [
+        {
+          "path": "native-run.json",
+          "sha256": "630c00f6b213702f488a512b4cda2b5e8868e659562281eed2300a2d80d99f86",
+          "status": "verified"
+        }
+      ],
+      "decision_evidence": [],
+      "next_step": "Define authorized candidate-environment smoke tests with explicit business assertions; preserve actual results and blockers."
+    },
+    {
+      "check_id": "accessibility",
+      "domain": "assurance",
+      "role": "qa-accessibility",
+      "mandatory": false,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify customer-facing UI, applicable criteria, keyboard/assistive technology checks or documented inapplicability."
+    },
+    {
+      "check_id": "compatibility",
+      "domain": "assurance",
+      "role": "qa-test-design",
+      "mandatory": false,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Identify supported devices, browser/API consumers, locales and compatibility exclusions."
+    },
+    {
+      "check_id": "capacity-cost",
+      "domain": "performance",
+      "role": "qa-bottleneck-analysis",
+      "mandatory": false,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Assess resource limits, scaling behavior, dependency quotas, headroom and cost assumptions without inventing forecasts."
+    },
+    {
+      "check_id": "backup-restore",
+      "domain": "resilience",
+      "role": "qa-resilience",
+      "mandatory": false,
+      "criterion_state": "unknown",
+      "criterion": null,
+      "assessment": "not-assessed",
+      "result": "criterion-unconfirmed",
+      "threshold": null,
+      "measurement": null,
+      "comparison": "not-assessed",
+      "source_evidence": [],
+      "decision_evidence": [],
+      "next_step": "Confirm persistence requirements and recovery evidence; document inapplicability for truly stateless components."
+    }
+  ],
+  "blocking_gaps": [
+    {
+      "check_id": "critical-journeys",
+      "status": "criterion-unconfirmed",
+      "next_step": "Find critical actors/journeys, expected business outcomes and data rules; trace to selected tests."
+    },
+    {
+      "check_id": "access-controls",
+      "status": "criterion-unconfirmed",
+      "next_step": "Inspect identity, role boundaries, authorization, sensitive data handling and dependency access; verify approved negative tests."
+    },
+    {
+      "check_id": "data-integrity",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify persistent data, validation, consistency, idempotency, isolation and cleanup obligations."
+    },
+    {
+      "check_id": "test-data",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify synthetic or approved test data, ownership, environment boundaries and cleanup."
+    },
+    {
+      "check_id": "latency",
+      "status": "criterion-unconfirmed",
+      "next_step": "Propose journey-specific latency percentile, measurement window, representative workload and observation method."
+    },
+    {
+      "check_id": "transaction-rate",
+      "status": "criterion-unconfirmed",
+      "next_step": "Estimate launch traffic ranges from channels and business assumptions; agree transaction unit and peak arrival target before load."
+    },
+    {
+      "check_id": "error-rate",
+      "status": "criterion-unconfirmed",
+      "next_step": "Separate system and business failures; agree acceptable error definition, denominator, workload and window."
+    },
+    {
+      "check_id": "recovery",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify likely dependency failures; agree recovery objective, data loss tolerance and safe experiment."
+    },
+    {
+      "check_id": "observability",
+      "status": "criterion-unconfirmed",
+      "next_step": "Verify redacted logs, traceability, key signals, alerts and operational response ownership."
+    },
+    {
+      "check_id": "rollback",
+      "status": "criterion-unconfirmed",
+      "next_step": "Review deployment steps, rollback feasibility, data migration recovery and decision owners; rehearse only where approved."
+    },
+    {
+      "check_id": "support",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify production owner, escalation, on-call coverage, runbook and release evidence review."
+    },
+    {
+      "check_id": "release-smoke",
+      "status": "failed",
+      "next_step": "Define authorized candidate-environment smoke tests with explicit business assertions; preserve actual results and blockers."
+    },
+    {
+      "check_id": "native-regression",
+      "status": "failed",
+      "next_step": "Investigate original functional failure; retain a separate verified retest."
+    },
+    {
+      "check_id": "requirement-coverage",
+      "status": "unresolved",
+      "next_step": "Confirm critical acceptance and link known cases; a recording or passing test is not sign-off."
+    }
+  ],
+  "review_gaps": [
+    {
+      "check_id": "accessibility",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify customer-facing UI, applicable criteria, keyboard/assistive technology checks or documented inapplicability."
+    },
+    {
+      "check_id": "compatibility",
+      "status": "criterion-unconfirmed",
+      "next_step": "Identify supported devices, browser/API consumers, locales and compatibility exclusions."
+    },
+    {
+      "check_id": "capacity-cost",
+      "status": "criterion-unconfirmed",
+      "next_step": "Assess resource limits, scaling behavior, dependency quotas, headroom and cost assumptions without inventing forecasts."
+    },
+    {
+      "check_id": "backup-restore",
+      "status": "criterion-unconfirmed",
+      "next_step": "Confirm persistence requirements and recovery evidence; document inapplicability for truly stateless components."
+    }
+  ],
+  "owner_decision_groups": [
+    "Who can confirm the critical user outcomes, access scope and data obligations? Present a concise sourced draft rather than a long intake form.",
+    "What launch traffic range, response/error objectives and recovery tolerance can the accountable owner approve? Show proposed ranges and evidence, not invented NFRs.",
+    "Who owns the candidate environment, monitoring, rollback and release decision, and what bounded smoke/verification effects are authorized?"
+  ],
+  "safe_next_actions": [
+    "Inspect available source, architecture, API contracts, config and existing tests read-only.",
+    "Propose candidate business rules and draft NFRs with provenance; capture observed behavior only in an authorized isolated sandbox.",
+    "Prepare a small bounded measurement plan and release-readiness checklist; obtain exact authorization before active tests or changes."
+  ],
+  "limitations": [
+    "No approved NFR is inferred from observed values or generic industry examples.",
+    "Evidence/check receipts and owner decisions are caller-provided local records, not independently authenticated signatures.",
+    "No deployment, real load, fault injection, security scanning, go-live approval or production certification is performed by this preview."
+  ],
+  "limitation": "Actual local developer tests and eight sequential health observations; missing business/NFR documents; no load, prod or authorization."
+}

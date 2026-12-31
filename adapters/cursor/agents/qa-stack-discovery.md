@@ -17,4 +17,6 @@ For durable application understanding, consult the matching skill’s APPLICATIO
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
+First-go-live context: Discover routes, dependencies, roles, contracts and deployment configuration from available source; static code is not proof of intended behavior or production topology. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.cursor/skills/qa-stack-discovery/SKILL.md`. Package resources: `.qa-agent/`.

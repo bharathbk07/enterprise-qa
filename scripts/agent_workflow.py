@@ -21,7 +21,7 @@ TERMINAL={'complete','failed','blocked','not-executed'}
 SCOPES={'offline-artifact','local-fixture','authorized-test','production-readonly'}
 MAX_EVIDENCE_BYTES=64*1024*1024
 CAPABILITIES={'workspace','browser','runner','jmeter','telemetry','jira','confluence'}
-INTENTS={'repository-review','record-flow','test-design','native-tests','jmeter-plan','performance-run','failure-investigation','fix-retest','full-assessment','report','publish'}
+INTENTS={'repository-review','record-flow','test-design','native-tests','jmeter-plan','performance-run','failure-investigation','fix-retest','full-assessment','first-launch','report','publish'}
 DOMAINS={'functional':'qa-functional-architecture','security':'qa-security','accessibility':'qa-accessibility','resilience':'qa-resilience','data':'qa-data-quality','performance':'qa-workload-model'}
 
 class WorkflowError(ValueError):pass
@@ -85,6 +85,14 @@ def graph(request):
         step('apply','qa-fix-implementation','modify','Apply exact approved revision-bound change only.',requires=('proposal',),capability='workspace',approval='unchanged-fix-proposal')
         step('retest-plan','qa-performance-retest','plan','Record changed revision and linked separate native/performance retest plan; do not reuse the old revision.',requires=('apply',))
         report('retest-plan')
+    elif intent=='first-launch':
+        step('discovery','qa-stack-discovery','inspect','Inventory candidate source, routes, configuration, dependencies and existing test evidence.',capability='workspace')
+        step('knowledge','qa-knowledge','analyze','Record observed facts, missing documents and uncertain business expectations without inventing rules.',after=('discovery',))
+        step('functional','qa-functional-architecture','plan','Draft risk-based critical journeys, acceptance questions and candidate-layer tests.',after=('knowledge',))
+        step('workload','qa-workload-model','plan','Draft traffic ranges, workload assumptions and proposed measurable NFRs; no load launch.',after=('knowledge',))
+        step('risk','qa-architect','plan','Assess applicable security, data, resilience, accessibility and operational release risks with focused specialists.',after=('knowledge',))
+        step('readiness','qa-architect','plan','Compile first-launch readiness preview, grouped owner decisions, monitoring, rollback and release smoke gates; never authorize deployment.',after=('functional','workload','risk'))
+        report('readiness')
     elif intent=='full-assessment':
         step('discovery','qa-stack-discovery','inspect','Inventory available architecture and evidence.',capability='workspace')
         for domain in r['domains']:

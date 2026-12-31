@@ -20,3 +20,5 @@ For functional/automation requests, reuse confirmed application rules, existing 
 Prefer native Playwright report import for available selected result evidence; preserve failures/retries, scope and real IDs for coverage, rather than inferring results from summaries.
 
 Use the strict JUnit XML importer for compatible native reports and retain provenance; unknown retry history does not become passing coverage. Do not migrate frameworks to obtain a report.
+
+First-go-live context: Separate observed, provisional, owner-confirmed and unverified criteria. Summarize go-live blockers, owners, rollback and residual risk; never declare production release authorized. Use the first-launch contract and local readiness preview; no release authorization.

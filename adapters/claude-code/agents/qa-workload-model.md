@@ -15,4 +15,6 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
+First-go-live context: No launch history: derive volume ranges from known channels, expected business events and forecast assumptions. Mark TPS/VUs, pacing and targets TBD if inputs are missing; no arbitrary load. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.claude/skills/qa-workload-model/SKILL.md`. Package resources: `.qa-agent/`.

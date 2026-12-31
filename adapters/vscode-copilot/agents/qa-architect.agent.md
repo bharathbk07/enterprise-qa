@@ -17,4 +17,6 @@ For durable application understanding, consult the matching skill’s APPLICATIO
 
 For functional/automation requests, reuse confirmed application rules, existing framework and exact scoped test evidence. Read the functional-quality reference; use the deterministic coverage and regression preview before selecting work. Do not infer complete coverage or launch additional tests from the graph.
 
+First-go-live context: Select first-launch coordinator mode; build evidence-based risk and readiness plan when business documents and NFRs are absent. Never certify release from a readiness checker. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.agents/skills/qa-architect/SKILL.md`. Package resources: `.qa-agent/`.

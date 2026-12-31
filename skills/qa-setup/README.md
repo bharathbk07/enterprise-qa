@@ -44,6 +44,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [DYNATRACE.md](references/DYNATRACE.md)
 - [ENGINEERING.md](references/ENGINEERING.md)
 - [EVIDENCE.md](references/EVIDENCE.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [INTEGRATIONS.md](references/INTEGRATIONS.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [JMETER-MCP.md](references/JMETER-MCP.md)

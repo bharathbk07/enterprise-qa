@@ -81,3 +81,5 @@ Use the [skill directory](SKILLS.md) to choose a role or invoke qa-architect for
 For example: “Use qa-knowledge to inspect this application's checkout journey and present what is known, what changed, and what remains unresolved. Reuse existing evidence before asking me questions.” Then select qa-test-design for cases or qa-performance-engineering for the performance plan. Refer to each skill's README for expected outputs and boundaries.
 
 For functional work, follow [functional testing and automation](FUNCTIONAL-TESTING.md) to map rules, test layers and exact runner IDs before selecting a regression. Use the local fixture to inspect coverage, not a live application.
+
+For an application with no business documentation, no NFRs and no production history, start with [first-launch discovery and readiness](FIRST-LAUNCH.md). The coordinator supports first-launch planning and does not execute protected actions.

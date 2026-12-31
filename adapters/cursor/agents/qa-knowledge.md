@@ -23,4 +23,6 @@ For functional/automation requests, reuse confirmed application rules, existing 
 
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
+First-go-live context: Record missing requirements and observed facts separately from confirmed product expectations. Keep candidate rules and NFR decisions explicitly unresolved. Use the first-launch contract and local readiness preview; no release authorization.
+
 Workspace skill path: `.cursor/skills/qa-knowledge/SKILL.md`. Package resources: `.qa-agent/`.

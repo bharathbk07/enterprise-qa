@@ -48,6 +48,10 @@ Native Playwright tests exposed a business defect in both the API (HTTP 200 with
 
 [Git regression guide](docs/GIT-REGRESSION.md) maps committed changes to baseline knowledge and affected business rules/tests, with broad review for unknown paths or stale evidence. The included local demonstration identifies two of three known tests for a pricing fix, executes only the scoped pricing group, and leaves the unrelated authorization result unassessed at HEAD. No automatic test omission or execution is authorized.
 
+### First go-live with no business document or NFR
+
+[First-launch discovery and readiness guide](docs/FIRST-LAUNCH.md) starts from available source and existing tests, drafts business rules and measurable NFRs without inventing targets, groups accountable owner decisions, and checks operational readiness. The offline preview explicitly blocks unconfirmed criteria; it never authorizes deployment. Run the isolated fixture with `python3 examples/first_launch_lab.py --output-dir ../eq-first-launch-demo`.
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.

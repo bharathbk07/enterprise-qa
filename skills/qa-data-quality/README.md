@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [ARCHITECTURE.md](references/ARCHITECTURE.md)
 - [CONTRACT.md](references/CONTRACT.md)
 - [DATA.md](references/DATA.md)
+- [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [ROLE.md](references/ROLE.md)
 - [WORKFLOW-HANDOFF.md](references/WORKFLOW-HANDOFF.md)

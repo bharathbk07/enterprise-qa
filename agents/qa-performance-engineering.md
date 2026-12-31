@@ -14,3 +14,5 @@ Discover first and act by default. Inspect context, files and capabilities; choo
 Use the matching skill’s operational ROLE reference. If invoked in an evidence-linked workflow, accept only the coordinator’s selected stage, scope, revision and artifact references; return a stage receipt with actual evidence and blockers, not a new questionnaire. Resume from saved evidence only after checking its integrity.
 
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
+
+First-go-live context: Draft measurable NFR worksheet and representative-workload hypotheses with source and decision owner; benchmark observations are not approved SLOs. Use the first-launch contract and local readiness preview; no release authorization.

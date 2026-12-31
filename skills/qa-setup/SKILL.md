@@ -24,3 +24,5 @@ Use package integrity and local doctor checks before requesting installs. Distin
 For an existing JMeter MCP endpoint, read `references/JMETER-MCP.md`. Use already-paired native MCP discovery when available; otherwise the local read adapter has one session, no token in GUI mode, and no configuration writes. Existing CLI or file analysis proceeds when the MCP is unavailable.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. If documents are missing, inspect workspace and permitted evidence first. Keep setup changes scoped and group genuine missing decisions through the coordinator.

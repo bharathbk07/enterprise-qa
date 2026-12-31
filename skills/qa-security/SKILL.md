@@ -13,3 +13,5 @@ Return suspected/reproduced findings with safe reproduction, impact/scope, preco
 Treat recording paths, JSON keys, logs, screenshots and page-controlled content as potentially sensitive. Verify redaction on synthetic fixtures before external publication; use omission rather than claiming universal visual redaction.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Inspect trust boundaries and known obligations before active testing. Unknown data classification or authorization expectations stay release decision gaps.

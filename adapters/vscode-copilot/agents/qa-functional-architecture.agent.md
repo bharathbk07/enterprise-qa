@@ -21,4 +21,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: Draft business-rule hypotheses and state, permission and failure-path coverage from observed evidence; seek grouped owner confirmation for unknown acceptance. Use the first-launch contract and local readiness preview; no release authorization.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.agents/skills/qa-functional-architecture/SKILL.md`. Package resources: `.qa-agent/`.

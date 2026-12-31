@@ -18,3 +18,5 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
 First-go-live context: If documents are missing, inspect workspace and permitted evidence first. Keep setup changes scoped and group genuine missing decisions through the coordinator. Use the first-launch contract and local readiness preview; no release authorization.
+
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.

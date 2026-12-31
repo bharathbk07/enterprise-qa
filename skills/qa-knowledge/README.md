@@ -39,6 +39,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [Skill instructions](SKILL.md)
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FLOW-DOCUMENT.md](references/FLOW-DOCUMENT.md)
 - [FLOWS.md](references/FLOWS.md)

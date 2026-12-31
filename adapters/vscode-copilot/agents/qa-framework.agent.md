@@ -25,4 +25,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: Identify existing developer tests and fixture data as discovery evidence. Do not introduce a runner or assert its green result proves product acceptance. Use the first-launch contract and local readiness preview; no release authorization.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.agents/skills/qa-framework/SKILL.md`. Package resources: `.qa-agent/`.

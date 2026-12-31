@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0 — development candidate
+
+- Add repository-optional discovery preview from reviewed OpenAPI JSON, local package manifests and finalized masked recordings.
+- Strengthen ten skill/agent pairs and remove the repository capability gate from first-launch and full-assessment discovery.
+- Document evidence scopes and detailed architecture/coordination Mermaid diagrams; include a real isolated Chromium capture example.
+
 ## 0.10.0 — development candidate
 
 - Add first-release readiness workflow for missing business documents, NFRs and production history; evidence-first intake, provisional rules/targets, grouped owner decisions and operational gates.

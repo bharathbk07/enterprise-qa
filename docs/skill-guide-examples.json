@@ -10,7 +10,7 @@
     "knowledge": "Metric, signal, test-run and defect candidates sourced to native reports. Distinguish symptoms from proposed causes."
   },
   "qa-architect": {
-    "prompt": "Assess checkout end to end across functional, performance, accessibility and security risk; start with repository evidence.",
+    "prompt": "Assess a first-launch application from an approved URL, selected local evidence or API contract; Git and requirements may be missing.",
     "workflow": "Inspect existing architecture and scope; select relevant specialists; map acceptance requirements and risk; compare compatible improvements.",
     "knowledge": "Application, requirement, service, dependency and decision nodes; unknown architecture remains unknown."
   },
@@ -161,7 +161,7 @@
   },
   "qa-stack-discovery": {
     "prompt": "Trace the checkout pricing request through source and deployment configuration; mark runtime links not yet verified.",
-    "workflow": "Locate entry routes and config; trace call sites, data access and dependencies; reconcile static findings with available traces.",
+    "workflow": "Select an available discovery mode; map reviewed contract routes, known manifest dependencies or masked recorded screens/API observations with source scope; inspect other available files read-only and report gaps.",
     "knowledge": "Screen, endpoint, service, dependency and data-entity nodes. Distinguish source-derived claims from observed runtime calls."
   },
   "qa-telemetry-correlation": {

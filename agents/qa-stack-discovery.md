@@ -18,3 +18,5 @@ For durable application understanding, consult the matching skill’s APPLICATIO
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
 First-go-live context: Discover routes, dependencies, roles, contracts and deployment configuration from available source; static code is not proof of intended behavior or production topology. Use the first-launch contract and local readiness preview; no release authorization.
+
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.

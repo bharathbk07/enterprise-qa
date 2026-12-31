@@ -25,4 +25,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: Record missing requirements and observed facts separately from confirmed product expectations. Keep candidate rules and NFR decisions explicitly unresolved. Use the first-launch contract and local readiness preview; no release authorization.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.claude/skills/qa-knowledge/SKILL.md`. Package resources: `.qa-agent/`.

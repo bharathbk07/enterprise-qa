@@ -1,10 +1,10 @@
 # First release: no business documentation, no NFRs, no production history
 
-A common first-go-live project provides only the application repository, a QA environment, a build target and a deadline. Enterprise QA can start there. The objective is to **discover, draft and validate** with accountable owners, not invent a complete product specification.
+A common first-go-live project provides only an application URL or some local artifacts, a build target and a deadline. Enterprise QA can start there. The objective is to **discover, draft and validate** with accountable owners, not invent a complete product specification.
 
 ```mermaid
 flowchart TD
- A[Repo, existing tests, approved sandbox] --> B[Discovery and scoped application knowledge]
+ A[URL, API contract, local files, optional Git, approved sandbox] --> B[Discovery and scoped application knowledge]
  B --> C[Draft business rules and test cases]
  B --> D[Draft NFR worksheet and traffic hypotheses]
  B --> E[Security, data, recovery and operations risks]
@@ -15,6 +15,8 @@ flowchart TD
  G --> H
  H --> I[Accountable owner review and release decision]
 ```
+
+No Git is required for the application: see [repository-optional discovery](APPLICATION-DISCOVERY.md).
 
 ## First prompt
 

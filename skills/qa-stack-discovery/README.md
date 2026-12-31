@@ -7,7 +7,7 @@ Map an existing frontend, API/service, data, integration and infrastructure stac
 
 ## When to use it
 
-**Inputs to inspect:** Existing repository/config and known entry flow.
+**Inputs to inspect:** Any available approved URL capture, reviewed API contract, selected local source/manifest or optional Git checkout; known flow if available.
 Use existing application records, repository files and permitted tool evidence first. Do not ask the user for facts already available.
 
 ## Example prompt
@@ -16,11 +16,11 @@ Use existing application records, repository files and permitted tool evidence f
 
 ## How it works
 
-Locate entry routes and config; trace call sites, data access and dependencies; reconcile static findings with available traces.
+Select an available discovery mode; map reviewed contract routes, known manifest dependencies or masked recorded screens/API observations with source scope; inspect other available files read-only and report gaps.
 
 ## Expected output and handoff
 
-- **Deliverable:** Source-linked component/request/dependency map
+- **Deliverable:** Observed component, screen, endpoint and dependency map with source fingerprints, candidate coverage gaps and no invented requirements
 - **Return to:** qa-architect
 - Report actual source, environment, revision and evidence; explicitly identify gaps and unexecuted work.
 
@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [ARCHITECTURE.md](references/ARCHITECTURE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [ROLE.md](references/ROLE.md)

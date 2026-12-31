@@ -19,4 +19,6 @@ For durable application understanding, consult the matching skill’s APPLICATIO
 
 First-go-live context: If documents are missing, inspect workspace and permitted evidence first. Keep setup changes scoped and group genuine missing decisions through the coordinator. Use the first-launch contract and local readiness preview; no release authorization.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.cursor/skills/qa-setup/SKILL.md`. Package resources: `.qa-agent/`.

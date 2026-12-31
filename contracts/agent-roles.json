@@ -17,7 +17,7 @@
     },
     "qa-browser": {
       "skill": "qa-playwright",
-      "inputs": "Selected local browser session, scenario, expected behavior",
+      "inputs": "Approved QA URL or selected dedicated spawned browser, scope, known scenario or candidate journey; expected behavior if available",
       "deliverable": "Actual step/assertion results, trace, screenshot or explicit gaps",
       "decision_boundary": "Use dedicated QA browser; distinguish UI action completion from business assertion success.",
       "handoff": "qa-recording or qa-test-execution"
@@ -38,7 +38,7 @@
     },
     "qa-framework": {
       "skill": "qa-framework",
-      "inputs": "Existing repository and test configuration",
+      "inputs": "Available local test configuration or native results, optional repository and explicit missing capability",
       "deliverable": "Runner commands, data/fixture and pipeline map, gaps",
       "decision_boundary": "Review current framework; no unsolicited migration or CI edits.",
       "handoff": "qa-automation or qa-test-execution"
@@ -206,15 +206,15 @@
     },
     "qa-architect": {
       "skill": "qa-architect",
-      "inputs": "Current objective, scope, architecture evidence and requirements",
+      "inputs": "Current objective, scope, available URL/API/source/recording evidence and any existing requirements; Git and formal requirements optional",
       "deliverable": "Scoped quality plan with preserved risks, acceptance and domains",
       "decision_boundary": "Select only relevant domains; no scanner/load or redesign merely because full-stack was requested.",
       "handoff": "qa-orchestrate or relevant specialist"
     },
     "qa-stack-discovery": {
       "skill": "qa-stack-discovery",
-      "inputs": "Existing repository/config and known entry flow",
-      "deliverable": "Source-linked component/request/dependency map",
+      "inputs": "Any available approved URL capture, reviewed API contract, selected local source/manifest or optional Git checkout; known flow if available",
+      "deliverable": "Observed component, screen, endpoint and dependency map with source fingerprints, candidate coverage gaps and no invented requirements",
       "decision_boundary": "Distinguish static topology and observed traces; preserve unknown external dependencies.",
       "handoff": "qa-architect"
     },

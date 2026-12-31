@@ -7,7 +7,7 @@ Operate browser/API tests using dedicated spawned Playwright browsers and inspec
 
 ## When to use it
 
-**Inputs to inspect:** Selected local browser session, scenario, expected behavior.
+**Inputs to inspect:** Approved QA URL or selected dedicated spawned browser, scope, known scenario or candidate journey; expected behavior if available.
 Use existing application records, repository files and permitted tool evidence first. Do not ask the user for facts already available.
 
 ## Example prompt
@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [BROWSER.md](references/BROWSER.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [PLAYWRIGHT-AGENTS.md](references/PLAYWRIGHT-AGENTS.md)

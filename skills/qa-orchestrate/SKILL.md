@@ -31,3 +31,5 @@ For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reu
 For committed changes, use the scoped Git regression preview (scripts/git_regression.py) with exact baseline/head commits and source-path knowledge when available. Treat unknown/stale/mapped-but-untested changes as broad review; inspect current source, tool and effects before execution. Preserve revised test outcomes separately.
 
 First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Route first-launch discovery, knowledge, functional/workload/risk planning and report stages; continue independent work when a source is blocked.
+
+Repository-optional discovery: read `references/DISCOVERY.md`. Use available reviewed contracts, selected local source, or masked browser recordings first; Git is optional. Preserve evidence scope and uncertainty; no inferred acceptance or execution authority.

@@ -18,3 +18,5 @@ Use the matching skill’s operational ROLE reference. If invoked in an evidence
 For durable application understanding, consult the matching skill’s APPLICATION-KNOWLEDGE reference and your ROLE domain. Return bounded, redacted evidence-linked node/claim proposals to qa-knowledge; do not write a shared graph independently or invent observations.
 
 For functional/automation requests, reuse confirmed application rules, existing framework and exact scoped test evidence. Read the functional-quality reference; use the deterministic coverage and regression preview before selecting work. Do not infer complete coverage or launch additional tests from the graph.
+
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.

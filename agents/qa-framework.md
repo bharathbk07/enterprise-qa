@@ -24,3 +24,5 @@ Use the strict JUnit XML importer for compatible native reports and retain prove
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
 First-go-live context: Identify existing developer tests and fixture data as discovery evidence. Do not introduce a runner or assert its green result proves product acceptance. Use the first-launch contract and local readiness preview; no release authorization.
+
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.

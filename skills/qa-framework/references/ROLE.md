@@ -2,7 +2,7 @@
 
 Inspect available evidence for these inputs; do not treat them as an intake questionnaire.
 
-- **Inputs:** Existing repository and test configuration
+- **Inputs:** Available local test configuration or native results, optional repository and explicit missing capability
 - **Deliverable:** Runner commands, data/fixture and pipeline map, gaps
 - **Decision boundary:** Review current framework; no unsolicited migration or CI edits.
 - **Return to:** qa-automation or qa-test-execution

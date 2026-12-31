@@ -21,4 +21,6 @@ For functional/automation requests, reuse confirmed application rules, existing 
 
 Prefer native Playwright report import for available selected result evidence; preserve failures/retries, scope and real IDs for coverage, rather than inferring results from summaries.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.claude/skills/qa-playwright/SKILL.md`. Package resources: `.qa-agent/`.

@@ -64,6 +64,7 @@ class FirstLaunchTests(unittest.TestCase):
         self.assertEqual([s["id"] for s in stages],["discovery","knowledge","functional","workload","risk","readiness","report"])
         self.assertTrue(all(s["activity"] in ("inspect","plan","analyze") for s in stages))
         self.assertEqual(stages[1]["after"],["discovery"])
+        self.assertIsNone(stages[0]["capability"])
     def test_actual_missing_document_fixture(self):
         script=Path(__file__).resolve().parents[1]/"examples/first_launch_lab.py"
         r=subprocess.run([sys.executable,"-B",str(script),"--output-dir",str(self.root/"demo")],capture_output=True,encoding="utf-8",timeout=80)

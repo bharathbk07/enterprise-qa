@@ -7,7 +7,7 @@ Inspect an entire existing automation framework and document architecture, data 
 
 ## When to use it
 
-**Inputs to inspect:** Existing repository and test configuration.
+**Inputs to inspect:** Available local test configuration or native results, optional repository and explicit missing capability.
 Use existing application records, repository files and permitted tool evidence first. Do not ask the user for facts already available.
 
 ## Example prompt
@@ -39,6 +39,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [Skill instructions](SKILL.md)
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)

@@ -26,3 +26,5 @@ For an existing JMeter MCP endpoint, read `references/JMETER-MCP.md`. Use alread
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
 
 First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. If documents are missing, inspect workspace and permitted evidence first. Keep setup changes scoped and group genuine missing decisions through the coordinator.
+
+Repository-optional discovery: read `references/DISCOVERY.md`. Use available reviewed contracts, selected local source, or masked browser recordings first; Git is optional. Preserve evidence scope and uncertainty; no inferred acceptance or execution authority.

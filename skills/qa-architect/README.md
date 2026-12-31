@@ -7,12 +7,12 @@ Coordinate full-stack functional and nonfunctional quality architecture, testing
 
 ## When to use it
 
-**Inputs to inspect:** Current objective, scope, architecture evidence and requirements.
+**Inputs to inspect:** Current objective, scope, available URL/API/source/recording evidence and any existing requirements; Git and formal requirements optional.
 Use existing application records, repository files and permitted tool evidence first. Do not ask the user for facts already available.
 
 ## Example prompt
 
-> Use qa-architect. Assess checkout end to end across functional, performance, accessibility and security risk; start with repository evidence.
+> Use qa-architect. Assess a first-launch application from an approved URL, selected local evidence or API contract; Git and requirements may be missing.
 
 ## How it works
 
@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [ARCHITECTURE-RECORDS.md](references/ARCHITECTURE-RECORDS.md)
 - [ARCHITECTURE.md](references/ARCHITECTURE.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [FIRST-LAUNCH.md](references/FIRST-LAUNCH.md)
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)

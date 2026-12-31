@@ -2,7 +2,7 @@
 
 Inspect available evidence for these inputs; do not treat them as an intake questionnaire.
 
-- **Inputs:** Current objective, scope, architecture evidence and requirements
+- **Inputs:** Current objective, scope, available URL/API/source/recording evidence and any existing requirements; Git and formal requirements optional
 - **Deliverable:** Scoped quality plan with preserved risks, acceptance and domains
 - **Decision boundary:** Select only relevant domains; no scanner/load or redesign merely because full-stack was requested.
 - **Return to:** qa-orchestrate or relevant specialist

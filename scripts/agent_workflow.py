@@ -86,7 +86,7 @@ def graph(request):
         step('retest-plan','qa-performance-retest','plan','Record changed revision and linked separate native/performance retest plan; do not reuse the old revision.',requires=('apply',))
         report('retest-plan')
     elif intent=='first-launch':
-        step('discovery','qa-stack-discovery','inspect','Inventory candidate source, routes, configuration, dependencies and existing test evidence.',capability='workspace')
+        step('discovery','qa-stack-discovery','inspect','Inventory any available reviewed API contract, local manifest/source, masked browser evidence or existing tests. No repository required; report unavailable sources.')
         step('knowledge','qa-knowledge','analyze','Record observed facts, missing documents and uncertain business expectations without inventing rules.',after=('discovery',))
         step('functional','qa-functional-architecture','plan','Draft risk-based critical journeys, acceptance questions and candidate-layer tests.',after=('knowledge',))
         step('workload','qa-workload-model','plan','Draft traffic ranges, workload assumptions and proposed measurable NFRs; no load launch.',after=('knowledge',))
@@ -94,7 +94,7 @@ def graph(request):
         step('readiness','qa-architect','plan','Compile first-launch readiness preview, grouped owner decisions, monitoring, rollback and release smoke gates; never authorize deployment.',after=('functional','workload','risk'))
         report('readiness')
     elif intent=='full-assessment':
-        step('discovery','qa-stack-discovery','inspect','Inventory available architecture and evidence.',capability='workspace')
+        step('discovery','qa-stack-discovery','inspect','Inventory available architecture and reviewed evidence; Git is optional.')
         for domain in r['domains']:
             step(domain,DOMAINS[domain],'plan',f'Assess selected {domain} risk and plan validation; no active test.',after=('discovery',))
         step('architecture','qa-architect','plan','Assemble scoped quality plan and unresolved criteria.',after=tuple(r['domains']))

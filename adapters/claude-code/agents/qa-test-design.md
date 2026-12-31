@@ -21,4 +21,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: When business documents are absent, derive meaningful exploratory, boundary and negative cases from observed constraints; mark expected outcome pending rather than padding cases or inventing rules. Use the first-launch contract and local readiness preview; no release authorization.
 
+Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
 Workspace skill path: `.claude/skills/qa-test-design/SKILL.md`. Package resources: `.qa-agent/`.

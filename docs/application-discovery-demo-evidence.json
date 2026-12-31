@@ -1,0 +1,23 @@
+{
+  "scope": "isolated synthetic fixture, actual Chromium recorder and selected synthetic local contracts",
+  "git_present": false,
+  "observed_counts": {
+    "declared_operations": 2,
+    "declared_framework_dependencies": 2,
+    "recorded_screens": 2,
+    "recorded_endpoints": 1
+  },
+  "recorded_steps": 5,
+  "nodes": 8,
+  "claims": 12,
+  "all_evidence_verified": true,
+  "confirmed_business_rules": 0,
+  "release_authorized": false,
+  "limitations": [
+    "Business rules, NFR targets, test results and release approval remain unconfirmed.",
+    "Contract declarations are not runtime proof or approved business acceptance. Descriptions, examples, servers, schema values and references are not imported.",
+    "Manifest inventory is limited to known framework names; no execution, version resolution or deployment inference.",
+    "Recorder reports incomplete or unknown capture status.",
+    "Recording is partial observation: no asserted business outcome, cross-session route identity, request causality, unvisited routes or role coverage."
+  ]
+}

@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [CONTRACT.md](references/CONTRACT.md)
 - [DATADOG.md](references/DATADOG.md)
+- [DISCOVERY.md](references/DISCOVERY.md)
 - [DYNATRACE.md](references/DYNATRACE.md)
 - [ENGINEERING.md](references/ENGINEERING.md)
 - [EVIDENCE.md](references/EVIDENCE.md)

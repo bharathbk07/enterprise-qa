@@ -9,14 +9,80 @@ The kit contains **37 focused skills and 37 agent roles**, platform adapters and
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Application records and evidence] --> K[Shared application knowledge]
-  K --> S[Selected specialist skills]
-  S --> E[Native runners and permitted tool evidence]
-  E --> R[Results, defects and retests]
-  R --> K
-  R --> D[Engineering decisions]
+flowchart TB
+  subgraph Inputs["1 · Start with what is available"]
+    U["Application URL"] --> B["Dedicated QA browser / masked recorder"]
+    API["Reviewed API contract"] --> O["OpenAPI discovery"]
+    LOCAL["Local source and manifest"] --> M["Targeted inspection"]
+    GIT["Optional Git checkout"] --> H["Exact commit impact"]
+    DOC["Existing tests, NFRs, business docs, telemetry"] --> V["Evidence review"]
+  end
+  B --> CO["qa-architect / qa-orchestrate<br/>Choose scope and relevant specialists"]
+  O --> CO
+  M --> CO
+  H --> CO
+  V --> CO
+  CO --> D["qa-stack-discovery<br/>Bounded observation preview"]
+  D --> P{"Evidence scope and digest valid?"}
+  P -->|No| X["Explicit gaps; continue safe independent work"]
+  P -->|Yes| K["qa-knowledge · single writer<br/>Application ID + environment + revision + evidence hash"]
+  X --> PLAN
+  subgraph Memory["2 · Local application knowledge"]
+    K --> N["Screens, endpoints, roles, journeys, services and data"]
+    K --> R["Requirements, cases, defects, risks and decisions"]
+    K --> T["Actual execution and telemetry receipts"]
+  end
+  N --> F
+  R --> F
+  T --> F
+  subgraph Specialists["3 · Select only relevant specialties"]
+    F["Scope-based routing"]
+    F --> FT["Functional: manual, API, UI, automation"]
+    F --> PT["Performance: workloads, pacing, JMeter / NeoLoad"]
+    F --> OT["Observability: telemetry, logs, traces"]
+    F --> RT["Security, accessibility, resilience, data"]
+    F --> CT["RCA, change impact, fix and retest"]
+  end
+  FT --> AP{"Explicit approval and capability for active effects?"}
+  PT --> AP
+  OT --> AP
+  RT --> AP
+  CT --> AP
+  AP -->|No| PLAN["Draft tests and risks; mark unexecuted"]
+  AP -->|Yes| RUN["Existing native runners and permitted tools"]
+  RUN --> E["Results, assertions, failure history, evidence receipts"]
+  E --> K
+  E --> DEC["First-launch / regression readiness<br/>Known vs provisional vs unknown"]
+  PLAN --> DEC
+  DEC --> OWNER["Accountable owner decision<br/>No automatic release authorization"]
 ```
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant Coordinator as QA architect / coordinator
+  participant Discovery as Discovery specialist
+  participant Graph as Local evidence knowledge
+  participant Tester as Focused test specialist
+  participant Native as Native runner
+  User->>Coordinator: URL, API contract, local files or optional Git
+  Coordinator->>Discovery: Selected scope and available sources
+  Discovery->>Discovery: Inspect sources and masked observations
+  Discovery-->>Coordinator: Evidence-linked candidate inventory and gaps
+  Coordinator->>Graph: Review preview and source fingerprints
+  Graph-->>Tester: Scoped nodes, known rules and unresolved expectations
+  Tester-->>Coordinator: Proposed cases, workload, risks and required approvals
+  alt Authorized and runnable
+    Coordinator->>Native: Execute exact approved scope
+    Native-->>Coordinator: Actual results and preserved failures
+    Coordinator->>Graph: Single-writer evidence handoff
+  else Not authorized or unavailable
+    Coordinator-->>Graph: Record unexecuted work and evidence gaps
+  end
+  Coordinator-->>User: Readiness evidence, risks and grouped owner decisions
+```
+
+Git is optional for the application. [Repository-optional discovery](docs/APPLICATION-DISCOVERY.md) explains URL-only, API-only, local-source and Git-backed modes and the executable evidence preview.
 
 The same application knowledge is reused across seven specialist domains: coordination, discovery, functional quality, performance, observability, risk and failure/change. Facts are scoped to the application, environment and revision; stale or contradictory evidence is visible. The assistant selects relevant skills rather than loading all 37. The graph is stored locally; no new server or model is included.
 
@@ -91,7 +157,7 @@ Replace codex with the supported agent ID of your choice. Review the selected sk
 
 **Start with a read-only readiness check:** `python3 scripts/doctor.py`. It distinguishes missing tools, recorder build/browser availability and unverified MCP/client discovery; it never installs components.
 
-Prerequisites: Git, Python 3.11+, Node.js 22+, npm and an approved application/test environment. Chromium and recorder dependencies are needed for browser recording, not merely for reading the skills.
+Prerequisites for this toolkit distribution: Git (or a downloaded source archive), Python 3.11+, Node.js 22+, npm and an approved application/test environment. Chromium and recorder dependencies are needed for browser recording, not merely for reading the skills.
 
 ```sh
 git clone https://github.com/bharathbk07/enterprise-qa.git

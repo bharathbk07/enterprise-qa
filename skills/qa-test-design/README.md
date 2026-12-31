@@ -1,26 +1,26 @@
 # qa-test-design
 
-Create versioned manual UI/API test scenarios with at least 20 distinct cases for each selected business flow.
+Create evidence-linked, risk-based versioned manual UI/API test scenarios for selected business flows and schema constraints.
 
 - **Agent role:** `qa-test-design`
 - **Domain:** Functional testing
 
 ## When to use it
 
-**Inputs to inspect:** Confirmed rules, journeys and available data.
+**Inputs to inspect:** Confirmed rules, available journeys, reviewed API contract or other evidence, and safe test data.
 Use existing application records, repository files and permitted tool evidence first. Do not ask the user for facts already available.
 
 ## Example prompt
 
-> Use qa-test-design. Create risk-based checkout cases for confirmed quantity and price rules, including negative and boundary cases.
+> Use qa-test-design. Design meaningful checkout cases from a reviewed API contract and any available business rules. Include missing fields and boundaries; keep actual response expectations unconfirmed.
 
 ## How it works
 
-Read confirmed rules and data constraints; derive cases, expected behavior and setup; map coverage; flag unknown expectations.
+Select current scope; derive documented constraint recipes and verified evidence pointers, review a valid baseline and expected runtime behavior; map only confirmed requirements and approved versions.
 
 ## Expected output and handoff
 
-- **Deliverable:** Risk-ranked cases and requirements-to-case coverage
+- **Deliverable:** Risk-ranked draft cases, declared-constraint recipes, evidence pointers, confirmed-versus-pending requirement mapping
 - **Return to:** qa-test-execution
 - Report actual source, environment, revision and evidence; explicitly identify gaps and unexecuted work.
 
@@ -45,5 +45,6 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [ROLE.md](references/ROLE.md)
+- [SCHEMA-TEST-DESIGN.md](references/SCHEMA-TEST-DESIGN.md)
 - [WORKFLOW-HANDOFF.md](references/WORKFLOW-HANDOFF.md)
 - [License](LICENSE)

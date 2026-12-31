@@ -2,8 +2,8 @@
 
 Inspect available evidence for these inputs; do not treat them as an intake questionnaire.
 
-- **Inputs:** Confirmed rules, journeys and available data
-- **Deliverable:** Risk-ranked cases and requirements-to-case coverage
+- **Inputs:** Confirmed rules, available journeys, reviewed API contract or other evidence, and safe test data
+- **Deliverable:** Risk-ranked draft cases, declared-constraint recipes, evidence pointers, confirmed-versus-pending requirement mapping
 - **Decision boundary:** Prioritize negative/boundary/idempotency cases; never invent expected business rules.
 - **Return to:** qa-test-execution
 - **Application knowledge domain:** functional-quality

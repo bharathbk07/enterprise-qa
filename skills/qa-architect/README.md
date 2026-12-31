@@ -47,5 +47,6 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [INTERACTION.md](references/INTERACTION.md)
 - [KNOWLEDGE.md](references/KNOWLEDGE.md)
 - [ROLE.md](references/ROLE.md)
+- [SCHEMA-TEST-DESIGN.md](references/SCHEMA-TEST-DESIGN.md)
 - [WORKFLOW-HANDOFF.md](references/WORKFLOW-HANDOFF.md)
 - [License](LICENSE)

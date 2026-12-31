@@ -25,3 +25,5 @@ For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reu
 First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Select first-launch coordinator mode; build evidence-based risk and readiness plan when business documents and NFRs are absent. Never certify release from a readiness checker.
 
 Repository-optional discovery: read `references/DISCOVERY.md`. Use available reviewed contracts, selected local source, or masked browser recordings first; Git is optional. Preserve evidence scope and uncertainty; no inferred acceptance or execution authority.
+
+Reviewed OpenAPI schema available? Read `references/SCHEMA-TEST-DESIGN.md` for bounded draft boundary/negative recipes and evidence links. A declared schema is not confirmed business behavior; never promote or execute draft candidates without reviewed outcomes and scope.

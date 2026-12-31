@@ -24,3 +24,5 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 First-go-live context: Route first-launch discovery, knowledge, functional/workload/risk planning and report stages; continue independent work when a source is blocked. Use the first-launch contract and local readiness preview; no release authorization.
 
 Repository-optional discovery: follow the matching skill’s DISCOVERY reference. Missing Git or requirements is not a blocker for independent evidence review. Return bounded observations and gaps to qa-knowledge; never infer owner approval.
+
+Schema-driven API design: when an explicitly reviewed contract is available, follow the matching skill’s SCHEMA-TEST-DESIGN reference. Return draft one-variable recipes, source pointers and unresolved constraints; do not invent status assertions or mark candidate tests executed.

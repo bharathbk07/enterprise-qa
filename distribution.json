@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "package_version": "0.11.0",
+  "package_version": "0.12.0",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -24,7 +24,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "cdb92ce8f768a297da58d1906a4c7c5277099f60779c05538eaea47c6793773a"
+      "sha256": "570abeed7644cdba8aef5c45c4e9737ad2cb43aaed15a987a625e252ea763142"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -40,7 +40,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ca0df8f579e469f3bfb2a5279ad03d716343b610e9413247d3992a7f30c09f16"
+      "sha256": "ec0ec420ce6a6b2db65c36a3d27ee980c41aeec36b730d02adedc7ec548c0263"
     },
     {
       "path": "SECURITY.md",
@@ -76,11 +76,11 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-architect.md",
-      "sha256": "70c0f96bce5ec58860bf4547463ef4fef38c9a3526c63d198be3a2097f6dbf88"
+      "sha256": "e3118501f3fb5c5573a62a4bed77330658d8f9ae9531fb8ed6533c2659e0c439"
     },
     {
       "path": "adapters/claude-code/agents/qa-automation.md",
-      "sha256": "3cad2330a0974b065f6a29b5fe0336f67211bfe715548cbc275ba4f6da06011b"
+      "sha256": "57286f4ffbe26f0a45664981b7f5f0f925923f30eee6a12347ebe75e4f9aa4ff"
     },
     {
       "path": "adapters/claude-code/agents/qa-bottleneck-analysis.md",
@@ -88,7 +88,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-browser.md",
-      "sha256": "47a75825ee0c5d4c0235b65661d44c2703a7a951083c67dcb93a1184f9db650a"
+      "sha256": "bf13bc4b095ddc27d7b5e60f20f3af5c8e3454dab6e1907b1da5ab7deb8cf22e"
     },
     {
       "path": "adapters/claude-code/agents/qa-data-quality.md",
@@ -108,11 +108,11 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-framework.md",
-      "sha256": "023e0e02c274c1bd32f05594e9589954b46f6da87881f517ffb29dcaa166c37b"
+      "sha256": "01ea4eb0e4c0c964b341dd5b3a79ec366b6bfe126858f942ce312af2cb3f3c69"
     },
     {
       "path": "adapters/claude-code/agents/qa-functional-architecture.md",
-      "sha256": "07300764d35a431541eb8df9f19b509ddd22df3a2b68f463429c109dce3d1507"
+      "sha256": "4521351d80c45b80d1d4b640f7b1402acce23f616bf34be30a8e1ef6602d84f8"
     },
     {
       "path": "adapters/claude-code/agents/qa-jmeter.md",
@@ -120,7 +120,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-knowledge.md",
-      "sha256": "c8053616cd7aa9c8dc2c148ad114a8cae1e12690d8d24e815462902308c0e08c"
+      "sha256": "d52f7ab7dd853a8a4367977c780b4849b17e8b6d05e5d4d80d959c3805ce6fac"
     },
     {
       "path": "adapters/claude-code/agents/qa-mcp-appdynamics.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-orchestrate.md",
-      "sha256": "40f50a1db174207a739440efa3a8a68b948a932f554438ed699d08a6e88c8faf"
+      "sha256": "15a210347ef7ea8e9f71132e22574d1e1d07d852e1d763086b9b3d0a399cd0bf"
     },
     {
       "path": "adapters/claude-code/agents/qa-performance-engineering.md",
@@ -196,7 +196,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-stack-discovery.md",
-      "sha256": "86a024b819382a6f4e66441a203f2d55b056de1a6498c0f5e434b38eed9e1f9e"
+      "sha256": "84dbcb54ee7a84f8e6f696d81805459a62ec06b3a76bae3af5436dfb4f3dae5d"
     },
     {
       "path": "adapters/claude-code/agents/qa-telemetry-correlation.md",
@@ -204,11 +204,11 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-test-design.md",
-      "sha256": "cc176b5d9fa930361c23d0d5935002d0eaf85d52557452d20c59b36a8a1f5d8f"
+      "sha256": "0abc467aa5607294bb4c7f7f9ecaec1d803ec08b504499a61df27dc5510cffc4"
     },
     {
       "path": "adapters/claude-code/agents/qa-test-execution.md",
-      "sha256": "d39b23f9d5623bb3a22bac8db566cb0007028d1f06f31e8ec455906805fbc3b1"
+      "sha256": "58df3aa52a9b24f15faedf63acc6b74046dc47320a58c67d685777ceb96212fc"
     },
     {
       "path": "adapters/claude-code/agents/qa-workload-model.md",
@@ -232,11 +232,11 @@
     },
     {
       "path": "adapters/cursor/agents/qa-architect.md",
-      "sha256": "93296d3b5bf9a4a518127388e03798a5584137815e6907fe6f28e67b8ebe4e43"
+      "sha256": "1647d4506f9ad50fcd0dd4e389c0404bf1426aed23444414c3d35683582ec98c"
     },
     {
       "path": "adapters/cursor/agents/qa-automation.md",
-      "sha256": "1d26814774d1110e306ee92bc4ba2bea85ae15d21ab69e37ea26db0a63a9fecb"
+      "sha256": "c8c4633d4b9a45feaca04a7c62c9fb7ccdabc337a3fc62f9fcdf0ac84950156e"
     },
     {
       "path": "adapters/cursor/agents/qa-bottleneck-analysis.md",
@@ -244,7 +244,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-browser.md",
-      "sha256": "61a1ca53a74f76c405bca22e8d2d8cbaaaf153086e87b4e84f7e2486f52e59b3"
+      "sha256": "db1132882b231dc21890a16ab8aea1cdaf05a0631fb0c71fa28762062a0261e9"
     },
     {
       "path": "adapters/cursor/agents/qa-data-quality.md",
@@ -264,11 +264,11 @@
     },
     {
       "path": "adapters/cursor/agents/qa-framework.md",
-      "sha256": "5d495352257d3889dbbbd5eb0c823f50e743b1ef34a3cde89cd2c0e3cebcd019"
+      "sha256": "17426cfeefdafdfc65b9987a81a639c14e28ad1b44e6d9ce3afe21044bbb60b5"
     },
     {
       "path": "adapters/cursor/agents/qa-functional-architecture.md",
-      "sha256": "279a48332a213470341101386fb631f983bad2170cabc26028fb3057366ae042"
+      "sha256": "f7343e08b31dc7e9d79720f3fee8b842f626e7deaf09e983475dcc6e9a8ef555"
     },
     {
       "path": "adapters/cursor/agents/qa-jmeter.md",
@@ -276,7 +276,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-knowledge.md",
-      "sha256": "d345752ce0abdb3959923bad9016a95928c24c2c017fcd42e67828c0f5f0576f"
+      "sha256": "48443d2370ac37c104952fee14ff428fdf4b98ff0f81e6b46f05ee9babb347d7"
     },
     {
       "path": "adapters/cursor/agents/qa-mcp-appdynamics.md",
@@ -308,7 +308,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-orchestrate.md",
-      "sha256": "75cd3a6c56205cdc67925784366752410ba56dc433fefa95b3c700e2b6cb42fb"
+      "sha256": "95351557940fd9a469320c2208db58993efca6f17791874588ffe0f35c71f10d"
     },
     {
       "path": "adapters/cursor/agents/qa-performance-engineering.md",
@@ -352,7 +352,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-stack-discovery.md",
-      "sha256": "75fe4293ba581a163d989db175faf297d3ee8ff552aa2db6fa6401a3a7a49e0c"
+      "sha256": "854832a97f94e5b2eefa8b69eeff7fa5e3772645227e0939c1f4543e075a21a7"
     },
     {
       "path": "adapters/cursor/agents/qa-telemetry-correlation.md",
@@ -360,11 +360,11 @@
     },
     {
       "path": "adapters/cursor/agents/qa-test-design.md",
-      "sha256": "8bd095307b15da224573225db4c2e37ca84a7b0e5276f6845f22d144f0beffb3"
+      "sha256": "6fb63570fb161dff144b83dab7dcf3bc9b7d4522931251ab80b3a41505cecc57"
     },
     {
       "path": "adapters/cursor/agents/qa-test-execution.md",
-      "sha256": "c616ea1182f8ab2d32d7ac418edf88132c1b2d91437805a8161257b0bc69553e"
+      "sha256": "942f3c75d9f50fedb1cf82fd881ebfd282b34210bd4cb353613494eb3c794e82"
     },
     {
       "path": "adapters/cursor/agents/qa-workload-model.md",
@@ -384,11 +384,11 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-architect.agent.md",
-      "sha256": "452b3c8a32dabf7c5d97a1338a32652113ff7ee25dd684f2967b5bb674815772"
+      "sha256": "2dafcf214e6808996f1ed78cba093165bf3b945c64729dac93f8b86b209cecd5"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-automation.agent.md",
-      "sha256": "1f7abf2ec0b51a9dbe17f5d78a1ce1c8b524b7bf7a8a2a0ac3b57e027dc060f5"
+      "sha256": "f8e9caa7b6fdd96d1d56b5523030acafe176b4b61d5d80c8696d1089af601605"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-bottleneck-analysis.agent.md",
@@ -396,7 +396,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-browser.agent.md",
-      "sha256": "f859e7e2d2beeeb4a719752f43f559698cabed59f535f6590615337ee1fabc8c"
+      "sha256": "16c509f2f8e2b50fdd40ad193ca3ba8f2cc1cd688897887162bde6fc89a696da"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-data-quality.agent.md",
@@ -416,11 +416,11 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-framework.agent.md",
-      "sha256": "76c9d7d041390b66653bdb044bba832a990abf62631cdf2ccfcff8b0c60e343e"
+      "sha256": "5c9e472a54e1ea03c39aace3421015bc96de0add4f10550e66fd426cbc254404"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-functional-architecture.agent.md",
-      "sha256": "c8c0db8df2dff0d10e774df3f1b4d9abc7b23bfc6c35d9238f0ced473b993a94"
+      "sha256": "5bf54232d6df4c0d36c55ddacaaf3e286e2063eb73c995d52a4eb4b8b21783fe"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-jmeter.agent.md",
@@ -428,7 +428,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-knowledge.agent.md",
-      "sha256": "981867a518bc6479c654c817e204e82221b19629104ea059a0835fffb58eabde"
+      "sha256": "b0345cc59b56b1772a8d28d4877952c0a2b5b37a82b7673517ed29ed73833363"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-mcp-appdynamics.agent.md",
@@ -460,7 +460,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-orchestrate.agent.md",
-      "sha256": "dbef348c081e1812ab8c7f80137c5ce4992e1f3ba82f25ecba722ade7c758aaa"
+      "sha256": "a96e0225379e6ccb0762d1614319e4051a50a8d9b60199db855fdfa84ef42096"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-performance-engineering.agent.md",
@@ -504,7 +504,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-stack-discovery.agent.md",
-      "sha256": "b58d057579f725e3a36656cd14a7ccb0904e7602b68d930317515928b8e416e7"
+      "sha256": "cec92325d601c1b93161791cd7cc9c5ea4ba877bf9f1c478eb50162447014632"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-telemetry-correlation.agent.md",
@@ -512,11 +512,11 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-test-design.agent.md",
-      "sha256": "aff5b226cde87733cde033d462cfee261b1f7cc6a7cd0d2b8d591ee8e541c540"
+      "sha256": "24d4bf1c623f1e9ebc4b9b08d7c628c1ff19fdbb3efca4d6604e5cdcd1774ebd"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-test-execution.agent.md",
-      "sha256": "9b01e6289e5d2ec4e722c02454d7e2cf811f18c7967ce776b80c891d578f683f"
+      "sha256": "021f5787164d7f5a7ac36d6d31f63e2e3a4d43bd2cb13aa84ef6732a794812c6"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-workload-model.agent.md",
@@ -524,7 +524,7 @@
     },
     {
       "path": "agent-manifest.json",
-      "sha256": "551781e971b600a7984930a0ce39216471ae25a25f3cad61584bf7a2ec57019c"
+      "sha256": "f5f860c3a1a57e855b22c8c094e59be94a839e68318b51269c9812e8d90e2c6d"
     },
     {
       "path": "agents/LICENSE",
@@ -540,11 +540,11 @@
     },
     {
       "path": "agents/qa-architect.md",
-      "sha256": "26aee21b7cf8c889191f768a0601ba6aa1053d7142dfe687f6331e72f74200ab"
+      "sha256": "b97592cc8a15cae620dab8c9e42a9730d9d61543a5e7a2d8474bbdb4d8ac6f0c"
     },
     {
       "path": "agents/qa-automation.md",
-      "sha256": "467b207953ff535ef94f5188aa59f9c82c847f1f274f110d4227dfb94c1795b7"
+      "sha256": "ed7f8aa834071debc9ec337c4adec53d4000847c2048af39e6178a56a2016cd0"
     },
     {
       "path": "agents/qa-bottleneck-analysis.md",
@@ -552,7 +552,7 @@
     },
     {
       "path": "agents/qa-browser.md",
-      "sha256": "ed8b84176ab8b706c8363b43affc624d93609a54d04fc78f9998a857f58371cb"
+      "sha256": "d99a440ab3af6d997cb53f45927a4c2a36aa043b8ecdd096dbd97a6f1c3eeeff"
     },
     {
       "path": "agents/qa-data-quality.md",
@@ -572,11 +572,11 @@
     },
     {
       "path": "agents/qa-framework.md",
-      "sha256": "97894fbca88642faf00673674eec306ab9ed80c09ccc6e922cbbd3b646d08a1b"
+      "sha256": "bcc876265e27544ea4985692d5c54116d6aec2d51cb1c7f58153538823dae2fe"
     },
     {
       "path": "agents/qa-functional-architecture.md",
-      "sha256": "55410ddc1723d27048c334ac80a495b4884fe1b5394949c18bc7153b89f162d5"
+      "sha256": "3fe780c8f2f8c7c8c1b364cbf577e36a42f834ae25d2e2e2769106ba8ca53583"
     },
     {
       "path": "agents/qa-jmeter.md",
@@ -584,7 +584,7 @@
     },
     {
       "path": "agents/qa-knowledge.md",
-      "sha256": "dc8cf5772a56a7172cb0c1d6d737b7b0a994df8df6545e484e9fb457ec961023"
+      "sha256": "076e7a410233e783bcfbab732e8b536dba557b3666a5e0ccd15aef21a519a761"
     },
     {
       "path": "agents/qa-mcp-appdynamics.md",
@@ -616,7 +616,7 @@
     },
     {
       "path": "agents/qa-orchestrate.md",
-      "sha256": "21aaa017a697e0a001dfed7b0f142ab5925befbe7ee17556857a5f8561c25f73"
+      "sha256": "e65f26c03c067edd0aa477cd74eedf4b500281f30e8859260c8af2083784cdd6"
     },
     {
       "path": "agents/qa-performance-engineering.md",
@@ -660,7 +660,7 @@
     },
     {
       "path": "agents/qa-stack-discovery.md",
-      "sha256": "b3ccf3d7b76dcbf51fe1ca3b7a9cf97cfe8d3c9e5d4646573179593e848f5319"
+      "sha256": "e3b740c850bd0e5157ca2f566b3ccce6e2c43a5294351dc6697c0e41c88d7144"
     },
     {
       "path": "agents/qa-telemetry-correlation.md",
@@ -668,11 +668,11 @@
     },
     {
       "path": "agents/qa-test-design.md",
-      "sha256": "7f7d17faa67bdfae030c294ee10023845859a0399c68739f0ecea57c50cdabe5"
+      "sha256": "fbfd4d57c8e7bf214c58b9125542f42e017f51f112cb671b01990438c6360724"
     },
     {
       "path": "agents/qa-test-execution.md",
-      "sha256": "73cb90bd2e66b5d464c29ae2be2ed7a98c90031dfe39015f47f084ba7be98044"
+      "sha256": "94ec75b14e9a52e10af8f3a2b51ddd1001a75f9ad0dbee0048bf16a3bf88ff76"
     },
     {
       "path": "agents/qa-workload-model.md",
@@ -728,7 +728,7 @@
     },
     {
       "path": "contracts/FLOWS.md",
-      "sha256": "cc97f6f03aa6fb08979ba7aafcf36932cc14e84e5326fa3c249c9c868b7441d5"
+      "sha256": "7e31d0d754bba385cd6ae79a2669b5567d7734352d87389146501515f54a4ca2"
     },
     {
       "path": "contracts/FUNCTIONAL-QUALITY.md",
@@ -747,6 +747,10 @@
       "sha256": "96b356b4493f80da3a3d7c06bde6a1fe64878c0b00174a432ecbf08078a248de"
     },
     {
+      "path": "contracts/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
+    },
+    {
       "path": "contracts/SETUP.md",
       "sha256": "28ef33712de536afb929e8811dd0c9ce1bf7775c6d94285fa4f3c7caf85af0a1"
     },
@@ -756,7 +760,7 @@
     },
     {
       "path": "contracts/agent-roles.json",
-      "sha256": "8ee73e4c7ae840b3c41b887c81f4efcaaa68f83fa782f2a5bc44a1a0c2cdaef4"
+      "sha256": "73b2c38bd573640aab74ca765c0164e53ec2f73677dbc498a5ddcd0dae81a26b"
     },
     {
       "path": "contracts/knowledge-domains.json",
@@ -867,12 +871,16 @@
       "sha256": "2a74ffe89e71e10905c68c70579ea953584dcfcfabe20c483a44d0d897f062ce"
     },
     {
+      "path": "docs/SCHEMA-TEST-DESIGN.md",
+      "sha256": "f3623dfe25b3ea22d49610a494ee4abea9322fb1a02c4cb8c517ee8e482e4a3e"
+    },
+    {
       "path": "docs/SECURITY-QUALITY.md",
       "sha256": "4b2983ff44e418e4ebede09e26840991b30bc74a91e6b3f372b698ce5aa25c5e"
     },
     {
       "path": "docs/SKILLS.md",
-      "sha256": "db0a921dd43913e32e5945a38977c5c3b163533076875c69ca52b97044d1c913"
+      "sha256": "bbccbf277adc572768a24a89f922a1b06f25e1d7f1154377d9c123ad37f7b4bb"
     },
     {
       "path": "docs/agent-workflow-baseline.html",
@@ -947,8 +955,12 @@
       "sha256": "f008c174831fb34287aaf669a9cded338ea95215b5f0de03a4e5c6963fac3d02"
     },
     {
+      "path": "docs/schema-test-design-demo-evidence.json",
+      "sha256": "6cc53000b4054546f8a43e6f0a74c04bc1648cadca65ed70b3e1a208193dbd39"
+    },
+    {
       "path": "docs/skill-guide-examples.json",
-      "sha256": "a69ccd35127e21623cef133d4799058dacd6c4a1a43a778a8d42aa8445decdae"
+      "sha256": "02e310d083bf3a9e9f3460abf3931f6c4e26aa5f0c4976481825a0cbc93e5fc8"
     },
     {
       "path": "examples/agent_workflow_smoke.py",
@@ -989,6 +1001,10 @@
     {
       "path": "examples/native_functional_lab.py",
       "sha256": "a0a6aa4d36e6638d7096d6cfa4b5057f3cdc84a8f5386e28e55f7f8a29affbb7"
+    },
+    {
+      "path": "examples/schema_test_design_lab.py",
+      "sha256": "1e68d39944ec9227c7d8bc5aeed7edb5bdaf75fe6518aca4c51a3b2da5742914"
     },
     {
       "path": "integrations/APPDYNAMICS.md",
@@ -1096,7 +1112,7 @@
     },
     {
       "path": "scripts/agent_workflow.py",
-      "sha256": "d58090acf10d50af58d7e6afe7186d0e67db178d7f2a08e9a348e6a41f58ef2e"
+      "sha256": "3d05c2b725f25d222891a1925d217c0c70f8777297a7b933cd6f4683bc43b295"
     },
     {
       "path": "scripts/application_discovery.py",
@@ -1167,6 +1183,10 @@
       "sha256": "d63422bff300d52cdfb0323e0c609822140f5de9755f5bbbc323d5c53d95d096"
     },
     {
+      "path": "scripts/schema_test_design.py",
+      "sha256": "213005bd4c1671c5d70119e84313ee149a241dbfc47f4e979fe1ffbabb0b127d"
+    },
+    {
       "path": "scripts/setup_playwright_agents.py",
       "sha256": "b6e270c7733cf1ba7836f920eb0d889152be4316be774c823418d236428fc0fe"
     },
@@ -1176,7 +1196,7 @@
     },
     {
       "path": "scripts/sync_package.py",
-      "sha256": "5cc7c503c4acb2419b081974a70a6abc88ee8665ed02d043c49fcd196d00d7c5"
+      "sha256": "82e2f5a6bd71b76ecf475a4f5ea907603f391c49328b5366d304beccdbb84f12"
     },
     {
       "path": "scripts/test_agent_demo.py",
@@ -1255,6 +1275,10 @@
       "sha256": "b92595c1e26b984de4b27a13364ac7c78e3abfac0b913c33fd9d8d5be1934a4e"
     },
     {
+      "path": "scripts/test_schema_test_design.py",
+      "sha256": "40ddfed7c2f5200b02f35fab4ad6207c15b0d0a7292deacdb7a8d2d7063fa27f"
+    },
+    {
       "path": "scripts/test_skill_guides.py",
       "sha256": "385771f5a8fed1cf19f1b7276228dbcc4cffd91156ffe8a7940c24002d587015"
     },
@@ -1280,7 +1304,7 @@
     },
     {
       "path": "skill-definition.json",
-      "sha256": "dc0f5d60465728e90f70ca9a973edb9cc8b727298da0cdc24608b461ca556beb"
+      "sha256": "e82b47765373c2fdd9cf3f81e0ec07236a76370a1248533c01d524de8da8c469"
     },
     {
       "path": "skills/qa-accessibility/LICENSE",
@@ -1380,11 +1404,11 @@
     },
     {
       "path": "skills/qa-architect/README.md",
-      "sha256": "012c50605425e7144594044ca455e2d32db172b1ce4728f85fdb29a0d903d8c5"
+      "sha256": "8eb9f522a2ae6d2f3ba812541514fa52c2c9362520c0e5ad7805dbcfc88e0d35"
     },
     {
       "path": "skills/qa-architect/SKILL.md",
-      "sha256": "448ef46db4651151034e9b2eb8083ae4f752c4dd71e5a08b7aa827a6948b7580"
+      "sha256": "3800bf92f337eb9160db6b059703bff4a15af4a4672de99beef048a7532a5157"
     },
     {
       "path": "skills/qa-architect/references/APPLICATION-KNOWLEDGE.md",
@@ -1427,6 +1451,10 @@
       "sha256": "e91110ac3715493de4d76f4d5dab8afbc5f7e6e827a678debd01b4b452943279"
     },
     {
+      "path": "skills/qa-architect/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
+    },
+    {
       "path": "skills/qa-architect/references/WORKFLOW-HANDOFF.md",
       "sha256": "5a02521184721cc80ce48f40f9682489df771ad11a7c25e2812a6635075d0537"
     },
@@ -1436,11 +1464,11 @@
     },
     {
       "path": "skills/qa-automation/README.md",
-      "sha256": "2efa1668f989d59fb0084264eb64799e4199f6b28efc56a584ab98c1235b3cb3"
+      "sha256": "dabe6fdb500f754491aab5af5517588085486e499b322630cfcb5de59a451436"
     },
     {
       "path": "skills/qa-automation/SKILL.md",
-      "sha256": "3c648229897c25a3e11a47fb6fbf9241e270f3a9075fc2da7c8de43875871b17"
+      "sha256": "2542ec4f77051ba5e23cf78c1b094640ef1310964d9fa0ca1fa1a6c94adb8b60"
     },
     {
       "path": "skills/qa-automation/references/APPLICATION-KNOWLEDGE.md",
@@ -1473,6 +1501,10 @@
     {
       "path": "skills/qa-automation/references/ROLE.md",
       "sha256": "e96848ced20187ca52746469a6e526bd2e5162892797428c7dd85d725f525e5f"
+    },
+    {
+      "path": "skills/qa-automation/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-automation/references/WORKFLOW-HANDOFF.md",
@@ -1696,11 +1728,11 @@
     },
     {
       "path": "skills/qa-framework/README.md",
-      "sha256": "1ee0b22ef3b349376eb8d07a141676c62a0f0ea9157d2d4d6a32d291838d9341"
+      "sha256": "afa07b3de03ea38c5cdb831ff2a2564810556acf4d6d917358fb937a91b7900e"
     },
     {
       "path": "skills/qa-framework/SKILL.md",
-      "sha256": "06d17fa9da663297c2a0acea43ffbcfbd0986a8979d826fb60c1775edbfc663b"
+      "sha256": "3c907980fbcbae8bf5f0f7787f587d3f33a70f052b12e7435e5fadeee292f207"
     },
     {
       "path": "skills/qa-framework/references/APPLICATION-KNOWLEDGE.md",
@@ -1731,6 +1763,10 @@
       "sha256": "3d5650b6ba8a12aeabb4c3dad747d05702e10f33b4fe56c362b11e68124c3c76"
     },
     {
+      "path": "skills/qa-framework/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
+    },
+    {
       "path": "skills/qa-framework/references/WORKFLOW-HANDOFF.md",
       "sha256": "5a02521184721cc80ce48f40f9682489df771ad11a7c25e2812a6635075d0537"
     },
@@ -1740,11 +1776,11 @@
     },
     {
       "path": "skills/qa-functional-architecture/README.md",
-      "sha256": "351c12c2703f76a5dc41294614645a534b1782725cf8bb3feb82dbe19101fb2c"
+      "sha256": "57e389147f60499e23465cdf1d83f6b3dce29368042b11cb4914913a7a69f364"
     },
     {
       "path": "skills/qa-functional-architecture/SKILL.md",
-      "sha256": "dbb8b68c52ff42f86d3db58e1f7ee7f15a9150d1403a997080d315abcee8aca6"
+      "sha256": "cb3c43cff4d792c47a17f94125a6a924bb8c1d4ab5d41dbf81deb3231c0dd60a"
     },
     {
       "path": "skills/qa-functional-architecture/references/APPLICATION-KNOWLEDGE.md",
@@ -1777,6 +1813,10 @@
     {
       "path": "skills/qa-functional-architecture/references/ROLE.md",
       "sha256": "3872f2ee7a3fb2558157d0e328bae31df2499addba0eddbb71185216cab72923"
+    },
+    {
+      "path": "skills/qa-functional-architecture/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-functional-architecture/references/WORKFLOW-HANDOFF.md",
@@ -1840,11 +1880,11 @@
     },
     {
       "path": "skills/qa-knowledge/README.md",
-      "sha256": "25ae52a45568d91f2782eebf8bcfb9042e825dce37709afb020eb3669d0e22cb"
+      "sha256": "090948b17c7d9af5b8a8c0ca47251a275cff9de4e89747c6042a95ded5084fe3"
     },
     {
       "path": "skills/qa-knowledge/SKILL.md",
-      "sha256": "f6af2fd0aaeabdeca412af85a4eba39feb3588c901b019e15f16706de0dac29f"
+      "sha256": "be60efa1c5068d5aef8156b29ba5f5c3f7e2112388955cb6767d1f3e970b47e7"
     },
     {
       "path": "skills/qa-knowledge/references/APPLICATION-KNOWLEDGE.md",
@@ -1868,7 +1908,7 @@
     },
     {
       "path": "skills/qa-knowledge/references/FLOWS.md",
-      "sha256": "cc97f6f03aa6fb08979ba7aafcf36932cc14e84e5326fa3c249c9c868b7441d5"
+      "sha256": "7e31d0d754bba385cd6ae79a2669b5567d7734352d87389146501515f54a4ca2"
     },
     {
       "path": "skills/qa-knowledge/references/FUNCTIONAL-QUALITY.md",
@@ -1885,6 +1925,10 @@
     {
       "path": "skills/qa-knowledge/references/ROLE.md",
       "sha256": "a7875b7a0b2695eb4a4908fecce6e4b9f96d3fbe349fa45f8eded54902452c3f"
+    },
+    {
+      "path": "skills/qa-knowledge/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-knowledge/references/WORKFLOW-HANDOFF.md",
@@ -2196,11 +2240,11 @@
     },
     {
       "path": "skills/qa-orchestrate/README.md",
-      "sha256": "b77df3163ad7e1b1b651dbd703979216cb6e47cbb7fe10160355021fac156029"
+      "sha256": "05d62d4a8d4c9910e4c8287b859e25b5442f1e712afb23151f3d12b65e4e09b8"
     },
     {
       "path": "skills/qa-orchestrate/SKILL.md",
-      "sha256": "66e4bad8de0657cb0cf9a59cefd45ea994d38ae9c0f04a4379e927e10cf1e200"
+      "sha256": "f2448351cd16fc5accc25aa76ff8c825575ce7ceec24ffbf5b00a15a21505168"
     },
     {
       "path": "skills/qa-orchestrate/references/APPLICATION-KNOWLEDGE.md",
@@ -2233,6 +2277,10 @@
     {
       "path": "skills/qa-orchestrate/references/ROLE.md",
       "sha256": "8351ef38694c0dbb3447cda184bf7130331b44af1961f175cf1937c76e9c7788"
+    },
+    {
+      "path": "skills/qa-orchestrate/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-orchestrate/references/WORKFLOW-HANDOFF.md",
@@ -2376,11 +2424,11 @@
     },
     {
       "path": "skills/qa-playwright/README.md",
-      "sha256": "6479f2e526183654d9939b26205252497bcef7b1b8baae5c6a0515696b6f9472"
+      "sha256": "54d91f57e5c87f7098d5feb83ebee8349c6d52efd352ea9f5845779cbaf63117"
     },
     {
       "path": "skills/qa-playwright/SKILL.md",
-      "sha256": "f2f8228004d8dc54d4742fa29af5e4d35b8415c2318703cf500550286be1fe72"
+      "sha256": "b829b67d4a5a7ddf9e758feaf08868a8ca0b1615d692700590436ef156359835"
     },
     {
       "path": "skills/qa-playwright/references/APPLICATION-KNOWLEDGE.md",
@@ -2413,6 +2461,10 @@
     {
       "path": "skills/qa-playwright/references/ROLE.md",
       "sha256": "170135e5a052cd0a810b80deb6d32941fdca19231d17be1ed56d005f0afe52a9"
+    },
+    {
+      "path": "skills/qa-playwright/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-playwright/references/WORKFLOW-HANDOFF.md",
@@ -2784,11 +2836,11 @@
     },
     {
       "path": "skills/qa-stack-discovery/README.md",
-      "sha256": "9d96ffa48caad9c37303450b76b6ff1776ace3ad92a0c975f1b69612556e36c8"
+      "sha256": "0a85f8c1991275f5eafe0905e0b6652f2ddf695a3b5ef8d1c9b1b294f0bfabd9"
     },
     {
       "path": "skills/qa-stack-discovery/SKILL.md",
-      "sha256": "bb9fc095a06964815e8ce40d3e2edab338ae472ca2c711288156b18268615d6b"
+      "sha256": "64378832cd33961039444c95641db4f60c868407d3b9a67aafd861959af51787"
     },
     {
       "path": "skills/qa-stack-discovery/references/APPLICATION-KNOWLEDGE.md",
@@ -2817,6 +2869,10 @@
     {
       "path": "skills/qa-stack-discovery/references/ROLE.md",
       "sha256": "48d890fca09937ce21d1b423dd94e7f42218fcdfe1cdc0cb2c60a484b8d1dae6"
+    },
+    {
+      "path": "skills/qa-stack-discovery/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-stack-discovery/references/WORKFLOW-HANDOFF.md",
@@ -2872,11 +2928,11 @@
     },
     {
       "path": "skills/qa-test-design/README.md",
-      "sha256": "ff72b53d4d69e6a6978d116e22d7813f1dd862c828c76081dff9ca421c510a05"
+      "sha256": "d8471c1efaa28e3e02ebe29582f9cb297208b72fffdb59e3c51fe154dae7cd85"
     },
     {
       "path": "skills/qa-test-design/SKILL.md",
-      "sha256": "d1112390aab717e0bd77144fea9134a689f82e9b7d34ffc4f2fa298f93362344"
+      "sha256": "2990221e327907ea1a64fae4b10fa1528d3bae40a0a2b2f6e2ec92b1a947a5be"
     },
     {
       "path": "skills/qa-test-design/references/APPLICATION-KNOWLEDGE.md",
@@ -2896,7 +2952,7 @@
     },
     {
       "path": "skills/qa-test-design/references/FLOWS.md",
-      "sha256": "cc97f6f03aa6fb08979ba7aafcf36932cc14e84e5326fa3c249c9c868b7441d5"
+      "sha256": "7e31d0d754bba385cd6ae79a2669b5567d7734352d87389146501515f54a4ca2"
     },
     {
       "path": "skills/qa-test-design/references/FUNCTIONAL-QUALITY.md",
@@ -2908,7 +2964,11 @@
     },
     {
       "path": "skills/qa-test-design/references/ROLE.md",
-      "sha256": "31f28d57b8d3c2c3abd9ff3d7565624c0d5afa52684a2eebc2c44e6fd1b8fd75"
+      "sha256": "c93fd4d73bc51d347448fe33643ce740ab4f48c255c6575e33432a20690d746e"
+    },
+    {
+      "path": "skills/qa-test-design/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-test-design/references/WORKFLOW-HANDOFF.md",
@@ -2920,11 +2980,11 @@
     },
     {
       "path": "skills/qa-test-execution/README.md",
-      "sha256": "832c2ea4604ed758e91a73cccfdb5acb91420ef9bf10da8f0f135dad5ea9235d"
+      "sha256": "e2e58a0a83a9d13f6206b935be984f6184cca9cfd71a39ec0c6ea9d601512cbf"
     },
     {
       "path": "skills/qa-test-execution/SKILL.md",
-      "sha256": "9fff329f269718c64d13a8081cc42be112b363a41045c45a4c3fc46b0b3504ef"
+      "sha256": "6fc2ef0b996df479bcffe2973819e168b60bfedd96743864fdbbb63eccd9a662"
     },
     {
       "path": "skills/qa-test-execution/references/APPLICATION-KNOWLEDGE.md",
@@ -2948,7 +3008,7 @@
     },
     {
       "path": "skills/qa-test-execution/references/FLOWS.md",
-      "sha256": "cc97f6f03aa6fb08979ba7aafcf36932cc14e84e5326fa3c249c9c868b7441d5"
+      "sha256": "7e31d0d754bba385cd6ae79a2669b5567d7734352d87389146501515f54a4ca2"
     },
     {
       "path": "skills/qa-test-execution/references/FUNCTIONAL-QUALITY.md",
@@ -2965,6 +3025,10 @@
     {
       "path": "skills/qa-test-execution/references/ROLE.md",
       "sha256": "275ba14359f909e33d4db8c2c7328ec15195f7715c0427f5562307f5080ad98e"
+    },
+    {
+      "path": "skills/qa-test-execution/references/SCHEMA-TEST-DESIGN.md",
+      "sha256": "2d012d2b2af4e930a2069485f2d83d672d534893ccb72b4f89ac0f54a56c51ff"
     },
     {
       "path": "skills/qa-test-execution/references/WORKFLOW-HANDOFF.md",
@@ -3012,7 +3076,7 @@
     },
     {
       "path": "verification.md",
-      "sha256": "adb5be40eb533c9607d3a9e2e99d875bbe4d4819900d0c9938df298f22703637"
+      "sha256": "fb017f2edf70175831df2a5431614abd027ab50f55626a3b1b0087665c6657e9"
     }
   ]
 }

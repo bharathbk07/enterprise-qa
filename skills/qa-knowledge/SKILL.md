@@ -29,3 +29,5 @@ For committed changes, use the scoped Git regression preview (scripts/git_regres
 First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Record missing requirements and observed facts separately from confirmed product expectations. Keep candidate rules and NFR decisions explicitly unresolved.
 
 Repository-optional discovery: read `references/DISCOVERY.md`. Use available reviewed contracts, selected local source, or masked browser recordings first; Git is optional. Preserve evidence scope and uncertainty; no inferred acceptance or execution authority.
+
+Reviewed OpenAPI schema available? Read `references/SCHEMA-TEST-DESIGN.md` for bounded draft boundary/negative recipes and evidence links. A declared schema is not confirmed business behavior; never promote or execute draft candidates without reviewed outcomes and scope.

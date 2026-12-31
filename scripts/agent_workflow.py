@@ -56,7 +56,7 @@ def graph(request):
         step('document','qa-knowledge','analyze','Document observed flow and material evidence gaps.',after=('record',))
         report('document')
     elif intent=='test-design':
-        step('cases','qa-test-design','plan','Draft meaningful risk-linked cases; unresolved rules stay pending.')
+        step('cases','qa-test-design','plan','Draft meaningful risk-linked and reviewed schema-derived boundary/negative cases; unresolved runtime expectations stay pending. No active request execution.')
         report('cases')
     elif intent=='native-tests':
         step('discover','qa-framework','inspect','Find actual selected runner, hooks and fixture scope.',capability='workspace')

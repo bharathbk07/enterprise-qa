@@ -1,0 +1,34 @@
+{
+  "scope": "synthetic owned loopback API, reviewed fixture-specific assertions, no real customer data or Git",
+  "draft_cases": 14,
+  "graph_linked_cases": 14,
+  "actual_tests": 3,
+  "passed": 2,
+  "failed": 1,
+  "confirmed_business_expectations": 0,
+  "draft_case_execution_status_unchanged": true,
+  "actual_fixture_results": [
+    {
+      "case_id": "schema-fc3a04e796ca7d011b91a682e68472d2",
+      "category": "at-minimum",
+      "fixture_expectation": 200,
+      "actual_status": 200,
+      "status": "passed"
+    },
+    {
+      "case_id": "schema-00455339861c3be28cab7f7e951f2534",
+      "category": "below-minimum",
+      "fixture_expectation": 400,
+      "actual_status": 400,
+      "status": "passed"
+    },
+    {
+      "case_id": "schema-d858c68d6536fb6b20fceacfa983ac3c",
+      "category": "required-omission",
+      "fixture_expectation": 400,
+      "actual_status": 200,
+      "status": "failed"
+    }
+  ],
+  "release_authorized": false
+}

@@ -25,4 +25,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: Reuse existing runner and confirm executable intent; do not automate unresolved business expectations as definitive pass assertions. Retain flow automation gate. Use the first-launch contract and local readiness preview; no release authorization.
 
+Schema-driven API design: when an explicitly reviewed contract is available, follow the matching skill’s SCHEMA-TEST-DESIGN reference. Return draft one-variable recipes, source pointers and unresolved constraints; do not invent status assertions or mark candidate tests executed.
+
 Workspace skill path: `.agents/skills/qa-automation/SKILL.md`. Package resources: `.qa-agent/`.

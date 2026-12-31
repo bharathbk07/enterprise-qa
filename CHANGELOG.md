@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.0 — development candidate
+
+- Derive bounded draft API boundary and negative cases from reviewed OpenAPI JSON, with stable candidate IDs, source pointers, verified scoped graph links, unresolved constraints and no invented response assertions.
+- Strengthen ten functional/discovery/automation skill and agent pairs; flexible meaningful case counts instead of padding.
+- Actual isolated API lab exposes a missing required field accepted as HTTP 200; preserve draft cases separately from fixture outcomes.
+
 ## 0.11.0 — development candidate
 
 - Add repository-optional discovery preview from reviewed OpenAPI JSON, local package manifests and finalized masked recordings.

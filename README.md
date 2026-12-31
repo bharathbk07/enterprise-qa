@@ -118,6 +118,10 @@ Native Playwright tests exposed a business defect in both the API (HTTP 200 with
 
 [First-launch discovery and readiness guide](docs/FIRST-LAUNCH.md) starts from available source and existing tests, drafts business rules and measurable NFRs without inventing targets, groups accountable owner decisions, and checks operational readiness. The offline preview explicitly blocks unconfirmed criteria; it never authorizes deployment. Run the isolated fixture with `python3 examples/first_launch_lab.py --output-dir ../eq-first-launch-demo`.
 
+### Schema-driven API functional test design
+
+[Schema test-design guide](docs/SCHEMA-TEST-DESIGN.md) derives focused required-field, type, boundary and additional-property recipes from reviewed OpenAPI JSON. Cases remain drafts with no invented HTTP status, business expectation, automation binding or execution authority. An actual isolated API lab found a missing-required-field defect (HTTP 200 when the synthetic fixture explicitly required 400). [Measured evidence](docs/schema-test-design-demo-evidence.json).
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.
@@ -128,7 +132,7 @@ Native Playwright tests exposed a business defect in both the API (HTTP 200 with
 - Records human demonstrations in dedicated spawned Chromium browsers, including step screenshots, console errors and bounded API/file evidence.
 - Reviews a suggested flow name, inferred steps, completion status and minor uncertainties in one question. Agents discover context first, reuse confirmed application/workspace preferences, and proceed with safe reversible assumptions. Only genuinely blocking decisions or required action approvals reach the user; specialists return blockers to one coordinator.
 - Maintains one application knowledge document and versioned manual flow documents with actual screenshots embedded per step. Ongoing work can reuse a compact note across sessions; distinct work gets a separate note only when useful, with no compulsory per-request diary.
-- Designs at least 20 meaningful manual cases per flow where business rules support them, executes selected cases and preserves evidence. Missing rules remain unresolved rather than invented.
+- Designs meaningful manual cases, aiming for 20 per flow where business rules support them, executes selected cases and preserves evidence. Missing rules remain unresolved rather than invented.
 - Inspects an existing automation framework, including feature files, data wiring and pipelines. Automation updates require two distinct current-version manual executions per flow or an explicit scoped override.
 - Supports performance engineering, workload modeling, telemetry correlation, bottleneck analysis, evidence-based RCA, reviewable fix proposals and approved implementation/retesting.
 - Provides separate Splunk, Dynatrace, AppDynamics, Datadog, NeoLoad, Jira and Confluence specialists plus a dedicated JMeter skill/agent. The local [JMeter MCP read adapter](docs/JMETER-MCP.md) has real native GUI v0.16.0 qualification; vendor templates do not establish live connections.

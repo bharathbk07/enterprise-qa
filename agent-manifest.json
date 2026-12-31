@@ -45,7 +45,7 @@
       "id": "qa-test-design",
       "skill": "qa-test-design",
       "prompt": "agents/qa-test-design.md",
-      "description": "Create versioned manual UI/API test scenarios with at least 20 distinct cases for each selected business flow."
+      "description": "Create evidence-linked, risk-based versioned manual UI/API test scenarios for selected business flows and schema constraints."
     },
     {
       "id": "qa-test-execution",
@@ -256,7 +256,7 @@
     "antigravity",
     "chatgpt-portable"
   ],
-  "package_version": "0.11.0",
+  "package_version": "0.12.0",
   "browser_policy": {
     "mode": "dedicated-spawned-only",
     "integrated_browser_allowed": false,

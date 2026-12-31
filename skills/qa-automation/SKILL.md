@@ -24,3 +24,5 @@ For existing JUnit XML results, use the native report import preview with explic
 For committed changes, use the scoped Git regression preview (scripts/git_regression.py) with exact baseline/head commits and source-path knowledge when available. Treat unknown/stale/mapped-but-untested changes as broad review; inspect current source, tool and effects before execution. Preserve revised test outcomes separately.
 
 First release without NFR/business documentation: read `references/FIRST-LAUNCH.md`. Reuse existing runner and confirm executable intent; do not automate unresolved business expectations as definitive pass assertions. Retain flow automation gate.
+
+Reviewed OpenAPI schema available? Read `references/SCHEMA-TEST-DESIGN.md` for bounded draft boundary/negative recipes and evidence links. A declared schema is not confirmed business behavior; never promote or execute draft candidates without reviewed outcomes and scope.

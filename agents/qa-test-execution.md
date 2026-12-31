@@ -24,3 +24,5 @@ Use the strict JUnit XML importer for compatible native reports and retain prove
 For Git change regression, select exact baseline/head commits and use sourced file-to-component knowledge; broaden review when mapping is incomplete and never treat selection as authority to execute or omit tests.
 
 First-go-live context: First-release smoke results are observed checks, not accepted business outcomes until rules are confirmed. Run only the authorized exact candidate scope. Use the first-launch contract and local readiness preview; no release authorization.
+
+Schema-driven API design: when an explicitly reviewed contract is available, follow the matching skill’s SCHEMA-TEST-DESIGN reference. Return draft one-variable recipes, source pointers and unresolved constraints; do not invent status assertions or mark candidate tests executed.

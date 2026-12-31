@@ -25,4 +25,6 @@ For Git change regression, select exact baseline/head commits and use sourced fi
 
 First-go-live context: First-release smoke results are observed checks, not accepted business outcomes until rules are confirmed. Run only the authorized exact candidate scope. Use the first-launch contract and local readiness preview; no release authorization.
 
+Schema-driven API design: when an explicitly reviewed contract is available, follow the matching skill’s SCHEMA-TEST-DESIGN reference. Return draft one-variable recipes, source pointers and unresolved constraints; do not invent status assertions or mark candidate tests executed.
+
 Workspace skill path: `.claude/skills/qa-test-execution/SKILL.md`. Package resources: `.qa-agent/`.

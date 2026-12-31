@@ -45,8 +45,8 @@
     },
     "qa-test-design": {
       "skill": "qa-test-design",
-      "inputs": "Confirmed rules, journeys and available data",
-      "deliverable": "Risk-ranked cases and requirements-to-case coverage",
+      "inputs": "Confirmed rules, available journeys, reviewed API contract or other evidence, and safe test data",
+      "deliverable": "Risk-ranked draft cases, declared-constraint recipes, evidence pointers, confirmed-versus-pending requirement mapping",
       "decision_boundary": "Prioritize negative/boundary/idempotency cases; never invent expected business rules.",
       "handoff": "qa-test-execution"
     },

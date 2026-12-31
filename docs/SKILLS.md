@@ -29,7 +29,7 @@ Start with [setup](GETTING-STARTED.md), then inspect the [application knowledge 
 
 | Skill guide | Agent role | Purpose |
 |---|---|---|
-| [qa-test-design](../skills/qa-test-design/README.md) | `qa-test-design` | Create versioned manual UI/API test scenarios with at least 20 distinct cases for each selected business flow. |
+| [qa-test-design](../skills/qa-test-design/README.md) | `qa-test-design` | Create evidence-linked, risk-based versioned manual UI/API test scenarios for selected business flows and schema constraints. |
 | [qa-test-execution](../skills/qa-test-execution/README.md) | `qa-test-execution` | Execute selected manual UI/API cases or existing native unit, component, contract, integration and end-to-end tests with truthful evidence and separate provenance. |
 | [qa-automation](../skills/qa-automation/README.md) | `qa-automation` | Create or update a local automation framework for selected flows after manual execution evidence or an explicit prerequisite override. |
 | [qa-analysis](../skills/qa-analysis/README.md) | `qa-analysis` | Analyze functional and performance test evidence and score likely failure causes independently from severity. |

@@ -170,8 +170,8 @@
     "knowledge": "Test-run, service, dependency and signal nodes with observed-in/supports links and explicit coverage."
   },
   "qa-test-design": {
-    "prompt": "Create risk-based checkout cases for confirmed quantity and price rules, including negative and boundary cases.",
-    "workflow": "Read confirmed rules and data constraints; derive cases, expected behavior and setup; map coverage; flag unknown expectations.",
+    "prompt": "Design meaningful checkout cases from a reviewed API contract and any available business rules. Include missing fields and boundaries; keep actual response expectations unconfirmed.",
+    "workflow": "Select current scope; derive documented constraint recipes and verified evidence pointers, review a valid baseline and expected runtime behavior; map only confirmed requirements and approved versions.",
     "knowledge": "Test-case nodes covering business-rule and requirement nodes; not-yet-run cases stay separate from results."
   },
   "qa-test-execution": {

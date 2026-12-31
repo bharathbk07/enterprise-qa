@@ -1,0 +1,276 @@
+{
+  "synthetic_fixture": true,
+  "test_counts": {
+    "baseline": {
+      "passed": 3,
+      "failed": 2,
+      "blocked": 0,
+      "not-executed": 1
+    },
+    "retest": {
+      "passed": 5,
+      "failed": 0,
+      "blocked": 0,
+      "not-executed": 1
+    }
+  },
+  "baseline": {
+    "summary": {
+      "scoped_requirement_inventory": 5,
+      "unresolved_acceptance": 1,
+      "no_verified_case_links": 0,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 3
+    },
+    "requirements": [
+      {
+        "id": "negative",
+        "label": "Reject negative quantity with HTTP 400",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-negative"
+        ],
+        "priority": "high",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      },
+      {
+        "id": "permission",
+        "label": "Reject unauthorized role with HTTP 403",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-auth"
+        ],
+        "priority": "critical",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      },
+      {
+        "id": "quantity",
+        "label": "Quantity multiplies unit price",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-price",
+          "ui-price"
+        ],
+        "priority": "critical",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 2,
+          "executed_cases": 2,
+          "status": "failed"
+        }
+      },
+      {
+        "id": "tax",
+        "label": "Tax policy awaiting confirmation",
+        "acceptance": "unresolved",
+        "case_ids": [
+          "ui-tax"
+        ],
+        "priority": "unknown",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 0,
+          "status": "incomplete"
+        }
+      },
+      {
+        "id": "zero",
+        "label": "Zero items totals zero",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "ui-zero"
+        ],
+        "priority": "high",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      }
+    ],
+    "regression_preview": {
+      "changed_nodes": [
+        "price-service"
+      ],
+      "impacted_nodes": [
+        "negative",
+        "permission",
+        "price-service",
+        "quantity",
+        "tax",
+        "zero"
+      ],
+      "case_ids": [
+        "api-auth",
+        "api-price",
+        "ui-price",
+        "api-negative",
+        "ui-zero",
+        "ui-tax"
+      ],
+      "review_required": true
+    }
+  },
+  "retest": {
+    "summary": {
+      "scoped_requirement_inventory": 5,
+      "unresolved_acceptance": 1,
+      "no_verified_case_links": 0,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 4
+    },
+    "requirements": [
+      {
+        "id": "negative",
+        "label": "Reject negative quantity with HTTP 400",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-negative"
+        ],
+        "priority": "high",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      },
+      {
+        "id": "permission",
+        "label": "Reject unauthorized role with HTTP 403",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-auth"
+        ],
+        "priority": "critical",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      },
+      {
+        "id": "quantity",
+        "label": "Quantity multiplies unit price",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "api-price",
+          "ui-price"
+        ],
+        "priority": "critical",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 2,
+          "executed_cases": 2,
+          "status": "passed-selected-cases"
+        }
+      },
+      {
+        "id": "tax",
+        "label": "Tax policy awaiting confirmation",
+        "acceptance": "unresolved",
+        "case_ids": [
+          "ui-tax"
+        ],
+        "priority": "unknown",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 0,
+          "status": "incomplete"
+        }
+      },
+      {
+        "id": "zero",
+        "label": "Zero items totals zero",
+        "acceptance": "confirmed",
+        "case_ids": [
+          "ui-zero"
+        ],
+        "priority": "high",
+        "manual": {
+          "mapped_cases": 0,
+          "executed_cases": 0,
+          "status": "incomplete"
+        },
+        "automation": {
+          "mapped_cases": 1,
+          "executed_cases": 1,
+          "status": "passed-selected-cases"
+        }
+      }
+    ],
+    "regression_preview": {
+      "changed_nodes": [
+        "price-service"
+      ],
+      "impacted_nodes": [
+        "negative",
+        "permission",
+        "price-service",
+        "quantity",
+        "tax",
+        "zero"
+      ],
+      "case_ids": [
+        "api-auth",
+        "api-price",
+        "ui-price",
+        "api-negative",
+        "ui-zero",
+        "ui-tax"
+      ],
+      "review_required": true
+    }
+  },
+  "limitations": "Actual native Playwright API and Chromium tests against loopback; no manual execution, no production or LLM-client qualification."
+}

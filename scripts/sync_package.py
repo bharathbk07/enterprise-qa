@@ -70,19 +70,20 @@ def sync():
     for skill in catalog['skills']:
         base=(ROOT/skill['path']).parent;files.add(base/'SKILL.md');files.add(base/'README.md');files.add(base/'LICENSE');files.update((base/'references').glob('*.md'))
     files.update(ROOT/a['prompt'] for a in manifest['agents'])
-    files.update(ROOT/'examples'/p for p in ('jmeter_mcp_smoke.py','jmeter-mcp-read.json','agent_workflow_smoke.py','application_knowledge_smoke.py','functional_coverage_smoke.py'))
-    files.update(ROOT/'docs/media'/p for p in ('agent-workflow-baseline.png','agent-workflow-retest.png'))
+    files.update(ROOT/'examples'/p for p in ('jmeter_mcp_smoke.py','jmeter-mcp-read.json','agent_workflow_smoke.py','application_knowledge_smoke.py','functional_coverage_smoke.py','native_functional_lab.py'))
+    files.update(ROOT/'docs/media'/p for p in ('agent-workflow-baseline.png','agent-workflow-retest.png','native-checkout-baseline.png','native-checkout-retest.png'))
     files.add(ROOT/'agents/LICENSE')
     files.update((ROOT/'.github').glob('*.md'));files.update((ROOT/'.github/ISSUE_TEMPLATE').glob('*.yml'))
     for directory,patterns in [('contracts',['*.md','*.json']),('docs',['*.md','*.json','*.html','*.canvas.tsx']),('integrations',['*.md','*.json']),('integrations/templates',['*.json','*.toml'])]:
         for pattern in patterns:files.update((ROOT/directory).glob(pattern))
-    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py','jmeter_mcp.py','test_jmeter_mcp.py','agent_workflow.py','test_agent_workflow.py','workflow_report.py','test_workflow_report.py','test_agent_demo.py','application_knowledge.py','test_application_knowledge.py','skill_guides.py','test_skill_guides.py','functional_coverage.py','test_functional_coverage.py']:
+    for p in ['check_gate.py','engineering_checks.py','install.py','sync_package.py','validate.py','test_contracts.py','test_engineering.py','setup_playwright_agents.py','test_playwright_agents.py','evidence_checks.py','test_evidence.py','architecture_checks.py','test_architecture.py','safe_install.py','test_install_safety.py','native_run_checks.py','test_native_execution.py','workflow_checks.py','test_workflow_checks.py','doctor.py','test_doctor.py','clarification_checks.py','test_clarification_checks.py','jmeter_mcp.py','test_jmeter_mcp.py','agent_workflow.py','test_agent_workflow.py','workflow_report.py','test_workflow_report.py','test_agent_demo.py','application_knowledge.py','test_application_knowledge.py','skill_guides.py','test_skill_guides.py','functional_coverage.py','test_functional_coverage.py','native_report_import.py','test_native_report_import.py']:
         path=ROOT/'scripts'/p
         if path.exists():files.add(path)
     for platform in ('codex','antigravity','chatgpt-portable'):files.add(ROOT/'adapters'/platform/'instructions.md')
     for platform in ('cursor','claude-code','vscode-copilot'):
         files.update((ROOT/'adapters'/platform/'agents').glob('*.md'));files.add(ROOT/'adapters'/platform/'agents/LICENSE.enterprise-qa')
     files.update(ROOT/'recorder'/p for p in ['package.json','package-lock.json','tsconfig.json'])
+    files.update(ROOT/'recorder/examples'/p for p in ('checkout.spec.mjs','playwright.config.mjs'))
     files.update((ROOT/'recorder/src').glob('*.ts'));files.update((ROOT/'recorder/test').glob('*.ts'))
     records=[]
     for path in sorted(files,key=lambda p:p.relative_to(ROOT).as_posix()):

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 — development candidate
+
+- Add bounded Playwright Test JSON report import with explicit run scope, original failure/retry evidence, stable native IDs and conservative incomplete-report handling.
+- Demonstrate actual local native API + Chromium UI automation over two fixture revisions, including business assertion failure despite HTTP 200, negative/permission coverage and explicit skipped requirement.
+- Add a visual evidence report, observed screenshots, runnable lab and regression tests; integrate report import with existing native-run and application-knowledge coverage workflow.
+
 ## 0.6.0 — development candidate
 
 - Strengthen functional and automation specialist workflows, test design, framework reuse, failure triage and current-version traceability.

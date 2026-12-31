@@ -27,3 +27,7 @@ python3 scripts/native_run_checks.py --record "/path/to/native-runs/RUN-ID.json"
 ```
 
 The optional root verifies evidence paths exist, are nonempty and stay inside the application artifact root; omit only for reference-only/upload analysis and report that path checks were not performed. This helper validates the agent's normalization, not runner protocol truth, test quality or user authorization. Execution remains the agent's actual CLI operation. qa-analysis consumes native runs with their layer/selection/revision and counts; qa-architect links their requirement results into the quality plan. Preserve source reports and avoid merging different revisions/targets.
+
+## Actual Playwright JSON report import
+
+When the existing runner produces Playwright Test JSON, inspect the original reporter configuration and source, preserve explicit scope/revision/argv/exit/timestamps, and use scripts/native_report_import.py as a read-only preview. Save the reviewed native_run result and retain the report hash receipt; do not infer a pass from a summary, exit zero, retries or expected-failure outcome. The helper only accepts supported report shape and matching statistics; repeated identities and unsupported formats require explicit review. Do not follow raw attachment paths. Stable native test IDs are project/spec pairs from actual output. Bind inspected IDs to functional cases; do not use the manual gate for native execution. See docs/NATIVE-FUNCTIONAL-LAB.md for the actual API/UI fixture and import guide.

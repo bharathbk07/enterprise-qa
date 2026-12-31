@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "package_version": "0.6.0",
+  "package_version": "0.7.0",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -24,7 +24,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "8793c548ab7943b6d3f64bf3b7537a43fcd6613c934bc915f082ccbb1f3ba6d3"
+      "sha256": "bdcbeabb354a0870a702a2408fbd9524cb959d644c10b3d3d2d28b17f2cb2870"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -40,7 +40,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "787857c2e43748df05e26c21c9bca61e3780349b4d6eab80932834729d76cf5c"
+      "sha256": "2da13be678d4fca30bce9493d10bba17438d825449b1eb6c7fe2dfaed30af301"
     },
     {
       "path": "SECURITY.md",
@@ -72,7 +72,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-analysis.md",
-      "sha256": "e87d18e263ad418d280fce1fa12c4aeaf8a0b93ef60e8704a70a89517cd5cd59"
+      "sha256": "234f2d2a940a096b0ad2e52955a629229172be3adcf0e55d501342b096054099"
     },
     {
       "path": "adapters/claude-code/agents/qa-architect.md",
@@ -80,7 +80,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-automation.md",
-      "sha256": "8915550c89d774a196eea5a399eea562c7f5325bd4eace3294c4789862bec319"
+      "sha256": "6e45fd19010ea21f65e62903bec105cb98ae8c881261a8071000c93f3d7464b0"
     },
     {
       "path": "adapters/claude-code/agents/qa-bottleneck-analysis.md",
@@ -88,7 +88,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-browser.md",
-      "sha256": "1d50e2af613874e3963d4d2e81e35b7a40b44c29fbd9e899a11ea53ec4bf182c"
+      "sha256": "15ef25d71ae223177d4fbbc0759123f4d331aa033c8744a2f3d6a61f9886cd22"
     },
     {
       "path": "adapters/claude-code/agents/qa-data-quality.md",
@@ -108,7 +108,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-framework.md",
-      "sha256": "4ac012441bfb612bf67e078fe6f4ba76b43e681e8c19c2027cc97be75422a4e6"
+      "sha256": "0567bc27c77c9dd18985d9829486645a50053f65ffda079aa7c621934c5c96b6"
     },
     {
       "path": "adapters/claude-code/agents/qa-functional-architecture.md",
@@ -176,7 +176,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-reporting.md",
-      "sha256": "9ca5c967c013e4578edeab95b9ffc296cfc5654f84ff0b0aa5b449159cfc3d27"
+      "sha256": "e97ee6ae59ed03a1d95fb8c0b9f8a244c93ee5ed92cf82534d54ce07614341c5"
     },
     {
       "path": "adapters/claude-code/agents/qa-resilience.md",
@@ -208,7 +208,7 @@
     },
     {
       "path": "adapters/claude-code/agents/qa-test-execution.md",
-      "sha256": "171999c12e77d1b23f8ca2d6c4a39c509b647d609ec0b18e80b5b31819bce63f"
+      "sha256": "a460d44eae77ebd9e31969e18f1b83baa9b13788081b7f8895a8adc3052961f3"
     },
     {
       "path": "adapters/claude-code/agents/qa-workload-model.md",
@@ -228,7 +228,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-analysis.md",
-      "sha256": "662bb5279833f87fc73e58132cbe39510a060e733f0fb7360924bc4b862bc4b4"
+      "sha256": "11541b1137d09f5d611c21b2d5cd49f631aa699b5b1e8ce1b9b18f3d7d0d832e"
     },
     {
       "path": "adapters/cursor/agents/qa-architect.md",
@@ -236,7 +236,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-automation.md",
-      "sha256": "47ae3f8636ca69f154578b66fca855c3f5b1bebef2c85496e0628a782d5dea94"
+      "sha256": "fe034e6a3c47989bc2e9d318822cf82a67ce01aa3fc45ff55427dc5b0448b684"
     },
     {
       "path": "adapters/cursor/agents/qa-bottleneck-analysis.md",
@@ -244,7 +244,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-browser.md",
-      "sha256": "94a3ef776c6637605af3ec20e38b1bf9f11069b9bfc495697fd6ada467532102"
+      "sha256": "0714554b26113e80e841414d78aef470f6be920101eafbb89cb85411d5c6b634"
     },
     {
       "path": "adapters/cursor/agents/qa-data-quality.md",
@@ -264,7 +264,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-framework.md",
-      "sha256": "1482a9a72426839f595a0ea87b767049741d4c4a25d2512e9afd22d5f89919fa"
+      "sha256": "2687399b97f1db95dee0c269f3b4d0b888f56be8171dae11f8e592e1d0173147"
     },
     {
       "path": "adapters/cursor/agents/qa-functional-architecture.md",
@@ -332,7 +332,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-reporting.md",
-      "sha256": "d059e54762e3f5acd2ab263d2c2adc85445f0ccaa6d3b458ef0ff83883a24226"
+      "sha256": "9a499d61765a8bd68d9cf316278603210f716601e03b442704f0ac97ba867269"
     },
     {
       "path": "adapters/cursor/agents/qa-resilience.md",
@@ -364,7 +364,7 @@
     },
     {
       "path": "adapters/cursor/agents/qa-test-execution.md",
-      "sha256": "7bbaafe8a157030d9828800675c7e0a540b9f62e578cc7ca6824586ed45c7088"
+      "sha256": "3bfc92f5b66c849289aaf2480100703eafd2df4c00da5533aee6748a6678f2b6"
     },
     {
       "path": "adapters/cursor/agents/qa-workload-model.md",
@@ -380,7 +380,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-analysis.agent.md",
-      "sha256": "0eacb064e18d2709e9925cc7a1d8a7ec3598d2410a4a242308754b49e4b7940c"
+      "sha256": "4be711e0a0f9e43988e112ca465a2ef32283b6434abe79daac52744c4e91a493"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-architect.agent.md",
@@ -388,7 +388,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-automation.agent.md",
-      "sha256": "daa786243a2e3f0ec4b15d37c6425511c603dd28e80b51726a885a1f16d0e201"
+      "sha256": "1fba4e15dd077b60ae382cafcdfeb7ef107fa518637f404024f539c726372a2c"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-bottleneck-analysis.agent.md",
@@ -396,7 +396,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-browser.agent.md",
-      "sha256": "446dc8205023cb010bf2f718a71bc8bf19a2c6b1b6e752cbe7980cec72a4b75a"
+      "sha256": "5a06f3341dda0d2d382bb88d21dcf1612d44f7d6fed1eb880adddcc4fab0c89b"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-data-quality.agent.md",
@@ -416,7 +416,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-framework.agent.md",
-      "sha256": "c27ae2e14021737cd0ed357e092e7972b82505e687a09a1142d93378ffabf6bf"
+      "sha256": "f84d225ce1f566bdb08ee72f69044e0b55c014d3adb7fd15055a04f8c097601a"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-functional-architecture.agent.md",
@@ -484,7 +484,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-reporting.agent.md",
-      "sha256": "89448589b76b3e9fa0399bdd9d03498c484e88c36bcf00288f8ab694241a7bff"
+      "sha256": "fc8dedb4d172207fd891a0dd6548f1af1747d28d8a7618ad6b6fe226c5cd1103"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-resilience.agent.md",
@@ -516,7 +516,7 @@
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-test-execution.agent.md",
-      "sha256": "ceaed37653e3d602de940e3e41d1c64a149c4d3938e3b663d727b281b9f382cf"
+      "sha256": "f3de83394b1ab3e7e95dafafb1791fed0be952b634e35cf300a285faf8d624d2"
     },
     {
       "path": "adapters/vscode-copilot/agents/qa-workload-model.agent.md",
@@ -524,7 +524,7 @@
     },
     {
       "path": "agent-manifest.json",
-      "sha256": "88192dfefe6ec16c44f28e5ff224d74d59e1909c2fd2563172862decab5487b0"
+      "sha256": "f2c8c855a8dbb04641339cf5fb8326bb9b2377ca76b828a68a76caf23d91304c"
     },
     {
       "path": "agents/LICENSE",
@@ -536,7 +536,7 @@
     },
     {
       "path": "agents/qa-analysis.md",
-      "sha256": "947fd0c62b528904f094494f3b7d1fc2d46c7bf6d06f9c8659023305b6f19747"
+      "sha256": "bf5e230fcd57b388c40018e12cae5e3ec2dae057d39e1991ffb7091b593be930"
     },
     {
       "path": "agents/qa-architect.md",
@@ -544,7 +544,7 @@
     },
     {
       "path": "agents/qa-automation.md",
-      "sha256": "73f0ff38c8723252f1b3dd1e96e2bb69080251047c8562a7dfa819d0c6f315dd"
+      "sha256": "a85608362d983c3a8a6ce8cd4070df6d36175f085248a75ed626a50787350d9c"
     },
     {
       "path": "agents/qa-bottleneck-analysis.md",
@@ -552,7 +552,7 @@
     },
     {
       "path": "agents/qa-browser.md",
-      "sha256": "b09020470f687d2b5aaa29ac656592e3e196cc98f5a65affa955f8312e0f651a"
+      "sha256": "b18915f3cf3419798d0f2d807dac5a80e7958b9b291e85e57e993cdd533bb01e"
     },
     {
       "path": "agents/qa-data-quality.md",
@@ -572,7 +572,7 @@
     },
     {
       "path": "agents/qa-framework.md",
-      "sha256": "bec4e74a924606a754e3d7c936556d005cd779a68281b525d9041033684cb590"
+      "sha256": "b9070f197592fb9d67b7cd4def94b6076926e23de71e0a4d55b8fb02691fd39e"
     },
     {
       "path": "agents/qa-functional-architecture.md",
@@ -640,7 +640,7 @@
     },
     {
       "path": "agents/qa-reporting.md",
-      "sha256": "e8e9550e4cbc25b816232a9fd1d1051e49091ab75bf0ccbcae3777a2967baf23"
+      "sha256": "b078c9643f5075a5b03f1617cbd0a0a86be1d07d8dfe830a4192f785cb2c739d"
     },
     {
       "path": "agents/qa-resilience.md",
@@ -672,7 +672,7 @@
     },
     {
       "path": "agents/qa-test-execution.md",
-      "sha256": "6a7b114a015a05354d5ef453f8ec7503bf12e03859ad932ba2082e011c75f1e0"
+      "sha256": "aea53d45cd4e48c8a4403e49d5e75760b0fec67d307aaf36749b6496fcea9196"
     },
     {
       "path": "agents/qa-workload-model.md",
@@ -732,7 +732,7 @@
     },
     {
       "path": "contracts/NATIVE-EXECUTION.md",
-      "sha256": "d9174a4e3968f3637489a9decf21e5bed374f2dfa3a496713e361e44572ee29f"
+      "sha256": "925548bb613281363935e6f471945f02c91a0b73e5d4c38e7b19e536d1a4f2f9"
     },
     {
       "path": "contracts/RECORDING.md",
@@ -796,7 +796,7 @@
     },
     {
       "path": "docs/FUNCTIONAL-TESTING.md",
-      "sha256": "c857166da1352f7761be4f08541ed3214911e41e0e35825d3a2305a7c0c17eaf"
+      "sha256": "35a51b00e87447905c2d49fea2901379d2066b55683483bf5804180298413190"
     },
     {
       "path": "docs/GAP-REVIEW.md",
@@ -825,6 +825,10 @@
     {
       "path": "docs/MAINTAINING.md",
       "sha256": "4890d3fa20970cf60ad00af5d8d505867957cb5dd2b701801f0572d0e15381db"
+    },
+    {
+      "path": "docs/NATIVE-FUNCTIONAL-LAB.md",
+      "sha256": "62558eaa359675af52a336479d12f0c34e6b428bcec4a791c8cd07880fdc873c"
     },
     {
       "path": "docs/PLAYWRIGHT-AGENTS.md",
@@ -883,6 +887,22 @@
       "sha256": "60072660f9142b17204290749b6cd19f996a0025ddb802a320f1866359c777ad"
     },
     {
+      "path": "docs/media/native-checkout-baseline.png",
+      "sha256": "2d693c03378b3d4b741ed56841241545d761fe5e60c293e158980ed3077161b2"
+    },
+    {
+      "path": "docs/media/native-checkout-retest.png",
+      "sha256": "5a2e29a5c9777077c2982d7787ee8943f1205fed484ff66da03fc13db781502e"
+    },
+    {
+      "path": "docs/native-functional-demo-evidence.json",
+      "sha256": "a2387e34162a457856b7812fa75b5e6c3ed8fbcc9d9d3285ca3eca3ba21790aa"
+    },
+    {
+      "path": "docs/native-functional-demo.html",
+      "sha256": "b7e431e563075995e664c4e2ea9babc8296d2e0a0c1e5b0a74f318f3ff3a8554"
+    },
+    {
       "path": "docs/qa-gap-review.canvas.tsx",
       "sha256": "f008c174831fb34287aaf669a9cded338ea95215b5f0de03a4e5c6963fac3d02"
     },
@@ -909,6 +929,10 @@
     {
       "path": "examples/jmeter_mcp_smoke.py",
       "sha256": "2470e82b6ec523f8fea2da381a8cd1427bff4a5506b65b542079fa996ee299d0"
+    },
+    {
+      "path": "examples/native_functional_lab.py",
+      "sha256": "8a42c133029e3adceafb039a4b401538d227aed910ac4aa23448f0d04eef082e"
     },
     {
       "path": "integrations/APPDYNAMICS.md",
@@ -953,6 +977,14 @@
     {
       "path": "integrations/templates/vscode-copilot.mcp.example.json",
       "sha256": "2e68f5d50ec55efa261d790df3c8e5931300ecb9338414108f9840cb9dfa0535"
+    },
+    {
+      "path": "recorder/examples/checkout.spec.mjs",
+      "sha256": "7d8a720cd5c18ed9ff9c2a58fd1916d52fe13fd2d974c3c5a89eb973988780b7"
+    },
+    {
+      "path": "recorder/examples/playwright.config.mjs",
+      "sha256": "65f562f27aa3258e73d88cbf5503b336dbc9e617194d9c6a27157e6d7c3bc277"
     },
     {
       "path": "recorder/package-lock.json",
@@ -1043,6 +1075,10 @@
       "sha256": "6996713955b8b9833fd32e8a43128d0344927f8b96c64419e542288631b77c8f"
     },
     {
+      "path": "scripts/native_report_import.py",
+      "sha256": "e9bc0e5b776567d85a5b2f25922dac551c4f42e6374a78bb11bc668592f29927"
+    },
+    {
       "path": "scripts/native_run_checks.py",
       "sha256": "5fb617911e8ad7bd413610d0c90d8f55f2c7971bb9138370fc8794f7f9cb6c4c"
     },
@@ -1060,7 +1096,7 @@
     },
     {
       "path": "scripts/sync_package.py",
-      "sha256": "504c035b305c01ee2732491c675a376d4b9937ccc21ace3eaeb7ed93588d34b1"
+      "sha256": "63c1a3df8be8bad8a58ac85ee54236dabb3231e7569afe50641553464833360a"
     },
     {
       "path": "scripts/test_agent_demo.py",
@@ -1115,6 +1151,10 @@
       "sha256": "e321ff12d88ab4ac29802aebda0c2ffe0165f2967fcd28a3854ed169a2d38e4a"
     },
     {
+      "path": "scripts/test_native_report_import.py",
+      "sha256": "b656a9548f1fb19df9f884ff8dab496a51cedfa93e71acb77939f0a49b3d6dfd"
+    },
+    {
       "path": "scripts/test_playwright_agents.py",
       "sha256": "b92595c1e26b984de4b27a13364ac7c78e3abfac0b913c33fd9d8d5be1934a4e"
     },
@@ -1144,7 +1184,7 @@
     },
     {
       "path": "skill-definition.json",
-      "sha256": "1dd451852ec4df0b2ba1e64d16ae7c0ea8eb3a347c6508438b96466e30482c14"
+      "sha256": "9bdf4c24bb8ad1b40d3526b7d2421710b1cdeae2237062ef984205d8e42ffe61"
     },
     {
       "path": "skills/qa-accessibility/LICENSE",
@@ -1196,7 +1236,7 @@
     },
     {
       "path": "skills/qa-analysis/SKILL.md",
-      "sha256": "7d1fa41d59477c7f083d7c1e2d1653e926d2898ac4cc216fd5ec900a81744352"
+      "sha256": "1d022b2b4f85e928caa249e017f66a6b1255367f359f48dd620dc4b6493ab607"
     },
     {
       "path": "skills/qa-analysis/references/APPLICATION-KNOWLEDGE.md",
@@ -1220,7 +1260,7 @@
     },
     {
       "path": "skills/qa-analysis/references/NATIVE-EXECUTION.md",
-      "sha256": "d9174a4e3968f3637489a9decf21e5bed374f2dfa3a496713e361e44572ee29f"
+      "sha256": "925548bb613281363935e6f471945f02c91a0b73e5d4c38e7b19e536d1a4f2f9"
     },
     {
       "path": "skills/qa-analysis/references/ROLE.md",
@@ -1288,7 +1328,7 @@
     },
     {
       "path": "skills/qa-automation/SKILL.md",
-      "sha256": "5e16536af2b1393f7c4f423eac7e5f3a67e18b0d31b9e4b9b1e712b372ba68d1"
+      "sha256": "5b170ce630ea594ba8b95a5cb9da2c1b02496f4853df32cc74a8909529836ae3"
     },
     {
       "path": "skills/qa-automation/references/APPLICATION-KNOWLEDGE.md",
@@ -1536,7 +1576,7 @@
     },
     {
       "path": "skills/qa-framework/SKILL.md",
-      "sha256": "872d5f8c00b95ed2750cd8cf873a745175d4e61c85798f1c4c9ea64af28fff9c"
+      "sha256": "de3555f857e37aab63e5d3a7bdec1b3b9de0c42875a27d74bdaca6ebeeef1eca"
     },
     {
       "path": "skills/qa-framework/references/APPLICATION-KNOWLEDGE.md",
@@ -2176,7 +2216,7 @@
     },
     {
       "path": "skills/qa-playwright/SKILL.md",
-      "sha256": "a26dda5add3d7fd7cdad0a57c656ebdb3ec02ba3db91fa4a75d24cd1929bd1a8"
+      "sha256": "acbe877cc6e855bcaf1768971ea6bb40da6804c2c4a05b86e28bca0dd600ee0e"
     },
     {
       "path": "skills/qa-playwright/references/APPLICATION-KNOWLEDGE.md",
@@ -2312,7 +2352,7 @@
     },
     {
       "path": "skills/qa-reporting/SKILL.md",
-      "sha256": "5546d74346a579a0a031a3dcabc930e951fab0def3f75537a52a02672be21971"
+      "sha256": "ab88c5dee668cf441d0abfdd967f68fcd7d662dacd67815903df6e6ffe4bc5bf"
     },
     {
       "path": "skills/qa-reporting/references/APPLICATION-KNOWLEDGE.md",
@@ -2668,7 +2708,7 @@
     },
     {
       "path": "skills/qa-test-execution/SKILL.md",
-      "sha256": "6719d4457ad7ae664d296b70efcbee883948f251e7aebf08e4f0731b19cbe876"
+      "sha256": "ec9657f376445f4102772ddc0e902dc51f2d0d0e8d5520af3e321a5b9987aae9"
     },
     {
       "path": "skills/qa-test-execution/references/APPLICATION-KNOWLEDGE.md",
@@ -2700,7 +2740,7 @@
     },
     {
       "path": "skills/qa-test-execution/references/NATIVE-EXECUTION.md",
-      "sha256": "d9174a4e3968f3637489a9decf21e5bed374f2dfa3a496713e361e44572ee29f"
+      "sha256": "925548bb613281363935e6f471945f02c91a0b73e5d4c38e7b19e536d1a4f2f9"
     },
     {
       "path": "skills/qa-test-execution/references/ROLE.md",
@@ -2748,7 +2788,7 @@
     },
     {
       "path": "verification.md",
-      "sha256": "ca7fee205acbcec54271466a3c4dd733ba462d954cffe1fad09b4a0d65f650ee"
+      "sha256": "6852d05615bc4c6a3ab7c621b9af9fb6e69f1d854358830fe07385f770a1b996"
     }
   ]
 }

@@ -51,3 +51,7 @@ For your application, form the sourced graph proposals as described in [function
 ## What to report
 
 Separate confirmed acceptance from observation, designed/mapped cases from executed cases, and manual results from automation results. State the known requirement denominator, unlinked and pending requirements, blocked/skipped/failed attempts, actual runner identity and environment/revision. A passing case does not make every scenario or the entire application green. Use scoped target evidence rather than screenshots of reported numbers alone.
+
+## Real browser and API automation workflow
+
+See the [native functional lab](NATIVE-FUNCTIONAL-LAB.md) for actual Playwright API and Chromium UI tests, native report normalization, evidence-linked requirement coverage and before/after screenshots. Reuse this importer and the existing framework rather than hand-writing result JSON from a reported total.

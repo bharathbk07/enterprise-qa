@@ -34,6 +34,12 @@ The same application knowledge is reused across seven specialist domains: coordi
 
 Start with [the functional lifecycle guide](docs/FUNCTIONAL-TESTING.md). Use confirmed application rules and existing UI/API/framework evidence to design risk-based cases, map stable native test IDs, distinguish manual and automated results, and preview impacted regression cases. Examine the actual synthetic baseline/retest with `python3 examples/functional_coverage_smoke.py --output-dir ../eq-functional-demo`. The read-only analyzer does not launch tests or certify complete coverage.
 
+### See native functional automation working
+
+[Live-test fixture walkthrough](docs/NATIVE-FUNCTIONAL-LAB.md) · [Measured evidence](docs/native-functional-demo-evidence.json) · [Visual HTML report](docs/native-functional-demo.html).
+
+Native Playwright tests exposed a business defect in both the API (HTTP 200 with wrong total) and the browser, then passed on a separate revised fixture. The remaining tax rule is explicitly unresolved/skipped. The new read-only importer consumes actual native JSON reports with failure and retry provenance; no new hosted service.
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.

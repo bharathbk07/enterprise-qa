@@ -14,3 +14,5 @@ For generated browser automation, preserve the framework while ensuring its runn
 When using official Playwright generator/healer agents, read `references/PLAYWRIGHT-AGENTS.md`, verify setup and the application seed/fixtures, and enforce the same manual-execution gate. Preserve expected assertions and original failures; do not turn product defects into skips/passes or unbounded healing loops.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

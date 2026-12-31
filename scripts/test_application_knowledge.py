@@ -1,7 +1,11 @@
 import json,tempfile,unittest,subprocess,sys
 from pathlib import Path
-from application_knowledge import scope,load,digest,propose,apply,query,role_groups
+from application_knowledge import scope,load,digest,propose,apply as apply_checked,query,role_groups
 
+
+def apply(root,app,batch):
+    preview=propose(root,app,load(root,app),batch)[1]
+    return apply_checked(root,app,batch,preview['graph_digest'])
 
 class KnowledgeTests(unittest.TestCase):
     def setUp(self):
@@ -48,6 +52,14 @@ class KnowledgeTests(unittest.TestCase):
         b=self.batch();(self.root/'.knowledge-graph.lock').write_text('existing')
         with self.assertRaises(FileExistsError):apply(self.root,self.app,b)
         self.assertFalse((self.root/'knowledge-graph.json').exists())
+    def test_changed_proposal_or_evidence_rejects_preview(self):
+        b=self.batch();preview=propose(self.root,self.app,load(self.root,self.app),b)[1]['graph_digest']
+        b['claims'][0]['state']='validated'
+        with self.assertRaisesRegex(ValueError,'Re-preview'):apply_checked(self.root,self.app,b,preview)
+        b['claims'][0]['state']='observed';(self.root/'evidence.txt').write_text('changed before apply')
+        with self.assertRaisesRegex(ValueError,'Re-preview'):apply_checked(self.root,self.app,b,preview)
+        self.assertFalse((self.root/'knowledge-graph.json').exists())
+        self.assertEqual(apply(self.root,self.app,b)['claims_added'],1)
     def test_actual_fixture(self):
         script=Path(__file__).resolve().parents[1]/'examples'/'application_knowledge_smoke.py'
         r=subprocess.run([sys.executable,'-B',str(script),'--output-dir',str(self.root/'demo')],capture_output=True,text=True,timeout=40)

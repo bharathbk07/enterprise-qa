@@ -18,3 +18,5 @@ For native framework results read `references/NATIVE-EXECUTION.md`: analyze nati
 Reject contradictory run/attempt summaries rather than trust a green exit code. Preserve all failure evidence, first attempt, retry history, sample denominators and missing observations. Compare baselines only at matching workload/revision/environment or label confounders.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

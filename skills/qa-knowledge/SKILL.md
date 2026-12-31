@@ -21,3 +21,5 @@ Always create the named manual flow document with numbered steps and embedded ac
 Read `references/INTERACTION.md` for summary review, preference reuse and approval boundaries. Minor uncertainties belong in the combined review; if deferred, retain them as unresolved rather than fabricating expected behavior.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

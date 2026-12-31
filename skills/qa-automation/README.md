@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [AUTOMATION.md](references/AUTOMATION.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [PLAYWRIGHT-AGENTS.md](references/PLAYWRIGHT-AGENTS.md)
 - [ROLE.md](references/ROLE.md)

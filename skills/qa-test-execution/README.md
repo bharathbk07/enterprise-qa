@@ -42,6 +42,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [BROWSER.md](references/BROWSER.md)
 - [CONTRACT.md](references/CONTRACT.md)
 - [FLOWS.md](references/FLOWS.md)
+- [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [NATIVE-EXECUTION.md](references/NATIVE-EXECUTION.md)
 - [ROLE.md](references/ROLE.md)

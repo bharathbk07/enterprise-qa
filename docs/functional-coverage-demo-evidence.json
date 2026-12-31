@@ -1,0 +1,88 @@
+{
+  "synthetic_fixture": true,
+  "baseline": {
+    "summary": {
+      "scoped_requirement_inventory": 3,
+      "unresolved_acceptance": 1,
+      "no_verified_case_links": 1,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 1
+    },
+    "requirements": [
+      {
+        "id": "empty-rule",
+        "automation": "passed-selected-cases",
+        "manual": "incomplete"
+      },
+      {
+        "id": "quantity-rule",
+        "automation": "failed",
+        "manual": "incomplete"
+      },
+      {
+        "id": "tax-rule",
+        "automation": "incomplete",
+        "manual": "incomplete"
+      }
+    ],
+    "regression_preview": {
+      "changed_nodes": [
+        "pricing"
+      ],
+      "impacted_nodes": [
+        "checkout",
+        "empty-rule",
+        "pricing",
+        "quantity-rule"
+      ],
+      "case_ids": [
+        "empty-case",
+        "quantity-case"
+      ],
+      "review_required": true
+    }
+  },
+  "retest": {
+    "summary": {
+      "scoped_requirement_inventory": 3,
+      "unresolved_acceptance": 1,
+      "no_verified_case_links": 1,
+      "manual_passed_selected_cases": 0,
+      "automation_passed_selected_cases": 2
+    },
+    "requirements": [
+      {
+        "id": "empty-rule",
+        "automation": "passed-selected-cases",
+        "manual": "incomplete"
+      },
+      {
+        "id": "quantity-rule",
+        "automation": "passed-selected-cases",
+        "manual": "incomplete"
+      },
+      {
+        "id": "tax-rule",
+        "automation": "incomplete",
+        "manual": "incomplete"
+      }
+    ],
+    "regression_preview": {
+      "changed_nodes": [
+        "pricing"
+      ],
+      "impacted_nodes": [
+        "checkout",
+        "empty-rule",
+        "pricing",
+        "quantity-rule"
+      ],
+      "case_ids": [
+        "empty-case",
+        "quantity-case"
+      ],
+      "review_required": true
+    }
+  },
+  "limitations": "Actual local unittest results; manual tests not executed; no live application or AI-client qualification."
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 — development candidate
+
+- Strengthen functional and automation specialist workflows, test design, framework reuse, failure triage and current-version traceability.
+- Add a read-only scoped functional coverage and dependency-based regression preview joining knowledge graph links to selected manual and native execution records.
+- Require exact preview result digest before applying graph updates; changed proposal/evidence now rejects the write.
+- Add real local pricing fixture evidence, documentation and regression tests.
+
 ## 0.5.0 — development candidate
 
 - Group all 37 roles and skills into seven application-knowledge domains.

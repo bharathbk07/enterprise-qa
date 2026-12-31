@@ -40,6 +40,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [APPLICATION-KNOWLEDGE.md](references/APPLICATION-KNOWLEDGE.md)
 - [BROWSER.md](references/BROWSER.md)
 - [CONTRACT.md](references/CONTRACT.md)
+- [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [RECORDER.md](references/RECORDER.md)
 - [RECORDING.md](references/RECORDING.md)

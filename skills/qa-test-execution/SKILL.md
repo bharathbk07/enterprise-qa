@@ -19,3 +19,5 @@ After actual execution normalize attempts and validate native records with nativ
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
 
 For coordinated existing native tests, attach exactly one validated native-run JSON as an output with `kind: native-run` and source logs; the coordinator refuses a green stage with failed native evidence. Preserve baseline and retest in distinct immutable revision/work records.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

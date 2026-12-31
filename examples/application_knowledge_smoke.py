@@ -3,7 +3,7 @@ import argparse,json,subprocess,sys
 from pathlib import Path
 from datetime import datetime,timezone
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from application_knowledge import scope,load,digest,apply,query
+from application_knowledge import scope,load,digest,apply,query,propose
 
 
 def main():
@@ -16,7 +16,7 @@ def main():
         return {'subject':subject,'predicate':predicate,('object' if edge else 'value'):value,'environment':'isolated-local-fixture','revision':revision,'state':'observed','source_role':role,'observed_at':datetime.now(timezone.utc).isoformat(),'evidence':evidence}
     claims=[claim('checkout','uses','pricing',base,'qa-stack-discovery',['baseline/analysis.json'],True),claim('quantity-case','covers','quantity-rule',base,'qa-test-design',['baseline/native-run.json'],True),claim('pricing','observed-in','baseline',base,'qa-test-execution',['baseline/native-run.json'],True),claim('baseline','outcome','1 passed; 1 failed',base,'qa-test-execution',['baseline/native-run.json']),claim('defect','affects','pricing',base,'qa-rca',['baseline/analysis.json'],True),claim('fix','addresses','defect',fixed,'qa-fix-implementation',['fix/change.json','fix/proposal.diff'],True),claim('retest','retests','baseline',fixed,'qa-performance-retest',['retest/native-run.json','fix/retest-plan.json'],True),claim('pricing','observed-in','retest',fixed,'qa-test-execution',['retest/native-run.json'],True),claim('checkout','uses','pricing',fixed,'qa-stack-discovery',['fix/change.json'],True),claim('retest','outcome','2 passed; 0 failed',fixed,'qa-test-execution',['retest/native-run.json'])]
     batch={'application_id':app,'expected_graph_digest':digest(load(root,app)),'nodes':nodes,'claims':claims}
-    receipt=apply(root,app,batch);g=load(root,app);history=query(root,g);old=query(root,g,'pricing','isolated-local-fixture',base,2);new=query(root,g,'pricing','isolated-local-fixture',fixed,2)
+    preview=propose(root,app,load(root,app),batch)[1];receipt=apply(root,app,batch,preview['graph_digest']);g=load(root,app);history=query(root,g);old=query(root,g,'pricing','isolated-local-fixture',base,2);new=query(root,g,'pricing','isolated-local-fixture',fixed,2)
     assert all(c['evidence_status']=='verified' for c in history['claims'])
     assert any(c.get('value')=='1 passed; 1 failed' for c in old['claims'])
     assert any(c.get('value')=='2 passed; 0 failed' for c in new['claims'])

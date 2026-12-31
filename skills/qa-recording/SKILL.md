@@ -15,3 +15,5 @@ Retain any user-supplied flow name/objective with the recording handoff. If abse
 Confirm privacy mode and whether screenshots are permitted once. Masked route/key aliases are intentionally not original URLs/keys. Explicit screenshot omission blocks illustrated flow completion; never silently manufacture an image. Headless modal dismissal is not business acceptance.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

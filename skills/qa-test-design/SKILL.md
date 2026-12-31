@@ -12,3 +12,5 @@ Each JSON/CSV case has application/flow ID and version, case ID/version, title, 
 Prioritize cases by business risk and requirement coverage. Aim for 20 meaningful distinct cases where supported, but make rule gaps explicit rather than padding with duplicates or invented assertions. Track applicable, excluded, planned and executed status separately.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

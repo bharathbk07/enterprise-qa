@@ -152,12 +152,13 @@ def propose(root, app, base, batch):
     return result,{'nodes_added':len(nodes)-old_nodes,'claims_added':len(claims)-old_claims,'graph_digest':digest(result)}
 
 
-def apply(root,app,batch):
+def apply(root,app,batch,expected_preview_digest):
     path=graph_path(root);lock=root/'.knowledge-graph.lock'
     fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600);os.close(fd)
     tmp=None
     try:
         base=load(root,app);result,summary=propose(root,app,base,batch)
+        if summary['graph_digest'] != expected_preview_digest: raise ValueError('Re-preview: proposal or evidence changed')
         if result!=base:
             with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=root,prefix='.knowledge-graph-',delete=False) as f:
                 tmp=Path(f.name);json.dump(result,f,ensure_ascii=False,separators=(',',':'));f.write('\n');f.flush();os.fsync(f.fileno())
@@ -195,14 +196,16 @@ def query(root,g,node=None,environment=None,revision=None,depth=1):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--application-root',required=True,type=Path);sub=p.add_subparsers(dest='command',required=True)
-    w=sub.add_parser('update');w.add_argument('--batch',required=True,type=Path);w.add_argument('--apply',action='store_true')
+    w=sub.add_parser('update');w.add_argument('--batch',required=True,type=Path);w.add_argument('--apply',action='store_true');w.add_argument('--expected-preview-digest')
     q=sub.add_parser('query');q.add_argument('--node');q.add_argument('--environment');q.add_argument('--revision');q.add_argument('--depth',type=int,default=1)
     sub.add_parser('status')
     a=p.parse_args()
     try:
         root,app=scope(a.application_root);g=load(root,app)
         if a.command=='update':
-            batch=read_json(a.batch);out=apply(root,app,batch) if a.apply else propose(root,app,g,batch)[1];out['applied']=a.apply
+            batch=read_json(a.batch)
+            if a.apply and not a.expected_preview_digest: raise ValueError('Apply requires --expected-preview-digest from preview')
+            out=apply(root,app,batch,a.expected_preview_digest) if a.apply else propose(root,app,g,batch)[1];out['applied']=a.apply
         elif a.command=='query': out=query(root,g,a.node,a.environment,a.revision,a.depth)
         else: out={'application_id':app,'graph_digest':digest(g),'nodes':len(g['nodes']),'claims':len(g['claims']),'groups':read_json(Path(__file__).resolve().parents[1]/'contracts'/'knowledge-domains.json')['groups']}
         print(json.dumps(out,indent=2,ensure_ascii=False));return 0

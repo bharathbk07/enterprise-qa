@@ -17,3 +17,5 @@ Setup includes the official Playwright planner/generator/healer, distinct from q
 Check modal disposition and actual post-action assertion before counting a success. In headless execution dismiss unapproved confirmations; accept only an explicitly authorized expected action. Never attach to unrelated browser sessions.
 
 For operational work read the compact `references/ROLE.md` for this specialist’s inputs, deliverable, decision boundary and handoff. Inspect these inputs instead of asking a checklist of questions.
+
+For functional and automation work, read `references/FUNCTIONAL-QUALITY.md`. Reuse scoped knowledge and current requirement/case/runner bindings; use the read-only functional coverage preview to identify gaps and affected cases before authoring or executing tests. Do not confuse selected-case coverage with release certification. Preserve the existing manual automation gate and actual run evidence.

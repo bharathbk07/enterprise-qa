@@ -42,3 +42,5 @@ qa-test-execution selects manual-flow or native-runner mode before resolving flo
 # Conditional work continuity
 
 knowledge.md remains the single canonical application knowledge document. Ongoing work may reuse an existing mutable summary or, when useful, work-knowledge/WORK-ID.md and work-knowledge/index.json. Match stable work/incident/assessment IDs and objectives before writing; update the same note on resume, create a separate note for distinct work only when continuity adds value, and skip one-off/redundant notes. See KNOWLEDGE.md for identity, freshness, minimal fields and few-question policy. These notes link versioned flow/test/RCA/architecture evidence; they neither replace immutable history nor carry reusable approvals. No application notes/index are created during toolkit setup.
+
+For scoped functional coverage, manual execution records should additionally capture the actual source revision at execution. Existing older records remain valid for the separate manual gate but are not attributed to a current revision without evidence. See FUNCTIONAL-QUALITY.md for optional application graph bindings and the read-only coverage preview.

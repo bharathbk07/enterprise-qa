@@ -30,6 +30,10 @@ The same application knowledge is reused across seven specialist domains: coordi
 
 [Browse every skill and its matching agent role](docs/SKILLS.md).
 
+## Functional testing and automation focus
+
+Start with [the functional lifecycle guide](docs/FUNCTIONAL-TESTING.md). Use confirmed application rules and existing UI/API/framework evidence to design risk-based cases, map stable native test IDs, distinguish manual and automated results, and preview impacted regression cases. Examine the actual synthetic baseline/retest with `python3 examples/functional_coverage_smoke.py --output-dir ../eq-functional-demo`. The read-only analyzer does not launch tests or certify complete coverage.
+
 ## What it does
 
 - Provides 37 role-specific operational contracts, an optional deterministic [workflow coordinator](docs/AGENT-COORDINATION.md), immutable evidence-linked handoffs and a self-contained HTML status report. It continues safe independent stages even when a dependency is blocked; it is not an unattended agent scheduler or permission gateway.

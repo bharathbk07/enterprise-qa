@@ -41,6 +41,7 @@ The example is a suggested workflow, not a verified live invocation. Inspect the
 - [CONTRACT.md](references/CONTRACT.md)
 - [FLOW-DOCUMENT.md](references/FLOW-DOCUMENT.md)
 - [FLOWS.md](references/FLOWS.md)
+- [FUNCTIONAL-QUALITY.md](references/FUNCTIONAL-QUALITY.md)
 - [INTERACTION.md](references/INTERACTION.md)
 - [KNOWLEDGE.md](references/KNOWLEDGE.md)
 - [ROLE.md](references/ROLE.md)

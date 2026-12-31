@@ -39,3 +39,5 @@ flowchart LR
 ```
 
 The diagram illustrates the actual fixture relationships, not a claim of production discovery or a new live test.
+
+For functional regression selection and manual/automation coverage, see [functional lifecycle](FUNCTIONAL-TESTING.md). Apply requires the exact preview result digest; any changed proposal or evidence requires a new preview.

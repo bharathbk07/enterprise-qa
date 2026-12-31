@@ -1,10 +1,34 @@
-# Enterprise Full-Stack Quality Architect Kit
+# Enterprise QA — Application-aware Quality Engineering
 
-[MIT license](LICENSE) · [Getting started](docs/GETTING-STARTED.md) · [Example walkthrough](docs/EXAMPLE-WALKTHROUGH.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md)
+[MIT license](LICENSE) · [Getting started](docs/GETTING-STARTED.md) · [Example walkthrough](docs/EXAMPLE-WALKTHROUGH.md) · [37 skill guides](docs/SKILLS.md) · [Application knowledge](docs/APPLICATION-KNOWLEDGE.md) · [Contributing](CONTRIBUTING.md) · [Acknowledgements](ACKNOWLEDGEMENTS.md) · [Support](SUPPORT.md)
 
 A modular, open-source full-stack functional and nonfunctional quality architect for web applications and APIs. It assesses frontend, services, data, integrations and infrastructure; helps test behavior, find bugs, investigate root causes and propose enterprise solutions with measurable acceptance. Existing recording, application knowledge, manual cases, automation, performance and engineering reports remain integrated.
 
 The kit contains **37 focused skills and 37 agent roles**, platform adapters and a TypeScript Playwright recorder. The skills describe agent workflows; the recorder is executable capture software. It is not an unattended runtime for every QA stage. See [verification](verification.md) for what has actually been tested.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Application records and evidence] --> K[Shared application knowledge]
+  K --> S[Selected specialist skills]
+  S --> E[Native runners and permitted tool evidence]
+  E --> R[Results, defects and retests]
+  R --> K
+  R --> D[Engineering decisions]
+```
+
+The same application knowledge is reused across seven specialist domains: coordination, discovery, functional quality, performance, observability, risk and failure/change. Facts are scoped to the application, environment and revision; stale or contradictory evidence is visible. The assistant selects relevant skills rather than loading all 37. The graph is stored locally; no new server or model is included.
+
+| I want to… | Start here |
+|---|---|
+| Understand an application | [qa-architect](skills/qa-architect/README.md), [qa-stack-discovery](skills/qa-stack-discovery/README.md) |
+| Record and validate a journey | [qa-recording](skills/qa-recording/README.md), [qa-test-design](skills/qa-test-design/README.md), [qa-test-execution](skills/qa-test-execution/README.md) |
+| Plan performance and investigate issues | [qa-workload-model](skills/qa-workload-model/README.md), [qa-jmeter](skills/qa-jmeter/README.md), [qa-telemetry-correlation](skills/qa-telemetry-correlation/README.md) |
+| Review risks or fix a defect | [qa-security](skills/qa-security/README.md), [qa-rca](skills/qa-rca/README.md), [qa-fix-proposal](skills/qa-fix-proposal/README.md) |
+| Resume prior work | [qa-knowledge](skills/qa-knowledge/README.md), [qa-orchestrate](skills/qa-orchestrate/README.md) |
+
+[Browse every skill and its matching agent role](docs/SKILLS.md).
 
 ## What it does
 
@@ -54,6 +78,17 @@ npm run record -- --workspace "/path/to/application" --app customer-portal --url
 
 Ask the user before missing-component installation/configuration when an agent executes these setup actions. Use a permitted test environment. Close every window in the launched session to finish. See [recorder guidance](docs/RECORDER.md) for plaintext evidence, opt-in saved profiles, resource budgets, resume and cleanup. Python may be named `python` or `py` on your system; use a Python 3.11+ interpreter.
 
+### Try the knowledge graph before connecting a real application
+
+From the toolkit root, choose a new empty output directory:
+
+```sh
+python3 examples/application_knowledge_smoke.py --output-dir ../eq-knowledge-demo
+python3 scripts/application_knowledge.py --application-root ../eq-knowledge-demo query --node checkout --depth 2
+```
+
+This local synthetic exercise preserves a failed baseline and passing retest as independent records. It does not call an AI or external environment. Choose an output directory outside the repository when keeping evidence; never commit real application data.
+
 ## Typical agent requests
 
 - Use qa-architect to assess this application and produce a scoped functional/nonfunctional quality plan.
@@ -99,11 +134,15 @@ The browser tests launch Chromium against a loopback-only fixture. Environments 
 ## Documentation
 
 - [Getting started](docs/GETTING-STARTED.md), [installation and updates](docs/INSTALLATION.md), [official Playwright agents](docs/PLAYWRIGHT-AGENTS.md), [recorder](docs/RECORDER.md)
+- [Skills and agent index](docs/SKILLS.md), [application knowledge graph](docs/APPLICATION-KNOWLEDGE.md), [coordinator](docs/AGENT-COORDINATION.md)
 - [Flow documents](docs/FLOW-DOCUMENT.md), [fewer-question interaction](docs/INTERACTION.md), [data model](contracts/DATA-MODEL.md)
 - [Full-stack architect](docs/FULLSTACK-ARCHITECT.md), [architecture](docs/ARCHITECTURE.md), [engineering rules](contracts/ENGINEERING.md), [MCP setup](integrations/SETUP.md), [evidence fallback](contracts/EVIDENCE.md), [native execution](contracts/NATIVE-EXECUTION.md), [JMeter](docs/JMETER.md), [JMeter MCP integration](docs/JMETER-MCP.md)
 - [Gap review](docs/GAP-REVIEW.md), [verification](verification.md), [changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md), [security reporting](SECURITY.md), [support](SUPPORT.md), [community conduct](CODE_OF_CONDUCT.md)
 
-## License
+## Acknowledgements and license
+
+See [credits](ACKNOWLEDGEMENTS.md) for the people, projects and documentation teams behind the integrations, including NaveenKumar Namachivayam and Feather Wand, Apache JMeter and the Playwright contributors.
+
 
 MIT License. Copyright (c) 2026 Bharath Kumar M. See [LICENSE](LICENSE). License copies accompany independently installable skill/agent bundles. Third-party packages, browser binaries and hosted services retain their respective notices/terms; see [third-party notices](THIRD_PARTY_NOTICES.md).

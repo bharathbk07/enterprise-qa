@@ -14,8 +14,13 @@ Canonical repository: https://github.com/bharathbk07/enterprise-qa . Maintainer 
 
 ## GitHub settings to review manually
 
-Enable and verify private vulnerability reporting, or publish a monitored private reporting address and update SECURITY.md. Enable Issues if using the supplied forms. Review repository description/topics, maintainer permissions and a suitable branch-review policy. Do not claim these settings have been enabled merely because templates exist. No new CI workflow is included in this documentation update; pipeline changes require their own request.
+Enable and verify private vulnerability reporting, or publish a monitored private reporting address and update SECURITY.md. Enable Issues if using the supplied forms. Review repository description/topics, maintainer permissions and a suitable branch-review policy. Do not claim these settings have been enabled merely because templates exist. The existing three-platform workflow is checked on each candidate. Workflow changes require a separate review.
 
 ## License handling
 
 Root LICENSE is canonical. The synchronizer copies it into each independently installable skill and agent bundle and includes those files in distribution.json. SKILL.md frontmatter and portable catalogs identify MIT; recorder metadata/lockfile identify the repository package license while dependency notices remain separate. Do not remove copyright/permission text from copied bundles.
+
+
+## Maintain the skill guides
+
+Each skill folder has a human-facing README beside its agent-facing SKILL.md. Edit the canonical catalog, role contract or the role-specific prompt/workflow/knowledge example in skill-guide-examples.json rather than editing the generated READMEs directly. Run scripts/sync_package.py to regenerate the guide index, all 37 READMEs and distribution checksums. The validator checks guide drift and local navigation links; the regression tests check install preview coverage. Update ACKNOWLEDGEMENTS.md and THIRD_PARTY_NOTICES.md when adding upstream references or dependencies.

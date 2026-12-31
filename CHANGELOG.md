@@ -5,6 +5,8 @@
 - Group all 37 roles and skills into seven application-knowledge domains.
 - Add a local evidence-linked knowledge graph with schema checks, scoped retrieval, stale/conflicting evidence detection, and append-only claim history.
 - Introduce preview and digest-checked graph updates; preserve existing application records and approval boundaries.
+- Add a domain-organized skill index and 37 individual user guides with example prompts, knowledge contributions, operational boundaries and expected outputs; update README, setup and acknowledgements.
+- Generate guides from canonical role contracts and examples; validate navigation, packaging and install preview.
 
 ## 0.4.1 — development candidate
 

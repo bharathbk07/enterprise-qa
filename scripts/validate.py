@@ -57,6 +57,12 @@ for base in (ROOT/'integrations',ROOT/'skills/qa-setup/references'):
         for target in re.findall(r'\]\(([^)]+)\)',path.read_text()):
             if '://' not in target and not target.startswith('#'):assert (path.parent/target.split('#')[0]).is_file(),(path,target)
 
+from skill_guides import render
+for relative, expected in render(ROOT).items():
+    path=ROOT/relative
+    assert path.read_text(encoding='utf-8')==expected,relative
+    for target in re.findall(r'\]\(([^)]+)\)',expected):
+        assert (path.parent/target).is_file(),(relative,target)
 owned=json.loads((ROOT/'distribution.json').read_text())['files'];assert len({x['path'] for x in owned})==len(owned)
 for entry in owned:
     path=ROOT/entry['path'];assert path.resolve().is_relative_to(ROOT) and path.is_file();assert hashlib.sha256(path.read_bytes()).hexdigest()==entry['sha256'],entry['path']

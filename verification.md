@@ -152,3 +152,8 @@ This is executable coordinator/receipt and native fixture evidence, not a claim 
 ## v0.5.0 application knowledge graph
 
 Local synthetic cart smoke ran the existing isolated unittest fixture; 8 nodes and 10 claims, verified evidence fingerprints, preserved 1-pass/1-fail baseline and 2-pass retest on different revisions. See `docs/application-knowledge-demo-evidence.json`. Graph checks cover cross-application rejection, stale writers, conflicting values, missing/changed source artifacts, traversal/symlinks, append-only identity, uncertainty, and all 37 roles grouped once. No native AI-client validation is claimed.
+
+
+## v0.5.0 knowledge graph and skill documentation — 31 December 2026
+
+The local Apple Silicon candidate passed 124 Python checks and all 9 Chromium-suite checks, with no skips. The package validator checked all 37 skill guides and agent roles, linked guide references, generated guide consistency and 668 owned source checksums. Two new regression tests verify the complete documentation inventory and a non-mutating Codex install preview (guides and credits included in the distribution). See [skill directory](docs/SKILLS.md), [credits](ACKNOWLEDGEMENTS.md) and [actual application knowledge fixture](docs/application-knowledge-demo-evidence.json). The guide prompts illustrate intended usage; they are not evidence of an independent LLM-client session. Hosted cross-platform candidate verification is tracked separately.

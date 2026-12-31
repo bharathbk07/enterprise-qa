@@ -72,3 +72,10 @@ A browser test needs local socket and process-launch permissions. Missing execut
 ## Full-stack architect entry
 
 After installing definitions, use qa-architect for a full-stack functional/nonfunctional assessment. It first assesses the current system, proposes compatible improvements and asks only consequential missing project strategy/requirements. For a narrow request use the selected specialist directly. qa-orchestrate still records and tests named flows; recording is not required for an architecture-only review. See [FULLSTACK-ARCHITECT.md](FULLSTACK-ARCHITECT.md) for examples, scope and limitations.
+
+
+## Reuse what the toolkit learns
+
+Use the [skill directory](SKILLS.md) to choose a role or invoke qa-architect for a multi-domain assessment. For each application, use the existing application registry and the optional [local knowledge graph](APPLICATION-KNOWLEDGE.md). Start with the offline synthetic walkthrough before supplying real data. The qa-knowledge role owns graph updates; other specialists return sourced, redacted proposals. Keep existing native test artifacts and historical results. Do not treat an old claim as current truth without checking environment, revision and evidence freshness.
+
+For example: “Use qa-knowledge to inspect this application's checkout journey and present what is known, what changed, and what remains unresolved. Reuse existing evidence before asking me questions.” Then select qa-test-design for cases or qa-performance-engineering for the performance plan. Refer to each skill's README for expected outputs and boundaries.

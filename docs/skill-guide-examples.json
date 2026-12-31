@@ -1,0 +1,187 @@
+{
+  "qa-accessibility": {
+    "prompt": "Review keyboard navigation and focus behavior of the approved checkout form, citing applicable criteria.",
+    "workflow": "Identify selected screens/states and standard; inspect automated evidence and scoped manual checks; report untested criteria.",
+    "knowledge": "Screen, requirement, test-case and defect nodes linked to criterion evidence; a scan is not full conformance."
+  },
+  "qa-analysis": {
+    "prompt": "Analyze the selected checkout result files; separate HTTP samples from business transactions and identify failure evidence.",
+    "workflow": "Validate provenance, revision, window and denominators; inspect errors and missing coverage; calculate comparable metrics.",
+    "knowledge": "Metric, signal, test-run and defect candidates sourced to native reports. Distinguish symptoms from proposed causes."
+  },
+  "qa-architect": {
+    "prompt": "Assess checkout end to end across functional, performance, accessibility and security risk; start with repository evidence.",
+    "workflow": "Inspect existing architecture and scope; select relevant specialists; map acceptance requirements and risk; compare compatible improvements.",
+    "knowledge": "Application, requirement, service, dependency and decision nodes; unknown architecture remains unknown."
+  },
+  "qa-automation": {
+    "prompt": "Automate the approved checkout cases in the existing framework after checking the manual evidence gate.",
+    "workflow": "Identify existing automation and test data; verify applicable two-case manual gate or scoped override; make focused edits; execute regression.",
+    "knowledge": "Test-case, artifact, fix and test-run nodes; link actual changes and regression evidence, not merely generated scripts."
+  },
+  "qa-bottleneck-analysis": {
+    "prompt": "Rank checkout latency bottlenecks using generator health, queue timing and dependency evidence.",
+    "workflow": "Align windows and load; inspect generator saturation, queues and dependencies; rank alternatives and discriminating checks.",
+    "knowledge": "Signal and hypothesis nodes with supports/contradicts links; suspected bottlenecks are not confirmed causes."
+  },
+  "qa-data-quality": {
+    "prompt": "Review synthetic checkout order data for required fields, uniqueness and reconciliation; preserve cleanup ownership.",
+    "workflow": "Inspect schema, invariants and data fixtures; map lineage; run only authorized bounded checks; report unknown expectations.",
+    "knowledge": "Data-entity, business-rule, test-case and defect nodes linked to redacted schema and evidence, not raw customer rows."
+  },
+  "qa-engineering": {
+    "prompt": "Investigate a slow checkout run using the existing application architecture and monitoring evidence.",
+    "workflow": "Inspect the run and known dependencies; route selected workload, telemetry and bottleneck tasks; continue bounded read analysis.",
+    "knowledge": "Test-run, dependency, signal and hypothesis nodes; retain missing provider evidence and handoffs."
+  },
+  "qa-fix-implementation": {
+    "prompt": "Apply only the approved quantity-validation patch on the reviewed revision and run the selected regressions.",
+    "workflow": "Recheck approval, scope, revision and user work; apply reviewed change; record actual changed files and test attempts.",
+    "knowledge": "Fix, artifact and test-run nodes tied to the exact revised source, plus remaining defects and rollback evidence."
+  },
+  "qa-fix-proposal": {
+    "prompt": "Propose a minimal quantity-validation fix on the exact checkout revision; include regression and rollback, without applying.",
+    "workflow": "Reproduce the finding; inspect relevant code; draft a scoped digest-bound patch and comparable alternatives.",
+    "knowledge": "Fix, decision and requirement nodes linking the proposed change to the reproduced defect; proposal is not implementation."
+  },
+  "qa-framework": {
+    "prompt": "Inspect the current checkout tests, fixtures, native runner and pipeline without migrating the framework.",
+    "workflow": "Read framework manifests, data setup and runner scripts; identify execution paths and coverage gaps; preserve existing conventions.",
+    "knowledge": "Artifact, test-case, data-entity and environment nodes describing the existing framework and verified runner commands."
+  },
+  "qa-functional-architecture": {
+    "prompt": "Map checkout actors, state transitions and pricing rules; identify missing acceptance criteria.",
+    "workflow": "Inspect confirmed journeys, state transitions, permissions and API contracts; identify failure paths and trace requirements to coverage.",
+    "knowledge": "Role, journey, business-rule, requirement and endpoint nodes; downstream case design reuses these facts."
+  },
+  "qa-jmeter": {
+    "prompt": "Inspect my saved checkout JMX and JTL, verify transaction hierarchy and calculate business TPS versus HTTP RPS; do not run it.",
+    "workflow": "Check native MCP mode/schema or inspect saved XML; review assertions, correlation and CSV ownership; analyze selected JTL; use native MCP for approved changes.",
+    "knowledge": "Journey, test-case, endpoint, test-run and metric nodes with JMX/JTL provenance; reading disk does not prove GUI attachment."
+  },
+  "qa-knowledge": {
+    "prompt": "Reuse the checkout recording and confirmed rules; show new facts and contradictions before updating the knowledge graph.",
+    "workflow": "Identify the application and relevant revision; query current graph; reconcile source artifacts; preview and apply a digest-bound redacted batch.",
+    "knowledge": "Journey, step, screen, rule and decision nodes with source fingerprints. This role is the sole graph writer; keep earlier conflicting claims."
+  },
+  "qa-mcp-appdynamics": {
+    "prompt": "Inspect checkout transaction/tier timings for an approved Controller time window.",
+    "workflow": "Discover Controller/account and application/tier/node; obtain bounded metrics or snapshots; note coverage and separate Analytics access.",
+    "knowledge": "Service, metric and signal nodes from actual Controller results, including scope and sampling."
+  },
+  "qa-mcp-confluence": {
+    "prompt": "Draft the checkout test summary for the selected Confluence page; preserve existing content and visibility.",
+    "workflow": "Resolve site, space, page and version; prepare redacted draft; check version and audience; publish only approved content.",
+    "knowledge": "Artifact and decision nodes linking actual page/version receipts; no implied publication from a draft."
+  },
+  "qa-mcp-datadog": {
+    "prompt": "Compare checkout APM p95 and errors for two approved windows with identical service/environment tags.",
+    "workflow": "Verify tenant site and metric aggregation; bound the queries; compare matching tags/windows and disclose sampling.",
+    "knowledge": "Service, metric and signal claims with query provenance, units and denominators. No monitor modifications."
+  },
+  "qa-mcp-dynatrace": {
+    "prompt": "Trace checkout latency from the selected test-run tag to downstream spans and report the evidence.",
+    "workflow": "Verify scope and available DQL/API schema; query bounded entry spans then related traces; include units and sampling.",
+    "knowledge": "Service, dependency and signal nodes linked to trace evidence. Causal suggestions stay hypotheses pending verification."
+  },
+  "qa-mcp-jira": {
+    "prompt": "Draft a Jira issue for the verified checkout defect, search duplicates, and do not publish yet.",
+    "workflow": "Resolve project and issue metadata; inspect duplicates; draft exact fields and evidence; publish only to the approved destination.",
+    "knowledge": "Defect and artifact nodes linking a verified issue reference after publication; draft is not a created issue."
+  },
+  "qa-mcp-neoload": {
+    "prompt": "Inspect the selected NeoLoad scenario and prior result; report population mix and pacing without starting a test.",
+    "workflow": "Discover actual endpoint and nested action schema; read selected scenario/result; classify plan vs launch; report tool and result scope.",
+    "knowledge": "Journey, test-run and metric claims from verified NeoLoad results; no claim that a template is connected."
+  },
+  "qa-mcp-splunk": {
+    "prompt": "Inspect the approved checkout index and time window for failed trace IDs; produce bounded redacted SPL evidence.",
+    "workflow": "Verify index, window and permissions; discover query tools; report bounded matches, omitted fields and completeness.",
+    "knowledge": "Signal and artifact nodes with query provenance and time scope; no matches are not proof of health."
+  },
+  "qa-orchestrate": {
+    "prompt": "Coordinate checkout quality work using the existing application records. Resume only incomplete stages; do not execute load.",
+    "workflow": "Resolve application identity and objective; inventory existing work; route only ready stages; collect scoped handoffs and reconcile blocked steps.",
+    "knowledge": "Decision and artifact nodes linking the selected journey, scope and handoffs. Keep completed attempts and unresolved blockers visible."
+  },
+  "qa-performance": {
+    "prompt": "Prepare a checkout load plan from the approved workload; show preflight and stop criteria without launching.",
+    "workflow": "Choose the existing runner; check authorized scope, data, environment, load and monitoring; preview; execute only after exact profile approval.",
+    "knowledge": "Requirement, test-run, metric and artifact nodes for actual run settings and outputs; a planned run is not executed."
+  },
+  "qa-performance-engineering": {
+    "prompt": "Define a checkout latency and throughput evaluation using the existing baseline and NFRs.",
+    "workflow": "Trace NFRs to workload and monitoring; compare equivalent windows and mix; connect analysis and retest requirements.",
+    "knowledge": "Requirement, metric, journey, test-run and decision nodes tying workload and telemetry to acceptance."
+  },
+  "qa-performance-retest": {
+    "prompt": "Compare the checkout fix retest with the original run, checking workload mix and test environment before reporting deltas.",
+    "workflow": "Verify comparable profiles and revisions; use approved execution only if needed; compare native results and flag confounders.",
+    "knowledge": "New test-run node and retests link to the original; preserve separate outcomes and metric denominators."
+  },
+  "qa-playwright": {
+    "prompt": "Check the approved checkout fixture using a dedicated browser; capture business assertions and failure evidence.",
+    "workflow": "Verify browser ownership; use stable locators and explicit assertions; capture actual screenshots and traces; report blocked steps.",
+    "knowledge": "Screen, step, endpoint and test-run nodes linked to observed evidence, not inferred from successful clicks."
+  },
+  "qa-rca": {
+    "prompt": "Investigate why quantity validation failed even though the checkout response was HTTP 200; distinguish symptom and mechanism.",
+    "workflow": "Read failures, source and telemetry; compare hypotheses against supporting and contrary evidence; identify a discriminating check.",
+    "knowledge": "Defect, hypothesis and signal nodes with supports/contradicts links and bounded causal confidence."
+  },
+  "qa-recording": {
+    "prompt": "Record my checkout demonstration in a dedicated masked browser session; do not replay or infer success.",
+    "workflow": "Review capture scope and privacy; start the dedicated recorder; capture user steps; close the session and inspect omissions.",
+    "knowledge": "Artifact, journey and step candidates sourced from the recording. A captured action does not establish a business rule."
+  },
+  "qa-reporting": {
+    "prompt": "Summarize the checkout baseline and fix retest for a release decision, with links to both.",
+    "workflow": "Read verified handoffs and native results; separate passed, failed, blocked and unexecuted work; state prerequisites and next actions.",
+    "knowledge": "Decision and artifact nodes linking separate test runs, defects, fixes and retests. A passing retest does not erase the baseline."
+  },
+  "qa-resilience": {
+    "prompt": "Design a safe checkout dependency timeout recovery experiment; do not inject faults.",
+    "workflow": "Inspect dependency risks and recovery objectives; propose bounded experiment, stop conditions and measured recovery criteria.",
+    "knowledge": "Dependency, requirement, hypothesis and decision nodes. Only actual authorized recovery evidence becomes a test-run claim."
+  },
+  "qa-security": {
+    "prompt": "Passively review checkout authorization and input validation in the existing source; suggest scoped regression cases.",
+    "workflow": "Review code, boundaries and selected standard; distinguish observed issue from suspected risk; plan tests without active probing unless approved.",
+    "knowledge": "Requirement, defect and hypothesis nodes tied to affected endpoints and access rules. Do not retain credentials or sensitive payloads."
+  },
+  "qa-setup": {
+    "prompt": "Check this workspace for existing Codex, Playwright and JMeter support; show only missing setup steps.",
+    "workflow": "Inspect tool versions and workspace definitions; use doctor; preview protected installation; verify actual discovery separately.",
+    "knowledge": "Environment and artifact nodes for observed versions, setup receipts and capability gaps; never store secrets or an old approval as authority."
+  },
+  "qa-solution-architecture": {
+    "prompt": "Compare two scoped remedies for the pricing defect, keeping the present stack.",
+    "workflow": "Read findings and constraints; compare smallest compatible fix and alternatives; define measurable acceptance and rollback.",
+    "knowledge": "Decision, hypothesis, fix and requirement nodes linked to affected components; proposals are not applied changes."
+  },
+  "qa-stack-discovery": {
+    "prompt": "Trace the checkout pricing request through source and deployment configuration; mark runtime links not yet verified.",
+    "workflow": "Locate entry routes and config; trace call sites, data access and dependencies; reconcile static findings with available traces.",
+    "knowledge": "Screen, endpoint, service, dependency and data-entity nodes. Distinguish source-derived claims from observed runtime calls."
+  },
+  "qa-telemetry-correlation": {
+    "prompt": "Correlate checkout test window and trace IDs with known service metrics; explain missing links.",
+    "workflow": "Resolve run, identifiers, time zones and resolution; map service evidence; reconcile matched and unmatched data.",
+    "knowledge": "Test-run, service, dependency and signal nodes with observed-in/supports links and explicit coverage."
+  },
+  "qa-test-design": {
+    "prompt": "Create risk-based checkout cases for confirmed quantity and price rules, including negative and boundary cases.",
+    "workflow": "Read confirmed rules and data constraints; derive cases, expected behavior and setup; map coverage; flag unknown expectations.",
+    "knowledge": "Test-case nodes covering business-rule and requirement nodes; not-yet-run cases stay separate from results."
+  },
+  "qa-test-execution": {
+    "prompt": "Run only the selected checkout unit tests in the authorized local fixture; preserve failures and exact revision.",
+    "workflow": "Inspect runner and selected IDs; use native execution or approved manual scope; record attempts, assertions, exit and evidence.",
+    "knowledge": "Test-run and artifact nodes linked to selected test cases and observed outcomes, preserving failed attempts."
+  },
+  "qa-workload-model": {
+    "prompt": "Estimate VUs for 10 business TPS and a five-second closed cycle; separate pacing and request rate.",
+    "workflow": "Confirm transaction count and complete cycle time; calculate closed population or open arrival rate; label assumptions and ramp effects.",
+    "knowledge": "Requirement and metric claims documenting input source, cycle definition, estimated VUs and open questions. Example: 50 VUs for one transaction per five-second cycle, before headroom."
+  }
+}

@@ -16,3 +16,5 @@ Vendor documentation linked by the project remains attributable to its publisher
 The MIT license text follows the Open Source Initiative reference: https://opensource.org/license/mit . The project's copyright notice identifies Bharath Kumar M for 2026.
 
 The protected Playwright agent initializer generates definitions from the user's installed upstream Playwright package at setup time. Those upstream instruction texts are not vendored into this source distribution. When installed, their LICENSE/NOTICE are retained in namespaced files beside the generated definitions, including local Enterprise QA boundary additions. Do not replace the upstream license with the toolkit's MIT notice.
+
+For named upstream contributors, project references and integration documentation credits, see [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md). The separate JMeter MCP plugin retains its own upstream notices; this toolkit does not bundle that JAR.

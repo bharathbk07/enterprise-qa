@@ -63,6 +63,20 @@ Native Playwright tests exposed a business defect in both the API (HTTP 200 with
 
 Native skill/agent adapters are provided for Cursor, Claude Code and VS Code GitHub Copilot. Codex and Google Antigravity use discoverable skills with portable role instructions; ChatGPT can analyze uploaded artifacts and provide local recording commands when it lacks local execution access. Available tools and native discovery depend on the client/version. Cross-platform/client acceptance remains incomplete; see [installation](docs/INSTALLATION.md) and [verification](verification.md).
 
+## Install via Skills.sh
+
+All 37 skills are now publicly listed at [skills.sh/bharathbk07/enterprise-qa](https://www.skills.sh/bharathbk07/enterprise-qa). The [official Skills CLI](https://github.com/vercel-labs/skills) is distributed through npm; Enterprise QA's skills themselves are sourced from this GitHub repository.
+
+From the application workspace, preview the inventory or install a focused skill or the bundle:
+
+```sh
+npx skills add bharathbk07/enterprise-qa --list
+npx skills add bharathbk07/enterprise-qa --skill qa-architect -a codex
+npx skills add bharathbk07/enterprise-qa --skill '*' -a codex
+```
+
+Replace codex with the supported agent ID of your choice. Review the selected skills and permissions. This project-scoped route installs instructions, guides and bundled references only; it does not copy the executable recorder, Python helpers, portable agent definitions, or set up MCP providers. For the complete application-aware framework, follow the full setup below. Use the same checked-out release when combining both methods; conflicting custom edits are protected.
+
 ## Quick start
 
 **Application knowledge graph:** [Seven specialist domains share one application graph](docs/APPLICATION-KNOWLEDGE.md), with scoped, evidence-linked claims and reuse across tasks.

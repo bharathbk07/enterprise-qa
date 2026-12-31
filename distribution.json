@@ -40,7 +40,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "1f08fca83d0768fd401e87f44ca861dc14b122863325d32aa6385468f42b8322"
+      "sha256": "cfd51cc2e65831a9578bb793f8adce98b757be3fbc305b49915f5ac161ee4f6b"
     },
     {
       "path": "SECURITY.md",
@@ -808,7 +808,7 @@
     },
     {
       "path": "docs/INSTALLATION.md",
-      "sha256": "32863e1731fe6172fbd56654e457b9d70cd429aaaa6a18570f26eea673db5180"
+      "sha256": "3f6e1e4d39fa3f32ffce28f98215678d600079e13b7866105dc4f1ef71b0c411"
     },
     {
       "path": "docs/INTERACTION.md",
@@ -2816,7 +2816,7 @@
     },
     {
       "path": "verification.md",
-      "sha256": "c21bc6e93e786835bebfe629b5a381016c3aabf989acbd1df682912497f23551"
+      "sha256": "ad4c31f7334350597228c80d025e3252bcb4151bdb01fb17a29957ea1a6d2818"
     }
   ]
 }
